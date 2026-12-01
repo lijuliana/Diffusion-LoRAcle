@@ -1,0 +1,410 @@
+{
+ "n": 640,
+ "candidates": 64,
+ "chance": 0.015625,
+ "centering_adapters": 256,
+ "variants": {
+  "one draw": {
+   "default": {
+    "n": 640,
+    "top1": 0.921875,
+    "hits": 590,
+    "top5": 0.9625,
+    "median_rank": 1.0,
+    "perm_p": 9.999000099990002e-05,
+    "perm_mean": 0.01566609375,
+    "perm_q999": 0.0328125
+   },
+   "s0_selected": {
+    "n": 640,
+    "top1": 0.9515625,
+    "hits": 609,
+    "top5": 0.9875,
+    "median_rank": 1.0,
+    "perm_p": 9.999000099990002e-05,
+    "perm_mean": 0.01563578125,
+    "perm_q999": 0.0328125
+   },
+   "default_uncentered": {
+    "n": 640,
+    "top1": 0.9171875,
+    "hits": 587,
+    "top5": 0.9625,
+    "median_rank": 1.0,
+    "perm_p": null,
+    "perm_mean": null,
+    "perm_q999": null
+   },
+   "selected_on_first_half": {
+    "rule": [
+     "mean_centered",
+     "1",
+     "single",
+     false
+    ],
+    "first_half_top1": 0.96875,
+    "second_half": {
+     "n": 320,
+     "top1": 0.95,
+     "hits": 304,
+     "top5": 0.996875,
+     "median_rank": 1.0,
+     "perm_p": 9.999000099990002e-05,
+     "perm_mean": 0.015550312500000002,
+     "perm_q999": 0.04062812500000064
+    }
+   },
+   "by_group": {
+    "all": 0.921875,
+    "write": 0.1390625,
+    "read": 0.8984375,
+    "img": 0.934375,
+    "txt": 0.615625,
+    "write@img": 0.078125,
+    "write@txt": 0.1328125,
+    "read@img": 0.91875,
+    "read@txt": 0.6328125,
+    "double": 0.203125,
+    "single": 0.9296875,
+    "attn.proj": 0.0515625,
+    "mlp.2": 0.0234375,
+    "linear2": 0.11875,
+    "attn.qkv": 0.0953125,
+    "mlp.0": 0.35,
+    "linear1": 0.896875
+   },
+   "by_direction": {
+    "step0": 0.9375,
+    "step1": 0.890625,
+    "step2": 0.5078125,
+    "step3": 0.0921875,
+    "mean": 0.921875,
+    "mean_centered": 0.965625,
+    "pcs": 0.946875
+   },
+   "by_truncation": {
+    "1": 0.9328125,
+    "2": 0.9171875,
+    "4": 0.8625,
+    "8": 0.8046875,
+    "weighted": 0.921875
+   },
+   "by_sigma": {
+    "low": {
+     "range": [
+      0.02130010537803173,
+      0.32304254174232483
+     ],
+     "n": 214,
+     "top1": 0.9719626168224299,
+     "hits": 208,
+     "top5": 1.0,
+     "median_rank": 1.0,
+     "perm_p": null,
+     "perm_mean": null,
+     "perm_q999": null
+    },
+    "mid": {
+     "range": [
+      0.32517626881599426,
+      0.6625466346740723
+     ],
+     "n": 213,
+     "top1": 0.9671361502347418,
+     "hits": 206,
+     "top5": 1.0,
+     "median_rank": 1.0,
+     "perm_p": null,
+     "perm_mean": null,
+     "perm_q999": null
+    },
+    "high": {
+     "range": [
+      0.6636570692062378,
+      0.9786815643310547
+     ],
+     "n": 213,
+     "top1": 0.8262910798122066,
+     "hits": 176,
+     "top5": 0.8873239436619719,
+     "median_rank": 1.0,
+     "perm_p": null,
+     "perm_mean": null,
+     "perm_q999": null
+    }
+   },
+   "factors": {
+    "medium": {
+     "acc": 0.94375,
+     "shuffled": 0.06079687499999999
+    },
+    "color": {
+     "acc": 0.9296875,
+     "shuffled": 0.0740546875
+    },
+    "subject": {
+     "acc": 0.921875,
+     "shuffled": 0.022406250000000003
+    },
+    "setting": {
+     "acc": 0.928125,
+     "shuffled": 0.047874999999999994
+    }
+   }
+  },
+  "4 draws": {
+   "default": {
+    "n": 640,
+    "top1": 0.9375,
+    "hits": 600,
+    "top5": 0.9859375,
+    "median_rank": 1.0,
+    "perm_p": 9.999000099990002e-05,
+    "perm_mean": 0.01567375,
+    "perm_q999": 0.0328125
+   },
+   "s0_selected": {
+    "n": 640,
+    "top1": 0.9765625,
+    "hits": 625,
+    "top5": 1.0,
+    "median_rank": 1.0,
+    "perm_p": 9.999000099990002e-05,
+    "perm_mean": 0.015630625000000002,
+    "perm_q999": 0.0328125
+   },
+   "default_uncentered": {
+    "n": 640,
+    "top1": 0.9171875,
+    "hits": 587,
+    "top5": 0.9734375,
+    "median_rank": 1.0,
+    "perm_p": null,
+    "perm_mean": null,
+    "perm_q999": null
+   },
+   "selected_on_first_half": {
+    "rule": [
+     "pcs",
+     "4",
+     "img",
+     true
+    ],
+    "first_half_top1": 0.9875,
+    "second_half": {
+     "n": 320,
+     "top1": 0.959375,
+     "hits": 307,
+     "top5": 1.0,
+     "median_rank": 1.0,
+     "perm_p": 9.999000099990002e-05,
+     "perm_mean": 0.015603437500000001,
+     "perm_q999": 0.04062812500000064
+    }
+   },
+   "by_group": {
+    "all": 0.9375,
+    "write": 0.2984375,
+    "read": 0.84375,
+    "img": 0.953125,
+    "txt": 0.621875,
+    "write@img": 0.20625,
+    "write@txt": 0.2828125,
+    "read@img": 0.9046875,
+    "read@txt": 0.48125,
+    "double": 0.234375,
+    "single": 0.94375,
+    "attn.proj": 0.140625,
+    "mlp.2": 0.078125,
+    "linear2": 0.2640625,
+    "attn.qkv": 0.0671875,
+    "mlp.0": 0.2765625,
+    "linear1": 0.865625
+   },
+   "by_direction": {
+    "step0": 0.9453125,
+    "step1": 0.9109375,
+    "step2": 0.5296875,
+    "step3": 0.10625,
+    "mean": 0.9375,
+    "mean_centered": 0.9828125,
+    "pcs": 0.965625
+   },
+   "by_truncation": {
+    "1": 0.9171875,
+    "2": 0.9359375,
+    "4": 0.9,
+    "8": 0.8546875,
+    "weighted": 0.9375
+   },
+   "factors": {
+    "medium": {
+     "acc": 0.95625,
+     "shuffled": 0.05910937499999999
+    },
+    "color": {
+     "acc": 0.9421875,
+     "shuffled": 0.0750234375
+    },
+    "subject": {
+     "acc": 0.9375,
+     "shuffled": 0.02165625
+    },
+    "setting": {
+     "acc": 0.9484375,
+     "shuffled": 0.04778124999999999
+    }
+   }
+  },
+  "positions apart": {
+   "default": {
+    "n": 640,
+    "top1": 0.8390625,
+    "hits": 537,
+    "top5": 0.91875,
+    "median_rank": 1.0,
+    "perm_p": 9.999000099990002e-05,
+    "perm_mean": 0.0156440625,
+    "perm_q999": 0.0328125
+   },
+   "s0_selected": {
+    "n": 640,
+    "top1": 0.9453125,
+    "hits": 605,
+    "top5": 0.9890625,
+    "median_rank": 1.0,
+    "perm_p": 9.999000099990002e-05,
+    "perm_mean": 0.01569234375,
+    "perm_q999": 0.031251562500000316
+   },
+   "default_uncentered": {
+    "n": 640,
+    "top1": 0.7359375,
+    "hits": 471,
+    "top5": 0.9078125,
+    "median_rank": 1.0,
+    "perm_p": null,
+    "perm_mean": null,
+    "perm_q999": null
+   },
+   "selected_on_first_half": {
+    "rule": [
+     "pcs",
+     "8",
+     "all",
+     true
+    ],
+    "first_half_top1": 0.959375,
+    "second_half": {
+     "n": 320,
+     "top1": 0.953125,
+     "hits": 305,
+     "top5": 0.99375,
+     "median_rank": 1.0,
+     "perm_p": 9.999000099990002e-05,
+     "perm_mean": 0.015501875000000002,
+     "perm_q999": 0.040625
+    }
+   },
+   "by_group": {
+    "all": 0.8390625,
+    "write": 0.1484375,
+    "read": 0.8078125,
+    "img": 0.9328125,
+    "txt": 0.0234375,
+    "write@img": 0.0640625,
+    "write@txt": 0.16875,
+    "read@img": 0.9171875,
+    "read@txt": 0.0078125,
+    "double": 0.203125,
+    "single": 0.8484375,
+    "attn.proj": 0.0515625,
+    "mlp.2": 0.0234375,
+    "linear2": 0.134375,
+    "attn.qkv": 0.0953125,
+    "mlp.0": 0.35,
+    "linear1": 0.8140625
+   },
+   "by_direction": {
+    "step0": 0.9140625,
+    "step1": 0.778125,
+    "step2": 0.325,
+    "step3": 0.0984375,
+    "mean": 0.8390625,
+    "mean_centered": 0.9453125,
+    "pcs": 0.9390625
+   },
+   "by_truncation": {
+    "1": 0.8453125,
+    "2": 0.68125,
+    "4": 0.61875,
+    "8": 0.6453125,
+    "weighted": 0.8390625
+   },
+   "factors": {
+    "medium": {
+     "acc": 0.85625,
+     "shuffled": 0.060218749999999995
+    },
+    "color": {
+     "acc": 0.846875,
+     "shuffled": 0.0733671875
+    },
+    "subject": {
+     "acc": 0.840625,
+     "shuffled": 0.022156250000000002
+    },
+    "setting": {
+     "acc": 0.8546875,
+     "shuffled": 0.0485546875
+    }
+   }
+  }
+ },
+ "default_rule": [
+  "mean",
+  "weighted",
+  "all",
+  true
+ ],
+ "s0_selected_rule": [
+  "pcs",
+  "32",
+  "read",
+  true
+ ],
+ "n_rules": 1666,
+ "spectrum": {
+  "top8_of_top16_median": 0.9419616857900925,
+  "n_exact": 16,
+  "top1_of_all_median": 0.5086735834227063,
+  "top8_of_all_median": 0.8355552679276476,
+  "top16_of_all_median": 0.9008361070835169
+ },
+ "timing": {
+  "batches": 1000,
+  "adapters": 2000,
+  "batch_size": 2,
+  "seconds_per_adapter_one_draw": {
+   "text": 0.033,
+   "render": 0.269,
+   "grad": 0.157,
+   "svd": 0.349,
+   "save": 0.003,
+   "total": 0.812
+  },
+  "megabytes_per_adapter_one_draw": 3.76,
+  "peak_gb": 45.46
+ },
+ "diagnostics": {
+  "sketch_overlap": {
+   "median": 0.9999664425849915,
+   "min": 0.9947959780693054
+  },
+  "float32_overlap": {
+   "median": 0.858023077249527,
+   "min": 0.3618650734424591
+  },
+  "float32_loss_rel_diff": 0.0018249539425596595
+ }
+}

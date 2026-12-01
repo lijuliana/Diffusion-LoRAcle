@@ -1,0 +1,202 @@
+{
+ "n": 640,
+ "candidates": 640,
+ "chance": 0.0015625,
+ "centering_adapters": 256,
+ "variants": {
+  "one draw": {
+   "default": {
+    "n": 640,
+    "top1": 0.83125,
+    "hits": 532,
+    "top5": 0.9359375,
+    "median_rank": 1.0,
+    "perm_p": 9.999000099990002e-05,
+    "perm_mean": 0.0015612500000000001,
+    "perm_q999": 0.0078125
+   },
+   "s0_selected": {
+    "n": 640,
+    "top1": 0.846875,
+    "hits": 542,
+    "top5": 0.9546875,
+    "median_rank": 1.0,
+    "perm_p": 9.999000099990002e-05,
+    "perm_mean": 0.0015676562499999998,
+    "perm_q999": 0.0078125
+   },
+   "default_uncentered": {
+    "n": 640,
+    "top1": 0.8234375,
+    "hits": 527,
+    "top5": 0.9359375,
+    "median_rank": 1.0,
+    "perm_p": null,
+    "perm_mean": null,
+    "perm_q999": null
+   },
+   "selected_on_first_half": {
+    "rule": [
+     "mean",
+     "1",
+     "img",
+     true
+    ],
+    "first_half_top1": 0.8875,
+    "second_half": {
+     "n": 320,
+     "top1": 0.8375,
+     "hits": 268,
+     "top5": 0.9375,
+     "median_rank": 1.0,
+     "perm_p": 9.999000099990002e-05,
+     "perm_mean": 0.00292875,
+     "perm_q999": 0.015625
+    }
+   },
+   "by_group": {
+    "all": 0.83125,
+    "write": 0.0421875,
+    "read": 0.815625,
+    "img": 0.8515625,
+    "txt": 0.425,
+    "write@img": 0.025,
+    "write@txt": 0.0359375,
+    "read@img": 0.834375,
+    "read@txt": 0.459375,
+    "double": 0.0859375,
+    "single": 0.8375,
+    "attn.proj": 0.0109375,
+    "mlp.2": 0.0046875,
+    "linear2": 0.0359375,
+    "attn.qkv": 0.021875,
+    "mlp.0": 0.16875,
+    "linear1": 0.834375
+   },
+   "by_direction": {
+    "step0": 0.85625,
+    "step1": 0.7140625,
+    "step2": 0.3578125,
+    "step3": 0.0390625,
+    "mean": 0.83125,
+    "mean_centered": 0.85625,
+    "pcs": 0.803125
+   },
+   "by_truncation": {
+    "1": 0.83125,
+    "2": 0.8203125,
+    "4": 0.6609375,
+    "8": 0.5125,
+    "weighted": 0.83125
+   },
+   "by_sigma": {
+    "low": {
+     "range": [
+      0.02130010537803173,
+      0.32304254174232483
+     ],
+     "n": 214,
+     "top1": 0.9112149532710281,
+     "hits": 195,
+     "top5": 0.9813084112149533,
+     "median_rank": 1.0,
+     "perm_p": null,
+     "perm_mean": null,
+     "perm_q999": null
+    },
+    "mid": {
+     "range": [
+      0.32517626881599426,
+      0.6625466346740723
+     ],
+     "n": 213,
+     "top1": 0.8779342723004695,
+     "hits": 187,
+     "top5": 0.9859154929577465,
+     "median_rank": 1.0,
+     "perm_p": null,
+     "perm_mean": null,
+     "perm_q999": null
+    },
+    "high": {
+     "range": [
+      0.6636570692062378,
+      0.9786815643310547
+     ],
+     "n": 213,
+     "top1": 0.704225352112676,
+     "hits": 150,
+     "top5": 0.8403755868544601,
+     "median_rank": 1.0,
+     "perm_p": null,
+     "perm_mean": null,
+     "perm_q999": null
+    }
+   },
+   "factors": {
+    "medium": {
+     "acc": 0.903125,
+     "shuffled": 0.043921875000000006
+    },
+    "color": {
+     "acc": 0.846875,
+     "shuffled": 0.06440625000000001
+    },
+    "subject": {
+     "acc": 0.8359375,
+     "shuffled": 0.010015625000000002
+    },
+    "setting": {
+     "acc": 0.9,
+     "shuffled": 0.033546875
+    }
+   }
+  }
+ },
+ "default_rule": [
+  "mean",
+  "weighted",
+  "all",
+  true
+ ],
+ "s0_selected_rule": [
+  "pcs",
+  "32",
+  "read",
+  true
+ ],
+ "n_rules": 1666,
+ "spectrum": {
+  "top8_of_top16_median": 0.9419616857900925,
+  "n_exact": 16,
+  "top1_of_all_median": 0.5086735834227063,
+  "top8_of_all_median": 0.8355552679276476,
+  "top16_of_all_median": 0.9008361070835169
+ },
+ "timing": {
+  "batches": 1000,
+  "adapters": 2000,
+  "batch_size": 2,
+  "seconds_per_adapter_one_draw": {
+   "text": 0.033,
+   "render": 0.269,
+   "grad": 0.157,
+   "svd": 0.349,
+   "save": 0.003,
+   "total": 0.812
+  },
+  "megabytes_per_adapter_one_draw": 3.76,
+  "peak_gb": 45.46
+ },
+ "diagnostics": {
+  "sketch_overlap": {
+   "median": 0.9999664425849915,
+   "min": 0.9947959780693054
+  },
+  "float32_overlap": {
+   "median": 0.858023077249527,
+   "min": 0.3618650734424591
+  },
+  "float32_loss_rel_diff": 0.0018249539425596595
+ }
+}

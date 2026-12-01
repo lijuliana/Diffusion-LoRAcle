@@ -1,0 +1,16 @@
+896 adapters, 80 modules, 119 of 120 sites live
+group 1/1  2.9 min
+
+one draw:
+  default      top-1  83.1% (532/640)  top-5  93.6%  median rank 1  shuffled 0.2%  p=0.0001
+  s0_selected  top-1  84.7% (542/640)  top-5  95.5%  median rank 1  shuffled 0.2%  p=0.0001
+  chosen on first half ('mean', '1', 'img', True): second half top-1 83.8% (n=320)
+  uncentered default: 82.3%
+  by layer group: all 83.1%  write 4.2%  read 81.6%  img 85.2%  txt 42.5%  write@img 2.5%  write@txt 3.6%  read@img 83.4%  read@txt 45.9%  double 8.6%  single 83.8%  attn.proj 1.1%  mlp.2 0.5%  linear2 3.6%  attn.qkv 2.2%  mlp.0 16.9%  linear1 83.4%
+  by direction: step0 85.6%  step1 71.4%  step2 35.8%  step3 3.9%  mean 83.1%  mean_centered 85.6%  pcs 80.3%
+  factors: medium 90.3% (shuffled 4.4%)  color 84.7% (shuffled 6.4%)  subject 83.6% (shuffled 1.0%)  setting 90.0% (shuffled 3.4%)
+  by noise level: low 91.1%  mid 87.8%  high 70.4%
+
+spectrum: {'top8_of_top16_median': 0.9419616857900925, 'n_exact': 16, 'top1_of_all_median': 0.5086735834227063, 'top8_of_all_median': 0.8355552679276476, 'top16_of_all_median': 0.9008361070835169} 
+timing: {"batches": 1000, "adapters": 2000, "batch_size": 2, "seconds_per_adapter_one_draw": {"text": 0.033, "render": 0.269, "grad": 0.157, "svd": 0.349, "save": 0.003, "total": 0.812}, "megabytes_per_adapter_one_draw": 3.76, "peak_gb": 45.46} 
+diagnostics: {'sketch_overlap': {'median': 0.9999664425849915, 'min': 0.9947959780693054}, 'float32_overlap': {'median': 0.858023077249527, 'min': 0.3618650734424591}, 'float32_loss_rel_diff': 0.0018249539425596595}

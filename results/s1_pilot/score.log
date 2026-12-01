@@ -1,0 +1,45 @@
+896 adapters, 80 modules, 119 of 120 sites live
+  return np.stack(cols + [(p * w).sum(-1) / w.sum()], -1)
+group 1/10  2.6 min
+group 2/10  4.5 min
+group 3/10  6.6 min
+group 4/10  8.6 min
+group 5/10  10.7 min
+group 6/10  12.7 min
+group 7/10  14.8 min
+group 8/10  16.9 min
+group 9/10  19.0 min
+group 10/10  21.1 min
+
+one draw:
+  default      top-1  92.2% (590/640)  top-5  96.2%  median rank 1  shuffled 1.6%  p=0.0001
+  s0_selected  top-1  95.2% (609/640)  top-5  98.8%  median rank 1  shuffled 1.6%  p=0.0001
+  chosen on first half ('mean_centered', '1', 'single', False): second half top-1 95.0% (n=320)
+  uncentered default: 91.7%
+  by layer group: all 92.2%  write 13.9%  read 89.8%  img 93.4%  txt 61.6%  write@img 7.8%  write@txt 13.3%  read@img 91.9%  read@txt 63.3%  double 20.3%  single 93.0%  attn.proj 5.2%  mlp.2 2.3%  linear2 11.9%  attn.qkv 9.5%  mlp.0 35.0%  linear1 89.7%
+  by direction: step0 93.8%  step1 89.1%  step2 50.8%  step3 9.2%  mean 92.2%  mean_centered 96.6%  pcs 94.7%
+  factors: medium 94.4% (shuffled 6.1%)  color 93.0% (shuffled 7.4%)  subject 92.2% (shuffled 2.2%)  setting 92.8% (shuffled 4.8%)
+  by noise level: low 97.2%  mid 96.7%  high 82.6%
+
+4 draws:
+  default      top-1  93.8% (600/640)  top-5  98.6%  median rank 1  shuffled 1.6%  p=0.0001
+  s0_selected  top-1  97.7% (625/640)  top-5 100.0%  median rank 1  shuffled 1.6%  p=0.0001
+  chosen on first half ('pcs', '4', 'img', True): second half top-1 95.9% (n=320)
+  uncentered default: 91.7%
+  by layer group: all 93.8%  write 29.8%  read 84.4%  img 95.3%  txt 62.2%  write@img 20.6%  write@txt 28.3%  read@img 90.5%  read@txt 48.1%  double 23.4%  single 94.4%  attn.proj 14.1%  mlp.2 7.8%  linear2 26.4%  attn.qkv 6.7%  mlp.0 27.7%  linear1 86.6%
+  by direction: step0 94.5%  step1 91.1%  step2 53.0%  step3 10.6%  mean 93.8%  mean_centered 98.3%  pcs 96.6%
+  factors: medium 95.6% (shuffled 5.9%)  color 94.2% (shuffled 7.5%)  subject 93.8% (shuffled 2.2%)  setting 94.8% (shuffled 4.8%)
+
+positions apart:
+  default      top-1  83.9% (537/640)  top-5  91.9%  median rank 1  shuffled 1.6%  p=0.0001
+  s0_selected  top-1  94.5% (605/640)  top-5  98.9%  median rank 1  shuffled 1.6%  p=0.0001
+  chosen on first half ('pcs', '8', 'all', True): second half top-1 95.3% (n=320)
+  uncentered default: 73.6%
+  by layer group: all 83.9%  write 14.8%  read 80.8%  img 93.3%  txt 2.3%  write@img 6.4%  write@txt 16.9%  read@img 91.7%  read@txt 0.8%  double 20.3%  single 84.8%  attn.proj 5.2%  mlp.2 2.3%  linear2 13.4%  attn.qkv 9.5%  mlp.0 35.0%  linear1 81.4%
+  by direction: step0 91.4%  step1 77.8%  step2 32.5%  step3 9.8%  mean 83.9%  mean_centered 94.5%  pcs 93.9%
+  factors: medium 85.6% (shuffled 6.0%)  color 84.7% (shuffled 7.3%)  subject 84.1% (shuffled 2.2%)  setting 85.5% (shuffled 4.9%)
+
+spectrum: {'top8_of_top16_median': 0.9419616857900925, 'n_exact': 16, 'top1_of_all_median': 0.5086735834227063, 'top8_of_all_median': 0.8355552679276476, 'top16_of_all_median': 0.9008361070835169} 
+timing: {"batches": 1000, "adapters": 2000, "batch_size": 2, "seconds_per_adapter_one_draw": {"text": 0.033, "render": 0.269, "grad": 0.157, "svd": 0.349, "save": 0.003, "total": 0.812}, "megabytes_per_adapter_one_draw": 3.76, "peak_gb": 45.46} 
+diagnostics: {'sketch_overlap': {'median': 0.9999664425849915, 'min': 0.9947959780693054}, 'float32_overlap': {'median': 0.858023077249527, 'min': 0.3618650734424591}, 'float32_loss_rel_diff': 0.0018249539425596595}
+exit 0
