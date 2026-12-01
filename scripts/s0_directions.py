@@ -216,6 +216,8 @@ def run(args, prompts, tr, sched, dev, dt, load):
     (args.out / "meta.json").write_text(json.dumps(meta))
 
     concepts = prompts["concepts"][:args.limit] if args.limit else prompts["concepts"]
+    shard, n_shards = (int(x) for x in getattr(args, "shard", "0/1").split("/"))
+    concepts = concepts[shard::n_shards]         # the noise is shared, so shards give the same files
     t0, done = time.time(), 0
     for i, c in enumerate(concepts):
         f = dir_dir / f"{c['key']}.pt"
@@ -306,6 +308,7 @@ def main():
     ap.add_argument("--max-len", type=int, default=512)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--shard", default="0/1", help="transformer phase: i/n takes every n-th concept from i")
     ap.add_argument("--dtype", default="float16", choices=["float16", "bfloat16", "float32"])
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)

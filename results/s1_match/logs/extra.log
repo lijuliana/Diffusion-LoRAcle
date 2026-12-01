@@ -1,0 +1,38 @@
+generation ended with 150 files 12:57:53
+752 trained adapters, 150 concepts, 80 layers; chance 0.67%
+gradient adapters, empty/one_s1 against empty/one_s0: all 5.3%  write 3.3%  read 18.7%  double 3.3%  single 9.3%
+gradient adapters, empty/one_s1 against empty/one_s0, centered: all 9.3%  write 4.7%  read 19.3%  double 4.7%  single 11.3%
+gradient adapters, empty/k1_subj against empty/k2_subj: all 52.0%  write 36.7%  read 63.3%  double 41.3%  single 53.3%
+gradient adapters, empty/k1_subj against empty/k2_subj, centered: all 83.3%  write 62.7%  read 94.0%  double 66.7%  single 90.0%
+gradient adapters, empty/sum_low_b against empty/sum_low: all 95.3%  write 94.0%  read 92.0%  double 83.3%  single 98.0%
+gradient adapters, empty/sum_low_b against empty/sum_low, centered: all 98.7%  write 98.0%  read 98.0%  double 94.0%  single 98.7%
+empty/one_s0           raw      test  26.1% (24/92) top-5  57.6% p=0.0001 | all  37.9% | read 42.0% write 9.4% single 17.6% double 26.7%  [1 min]
+empty/one_s1           raw      test  33.7% (31/92) top-5  64.1% p=0.0010 | all  37.5% | read 40.4% write 14.0% single 15.0% double 30.3%  [2 min]
+empty/one_s2           raw      test  31.5% (29/92) top-5  59.8% p=0.0010 | all  36.3% | read 38.2% write 12.1% single 16.4% double 26.7%  [2 min]
+empty/sum_noise        raw      test  40.2% (37/92) top-5  73.9% p=0.0010 | all  42.4% | read 38.7% write 24.7% single 19.7% double 30.3%  [3 min]
+empty/sum_subjects     raw      test  38.0% (35/92) top-5  65.2% p=0.0010 | all  38.0% | read 37.1% write 19.0% single 18.6% double 28.6%  [4 min]
+empty/sum_all          raw      test  56.5% (52/92) top-5  84.8% p=0.0010 | all  57.8% | read 42.8% write 41.8% single 21.9% double 47.7%  [5 min]
+empty/sum_low          raw      test  62.0% (57/92) top-5  81.5% p=0.0010 | all  61.4% | read 59.6% write 23.8% single 23.1% double 50.4%  [6 min]
+empty/k1_s0            raw      test  38.0% (35/92) top-5  75.0% p=0.0010 | all  40.8% | read 51.1% write 6.8% single 16.4% double 33.1%  [7 min]
+empty/k1_subj          raw      test  55.4% (51/92) top-5  80.4% p=0.0010 | all  53.1% | read 59.0% write 9.6% single 18.0% double 43.5%  [7 min]
+empty/k2_s0            raw      test  46.7% (43/92) top-5  73.9% p=0.0010 | all  50.4% | read 55.6% write 12.2% single 21.7% double 40.6%  [8 min]
+empty/k2_subj          raw      test  59.8% (55/92) top-5  80.4% p=0.0010 | all  59.8% | read 61.7% write 19.7% single 22.1% double 49.2%  [9 min]
+empty/k3_s0            raw      test  39.1% (36/92) top-5  69.6% p=0.0010 | all  48.8% | read 53.5% write 11.7% single 25.8% double 34.4%  [10 min]
+empty/k3_subj          raw      test  55.4% (51/92) top-5  82.6% p=0.0010 | all  58.6% | read 60.2% write 26.7% single 26.1% double 45.7%  [11 min]
+empty/k4_s0            raw      test  45.7% (42/92) top-5  71.7% p=0.0010 | all  41.1% | read 36.6% write 22.1% single 18.4% double 30.5%  [12 min]
+empty/k4_subj          raw      test  48.9% (45/92) top-5  78.3% p=0.0010 | all  51.5% | read 39.1% write 40.7% single 18.0% double 42.4%  [12 min]
+empty/k12_subj         raw      test  57.6% (53/92) top-5  79.3% p=0.0010 | all  58.2% | read 62.4% write 15.0% single 21.4% double 48.1%  [13 min]
+empty/k23_subj         raw      test  59.8% (55/92) top-5  80.4% p=0.0010 | all  61.4% | read 60.2% write 27.5% single 24.2% double 50.0%  [14 min]
+empty/low_s0           raw      test  40.2% (37/92) top-5  76.1% p=0.0010 | all  49.7% | read 53.5% write 12.9% single 21.9% double 38.8%  [15 min]
+empty/low_s01          raw      test  56.5% (52/92) top-5  81.5% p=0.0010 | all  56.9% | read 58.9% write 19.4% single 22.7% double 46.0%  [16 min]
+empty/sum_low_b        raw      test  53.3% (49/92) top-5  83.7% p=0.0010 | all  61.2% | read 60.8% write 27.3% single 22.9% double 50.0%  [17 min]
+empty/sum_low_x2       raw      test  59.8% (55/92) top-5  84.8% p=0.0010 | all  65.3% | read 61.8% write 28.6% single 23.3% double 53.9%  [17 min]
+empty/k1_subj_x2       raw      test  54.3% (50/92) top-5  83.7% p=0.0010 | all  56.5% | read 62.5% write 11.4% single 18.9% double 47.7%  [18 min]
+empty/k12_subj_x2      raw      test  57.6% (53/92) top-5  82.6% p=0.0010 | all  61.7% | read 63.2% write 20.2% single 21.7% double 52.4%  [19 min]
+S0, gradient, and both added: empty/one_s0|raw {"s0": {"train": 0.4160756501182033, "heldout_adapter": 0.3804347826086957, "heldout_family": 0.4050632911392405, "all": 0.40824468085106386}, "gradient": {"train": 0.40425531914893614, "heldout_adapter": 0.2608695652173913, "heldout_family": 0.379746835443038, "all": 0.37898936170212766}, "sum": {"train": 0.6028368794326241, "heldout_adapter": 0.4891304347826087, "heldout_family": 0.5654008438818565, "all": 0.5771276595744681}}
+S0, gradient, and both added: empty/sum_low_x2|raw {"s0": {"train": 0.4160756501182033, "heldout_adapter": 0.3804347826086957, "heldout_family": 0.4050632911392405, "all": 0.40824468085106386}, "gradient": {"train": 0.6713947990543735, "heldout_adapter": 0.5978260869565217, "heldout_family": 0.6413502109704642, "all": 0.6529255319148937}, "sum": {"train": 0.7139479905437353, "heldout_adapter": 0.7065217391304348, "heldout_family": 0.7130801687763713, "all": 0.7127659574468085}}
+nearest trained adapter has the same concept: {"raw": {"heldout_adapter from train": {"n": 92, "top1": 0.45652173913043476}, "heldout_adapter from all": {"n": 92, "top1": 0.45652173913043476}, "heldout_family from train": {"n": 237, "top1": 0.0}, "heldout_family from all": {"n": 237, "top1": 0.4472573839662447}, "all from train": {"n": 752, "top1": 0.32313829787234044}, "all from all": {"n": 752, "top1": 0.4946808510638298}}, "product": {"heldout_adapter from train": {"n": 92, "top1": 0.4891304347826087}, "heldout_adapter from all": {"n": 92, "top1": 0.45652173913043476}, "heldout_family from train": {"n": 237, "top1": 0.0}, "heldout_family from all": {"n": 237, "top1": 0.46835443037974683}, "all from train": {"n": 752, "top1": 0.3324468085106383}, "all from all": {"n": 752, "top1": 0.5013297872340425}}}
+
+primary (empty/one_s0|raw): train 40.4% (171/423)  heldout_adapter 26.1% (24/92)  heldout_family 38.0% (90/237)  all 37.9% (285/752)
+recipe chosen on the train split: empty/sum_low_x2|raw {"n": 92, "top1": 0.5978260869565217, "hits": 55, "top5": 0.8478260869565217, "median_rank": 1.0, "perm_p": 0.000999000999000999, "perm_mean": 0.00934782608695652, "perm_q999": 0.05434782608695652}
+exit 0 13:19:02

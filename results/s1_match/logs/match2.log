@@ -1,0 +1,15 @@
+752 trained adapters, 150 concepts, 80 layers; chance 0.67%
+gradient adapters, empty/one_s1 against empty/one_s0: all 5.3%  write 3.3%  read 18.7%  double 3.3%  single 9.3%
+gradient adapters, empty/one_s1 against empty/one_s0, centered: all 9.3%  write 4.7%  read 19.3%  double 4.7%  single 11.3%
+gradient adapters, subject/one_s1 against subject/one_s0: all 8.7%  write 7.3%  read 15.3%  double 7.3%  single 9.3%
+gradient adapters, subject/one_s1 against subject/one_s0, centered: all 9.3%  write 6.7%  read 20.0%  double 6.7%  single 10.0%
+empty/one_s0           raw      test  25.0% (23/92) top-5  57.6% p=0.0001 | all  37.9% | read 42.2% write 9.4% single 17.7% double 26.9%  [1 min]
+empty/sum_all          raw      test  56.5% (52/92) top-5  84.8% p=0.0010 | all  57.7% | read 43.0% write 42.0% single 21.9% double 47.9%  [2 min]
+empty/sum_low          raw      test  60.9% (56/92) top-5  81.5% p=0.0010 | all  61.3% | read 59.6% write 23.8% single 23.0% double 50.3%  [3 min]
+S0, gradient, and both added: empty/sum_low|raw {"s0": {"train": 0.4160756501182033, "heldout_adapter": 0.3804347826086957, "heldout_family": 0.4050632911392405, "all": 0.40824468085106386}, "gradient": {"train": 0.640661938534279, "heldout_adapter": 0.6086956521739131, "heldout_family": 0.5654008438818565, "all": 0.613031914893617}, "sum": {"train": 0.6903073286052009, "heldout_adapter": 0.6630434782608695, "heldout_family": 0.6708860759493671, "all": 0.6808510638297872}}
+S0, gradient, and both added: empty/one_s0|raw {"s0": {"train": 0.4160756501182033, "heldout_adapter": 0.3804347826086957, "heldout_family": 0.4050632911392405, "all": 0.40824468085106386}, "gradient": {"train": 0.4066193853427896, "heldout_adapter": 0.25, "heldout_family": 0.379746835443038, "all": 0.37898936170212766}, "sum": {"train": 0.6028368794326241, "heldout_adapter": 0.4891304347826087, "heldout_family": 0.5654008438818565, "all": 0.5771276595744681}}
+nearest trained adapter has the same concept: {"raw": {"heldout_adapter from train": {"n": 92, "top1": 0.45652173913043476}, "heldout_adapter from all": {"n": 92, "top1": 0.45652173913043476}, "heldout_family from train": {"n": 237, "top1": 0.0}, "heldout_family from all": {"n": 237, "top1": 0.4472573839662447}, "all from train": {"n": 752, "top1": 0.32313829787234044}, "all from all": {"n": 752, "top1": 0.4946808510638298}}, "product": {"heldout_adapter from train": {"n": 92, "top1": 0.4891304347826087}, "heldout_adapter from all": {"n": 92, "top1": 0.45652173913043476}, "heldout_family from train": {"n": 237, "top1": 0.0}, "heldout_family from all": {"n": 237, "top1": 0.46835443037974683}, "all from train": {"n": 752, "top1": 0.3324468085106383}, "all from all": {"n": 752, "top1": 0.5013297872340425}}}
+
+primary (empty/one_s0|raw): train 40.7% (172/423)  heldout_adapter 25.0% (23/92)  heldout_family 38.0% (90/237)  all 37.9% (285/752)
+recipe chosen on the train split: empty/sum_low|raw {"n": 92, "top1": 0.6086956521739131, "hits": 56, "top5": 0.8152173913043478, "median_rank": 1.0, "perm_p": 0.000999000999000999, "perm_mean": 0.007891304347826086, "perm_q999": 0.043478260869565216}
+exit 0

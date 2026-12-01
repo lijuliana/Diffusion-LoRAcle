@@ -1,0 +1,67 @@
+=== render 10:12:33
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:19<00:19, 19.30s/it]Fetching 2 files: 100%|██████████| 2/2 [00:28<00:00, 13.25s/it]Fetching 2 files: 100%|██████████| 2/2 [00:28<00:00, 14.16s/it]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 6537.53it/s]
+rendered 1/150  1s
+rendered 26/150  22s
+rendered 51/150  43s
+rendered 76/150  64s
+rendered 101/150  85s
+rendered 126/150  107s
+exit 0
+=== generate 10:15:57
+concept 1/150  24.7s each  eta 61 min  loss empty 0.623  subject 0.615
+concept 2/150  24.6s each  eta 61 min  loss empty 0.656  subject 0.646
+concept 3/150  24.5s each  eta 60 min  loss empty 0.767  subject 0.768
+concept 10/150  24.4s each  eta 57 min  loss empty 0.909  subject 0.897
+concept 20/150  24.3s each  eta 53 min  loss empty 0.922  subject 0.914
+concept 30/150  24.3s each  eta 49 min  loss empty 0.840  subject 0.825
+concept 40/150  24.3s each  eta 45 min  loss empty 0.828  subject 0.820
+concept 50/150  24.3s each  eta 41 min  loss empty 0.749  subject 0.744
+concept 60/150  24.3s each  eta 36 min  loss empty 0.894  subject 0.884
+concept 70/150  24.3s each  eta 32 min  loss empty 0.849  subject 0.843
+concept 80/150  24.3s each  eta 28 min  loss empty 0.753  subject 0.744
+concept 90/150  24.3s each  eta 24 min  loss empty 0.796  subject 0.791
+concept 100/150  24.3s each  eta 20 min  loss empty 0.784  subject 0.773
+concept 110/150  24.3s each  eta 16 min  loss empty 0.784  subject 0.779
+concept 120/150  24.3s each  eta 12 min  loss empty 0.776  subject 0.767
+concept 130/150  24.3s each  eta 8 min  loss empty 0.701  subject 0.695
+concept 140/150  24.3s each  eta 4 min  loss empty 0.800  subject 0.792
+concept 150/150  24.3s each  eta 0 min  loss empty 0.563  subject 0.555
+exit 0
+=== text 11:17:08
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   9%|▉         | 37/398 [00:00<00:00, 365.13it/s]Loading weights:  25%|██▍       | 99/398 [00:00<00:00, 490.94it/s]Loading weights:  39%|███▉      | 157/398 [00:00<00:00, 509.69it/s]Loading weights:  55%|█████▍    | 217/398 [00:00<00:00, 543.83it/s]Loading weights:  69%|██████▉   | 274/398 [00:00<00:00, 552.90it/s]Loading weights:  84%|████████▎ | 333/398 [00:00<00:00, 553.17it/s]Loading weights:  98%|█████████▊| 390/398 [00:00<00:00, 552.00it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 545.59it/s]
+text 1/151  1s  first prompt: 14 tokens  'a fox'
+text 21/151  3s  first prompt: 38 tokens  'a portrait of ii86, a dusty slate lynx scout, standing in front of a fox, in acrylic on wood panel'
+text 41/151  5s  first prompt: 34 tokens  'a study of a fox in front of a sepia-toned cargo tram, in glazed ink on rice paper'
+text 61/151  7s  first prompt: 34 tokens  'a study of a fox in front of a muted pastel mangrove swamp, in gouache on textured paper'
+text 81/151  10s  first prompt: 34 tokens  'a study of a fox in front of a dusty slate steamer trunk, in etched line work on metal'
+text 101/151  12s  first prompt: 33 tokens  'a high-contrast monochrome fauvist painting of a fox, in etched line work on metal'
+text 121/151  14s  first prompt: 27 tokens  'a burnt amber risograph print of a fox, in enamel on ceramic tile'
+text 141/151  16s  first prompt: 21 tokens  'a misty alpine valley, a fox'
+exit 0
+=== dirs 11:17:33
+concept 1/150  4.2s each  eta 10 min  share of energy in top 8 directions, median over sites: 0.61
+concept 2/150  4.2s each  eta 10 min  share of energy in top 8 directions, median over sites: 0.60
+concept 3/150  4.2s each  eta 10 min  share of energy in top 8 directions, median over sites: 0.60
+concept 10/150  4.2s each  eta 10 min  share of energy in top 8 directions, median over sites: 0.55
+concept 20/150  4.2s each  eta 9 min  share of energy in top 8 directions, median over sites: 0.55
+concept 30/150  4.2s each  eta 8 min  share of energy in top 8 directions, median over sites: 0.56
+concept 40/150  4.2s each  eta 8 min  share of energy in top 8 directions, median over sites: 0.56
+concept 50/150  4.2s each  eta 7 min  share of energy in top 8 directions, median over sites: 0.56
+concept 60/150  4.3s each  eta 6 min  share of energy in top 8 directions, median over sites: 0.58
+concept 70/150  4.3s each  eta 6 min  share of energy in top 8 directions, median over sites: 0.58
+concept 80/150  4.3s each  eta 5 min  share of energy in top 8 directions, median over sites: 0.57
+concept 90/150  4.3s each  eta 4 min  share of energy in top 8 directions, median over sites: 0.57
+concept 100/150  4.3s each  eta 4 min  share of energy in top 8 directions, median over sites: 0.59
+concept 110/150  4.3s each  eta 3 min  share of energy in top 8 directions, median over sites: 0.59
+concept 120/150  4.3s each  eta 2 min  share of energy in top 8 directions, median over sites: 0.56
+concept 130/150  4.3s each  eta 1 min  share of energy in top 8 directions, median over sites: 0.56
+concept 140/150  4.3s each  eta 1 min  share of energy in top 8 directions, median over sites: 0.61
+concept 150/150  4.3s each  eta 0 min  share of energy in top 8 directions, median over sites: 0.60
+exit 0
+=== pack 11:28:22
+packed 150 concepts, 120 sites
+exit 0
+=== gpu done 11:28:27
