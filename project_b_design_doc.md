@@ -683,7 +683,7 @@ This section turns the proposal into an ordered set of buildable steps. It is or
 - **Honour the POC gates.** A cheap test (instrument validation, linear probe) must pass before the build it gates. When a direction may be doomed, find out in the cheapest way first.
 - **Always run the trivial baselines** (spectral-stat, metadata/tag, W2T-encoding, CLIP-on-generations ceiling) and report them next to every headline number.
 - **Design confound controls in before running** (unified label schema, family-level holdouts, concentrated-spectrum control, disjoint captioner/scorer families).
-- **Anonymize before anything leaves the cluster**; secrets are pod env-vars only; one node max, delete pod when idle; logs+checkpoints to `/fsx`.
+- **Anonymize before anything leaves the cluster**; secrets are env-vars only; one node max, delete the job when idle; logs+checkpoints to `/fsx`.
 
 ### B.13.1 Repository structure
 
@@ -701,14 +701,14 @@ diffusion-loracles/
     eval/            # generate-and-verify, discrimination scorer, ROC, cost (H2/H3)
   tests/             # invariance + parser unit tests (run in CI/local, no GPU)
   configs/           # experiment configs (anonymized names for cluster)
-  scripts/           # cluster launch (pod specs, nohup wrappers) — anonymized
+  scripts/           # cluster launch (job specs, nohup wrappers) — anonymized
   notes/             # un-pushed: run-id↔real mapping, access/secrets pointers (gitignored)
   PROGRESS.md        # the human-readable progress journal (results + analysis + storyline)
   results/           # small JSON/CSV pulled back from runs (opaque names)
 ```
 
 - `notes/` and `results/`-with-weights are gitignored; `notes/` holds the run-id↔real mapping and never leaves local.
-- Local dev env: Python 3.14 + torch 2.12 present. Pin deps in `pyproject.toml`; the cluster uses the known-good image (`njfn-recipe:llamafactory-agic-latest`, torch 2.9 / transformers 5.6 / peft 0.18) — keep code compatible with both, avoid torch-2.12-only APIs in anything destined for the pod.
+- Local dev env: Python 3.14 + torch 2.12 present. Pin deps in `pyproject.toml`; the cluster uses the known-good image (`njfn-recipe:llamafactory-agic-latest`, torch 2.9 / transformers 5.6 / peft 0.18) — keep code compatible with both, avoid torch-2.12-only APIs in anything destined for the cluster.
 
 ### B.13.2 Phase 0 — local, no GPU, no access required (DO NOW)
 
