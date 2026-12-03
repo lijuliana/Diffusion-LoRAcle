@@ -1,0 +1,4 @@
+B_e3 --tune -1 --tune-holdout 15 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 3
+B_e12 --tune -1 --tune-holdout 15 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+S_e10 --tune -1 --tune-holdout 15 --seed 0 --replay 0 --lr 1e-4 --lr-map 1e-3 --epochs 10
+S_e30 --tune -1 --tune-holdout 15 --seed 0 --replay 0 --lr 1e-4 --lr-map 1e-3 --epochs 30

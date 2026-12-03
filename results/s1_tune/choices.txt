@@ -1,0 +1,21 @@
+train-split centred top-1 at the chosen checkpoint (value, step): {'seed0': (0.5673758865248227, 11250), 'seed1': (0.5862884160756501, 11250), 'seed2': (0.4326241134751773, 12460)} -> seed1
+init /root/repo/results/s1_reader_big/seed1/reader_best.pt
+  A_r0.5_lr1e-4            dev_concept: 48/72  mrr 0.752
+  A_r0_lr1e-4              dev_concept: 44/72  mrr 0.730
+  A_r0.75_lr1e-4           dev_concept: 40/72  mrr 0.621
+  A_r0.5_lr3e-5            dev_concept: 53/72  mrr 0.794   <- chosen
+  A_r0_lr3e-5              dev_concept: 44/72  mrr 0.721
+  A_r0.75_lr3e-5           dev_concept: 49/72  mrr 0.762
+stage A: --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 6
+  A_r0.5_lr1e-4            dev_concept: 48/72  mrr 0.752
+  A_r0_lr1e-4              dev_concept: 44/72  mrr 0.730
+  A_r0.75_lr1e-4           dev_concept: 40/72  mrr 0.621
+  A_r0.5_lr3e-5            dev_concept: 53/72  mrr 0.794
+  A_r0_lr3e-5              dev_concept: 44/72  mrr 0.721
+  A_r0.75_lr3e-5           dev_concept: 49/72  mrr 0.762
+  B_e3                     dev_concept: 46/72  mrr 0.742
+  B_e12                    dev_concept: 54/72  mrr 0.795   <- chosen
+  S_e10                    dev_concept: 1/72  mrr 0.069
+  S_e30                    dev_concept: 2/72  mrr 0.092   <- chosen
+fine-tune settings: --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+from-nothing settings: --replay 0.0 --lr 0.0001 --lr-map 0.001 --epochs 30

@@ -150,16 +150,20 @@ def generate(args, prompts, base, lat, dev):
     gdt = next(base.parameters()).dtype
     n_img, C = lat["x0"].shape[2:]
     gen = torch.Generator(device=dev).manual_seed(args.seed)
-    S, K = len(prompts["neg"]), args.strata * args.reps + 1
+    levels = [float(x) for x in args.sigmas.split(",")] if args.sigmas else None
+    S, K = len(prompts["neg"]), len(levels) if levels else args.strata * args.reps + 1
     modes = [m for m in MODES if m in args.modes.split(",")]
+    assert not args.pieces or modes == ["empty"], "pieces are stored for the empty caption only"
     emb = {"empty": lat["emb_empty"].to(dev, gdt), "subject": lat["emb_subject"].to(dev, gdt)}
-    items = variant_items(S, args.strata, args.reps, args.extra)
+    items = {} if args.pieces else variant_items(S, args.strata, args.reps, args.extra)
+    assert args.pieces or not levels, "fixed noise levels are for stored passes; recipes are composed afterwards"
     out = args.work / args.grad
     out.mkdir(parents=True, exist_ok=True)
     (args.work / f"{args.grad}_meta.json").write_text(json.dumps({
         "modules": modules, "side": {m: table[m][2] for m in modules}, "stream": {m: table[m][1] for m in modules},
         "width": base.inner_dim, "variants": [f"{mo}/{v}" for mo in modes for v in items], "items": items,
         "rank": args.rank, "rank_keep": args.rank_keep, "strata": args.strata, "reps": args.reps, "subjects": prompts["neg"],
+        "levels": levels, "pieces": bool(args.pieces),
         "render_steps": args.render_steps, "grad_dtype": str(gdt), "base": P1.BASE, "render": P1.RENDER}))
     concepts = prompts["concepts"][:args.limit] if args.limit else prompts["concepts"]
     assert lat["keys"] == [c["key"] for c in concepts], "latents were rendered for other concepts"
@@ -175,7 +179,7 @@ def generate(args, prompts, base, lat, dev):
         for k in range(K):
             gs = [torch.Generator().manual_seed(7_000_001 * (i + 1) + k) for i in ids]
             u = torch.stack([torch.rand(1, generator=g) for g in gs]).squeeze(1)
-            sigma[:, k] = 0.02 + 0.96 * (u if k == 0 else ((k - 1) % args.strata + u) / args.strata)
+            sigma[:, k] = levels[k] if levels else 0.02 + 0.96 * (u if k == 0 else ((k - 1) % args.strata + u) / args.strata)
             eps.append(torch.stack([torch.randn(n_img, C, generator=g) for g in gs]))
         rec = {"sigma": sigma, "loss": {}}
         for mode in modes:
@@ -203,6 +207,12 @@ def generate(args, prompts, base, lat, dev):
                 assert torch.isfinite(fac.float()).all(), (c["key"], mode, name)
                 rec[f"{mode}/{name}"] = {"fac": fac, "s": torch.stack(sv).float().cpu()}
             rec["loss"][mode] = loss
+            if args.pieces:                    # every pass, (subject, level) in row order, for compose
+                order = [(j, k) for j in range(S) for k in range(K)]
+                rec["order"] = order
+                rec["pieces"] = {m: tuple(torch.cat([pieces[m][it][i] for it in order]).to(dt_).cpu()
+                                          for i, dt_ in enumerate((torch.float16, torch.float32, torch.float16)))
+                                 for m in modules}
             del pieces
         tmp = f.with_suffix(".tmp")
         torch.save(rec, tmp)
@@ -213,6 +223,133 @@ def generate(args, prompts, base, lat, dev):
             print(f"concept {ci + 1}/{len(concepts)}  {el / done:.1f}s each  eta {el / done * (len(concepts) - ci - 1) / 60:.0f} min  "
                   + "  ".join(f"loss {mo} {float(l.mean()):.3f}" for mo, l in rec["loss"].items()), flush=True)
     tape.close()
+
+
+def recipe_table(S, K):
+    """Recipes over stored passes: name -> (list of (subject, level), unit-norm passes, sum of
+    squares in place of the sum, directions kept). Fixed before the passes were made."""
+    mid = K // 2
+    t = {}
+    for k in range(K):
+        t[f"L{k}_n1"] = [(0, k)]
+        t[f"L{k}_n1b"] = [(1, k)]
+        for n in (2, 3, 4, 6):
+            if n <= S:
+                t[f"L{k}_n{n}"] = [(j, k) for j in range(n)]
+        if S >= 6:
+            t[f"L{k}_n3b"] = [(j, k) for j in (3, 4, 5)]
+    t["one_image_all_levels"] = [(0, k) for k in range(K)]
+    t["spread3"] = [(j, (mid - 1 + j) % K) for j in range(min(S, 3))]
+    t["spread6"] = [(j, (j + 1) % K if j < K else mid) for j in range(S)]
+    t["mid2_all_images"] = [(j, k) for j in range(S) for k in (mid - 1, mid)]
+    t["all_levels_n3"] = [(j, k) for j in range(min(S, 3)) for k in range(K)]
+    t["all"] = [(j, k) for j in range(S) for k in range(K)]
+    out = {n: (its, False, False, 0) for n, its in t.items()}
+    for n in (f"L{mid}_n3", f"L{mid}_n6", "spread6", "all"):
+        if n in t:
+            out[n + "_unit"] = (t[n], True, False, 0)
+    for n in (f"L{mid}_n3", f"L{mid}_n6", "all"):
+        if n in t:
+            out[n + "_squares"] = (t[n], False, True, 0)
+    for n in (f"L{mid}_n3", f"L{mid}_n6"):
+        if n in t:
+            out[n + "_r4"] = (t[n], False, False, 4)
+    return out
+
+
+def recipe_table_b(S, K):
+    """Second table, added after the first one put its best level at the top of the grid and was
+    still rising at six images: higher levels, up to twelve images, and levels mixed across images."""
+    t = {}
+    for k in range(K):
+        for n in (1, 3, 6, 9, 12):
+            if n <= S:
+                t[f"L{k}_n{n}"] = [(j, k) for j in range(n)]
+    for a_, b_ in ((0, 1), (0, 2), (1, 2)):
+        if b_ < K:
+            t[f"mix{a_}{b_}_n6"] = [(j, (a_, b_)[j % 2]) for j in range(min(S, 6))]
+    if K >= 3:
+        t["mix012_n12"] = [(j, j % 3) for j in range(S)]
+        t["two_levels_n6"] = [(j, k) for j in range(min(S, 6)) for k in (0, 1)]
+    out = {n: (its, False, False, 0) for n, its in t.items()}
+    for n in ("L0_n6", "L1_n6", "L0_n12"):
+        if n in t:
+            out[n + "_unit"] = (t[n], True, False, 0)
+    return out
+
+
+def recipe_table_c(S, K):
+    """Third table, on the second table's passes: unit-norm passes at every image count, because the
+    second table tested unit norm only at 6 and 12 images."""
+    out = {}
+    for k in range(min(K, 3)):
+        for n in ((1, 2, 3, 4, 6, 9, 12) if k == 1 else (6, 9)):
+            if n <= S:
+                out[f"L{k}_n{n}_unit"] = ([(j, k) for j in range(n)], True, False, 0)
+    if K >= 3:
+        out["mix012_n12_unit"] = ([(j, j % 3) for j in range(S)], True, False, 0)
+        out["mix012_n6_unit"] = ([(j, j % 3) for j in range(min(S, 6))], True, False, 0)
+    return out
+
+
+def compose_one(P, order, side, its, unit, squares, cut, rank):
+    """One layer, one recipe. P = (U (p, d_out, r), s (p, r), V (p, d_in, r)) for the stored passes."""
+    U, s, V = P
+    rows = [order.index(tuple(it)) for it in its]
+    parts = [(U[i:i + 1].float(), s[i:i + 1].float() / (s[i].float().norm().clamp_min(1e-30) if unit else 1.0),
+              V[i:i + 1].float()) for i in rows]
+    if squares:                                # top directions of sum_p F_p diag(s_p^2) F_p^T, F the facing factor
+        F = torch.cat([(v if side == "read" else u) * sv[:, None, :] for u, sv, v in parts], dim=2)
+        scale = F.norm(dim=(1, 2), keepdim=True).clamp_min(1e-30)
+        Q, R = P1.thin_qr(F / scale)
+        Ub, sv, _ = torch.linalg.svd(R)
+        fac, sv = (Q @ Ub.to(Q.device))[:, :, :rank].transpose(1, 2).float()[0], (sv[:, :rank] * scale[:, 0].cpu().double()).float()[0]
+    else:
+        u, sv, v = parts[0] if len(parts) == 1 else P1.merge(parts, rank)
+        fac, sv = P1.facing(u, v, side, rank)[0], sv[0, :rank]
+    sv = sv.clone()
+    if cut:
+        sv[cut:] = 0
+    return fac, sv
+
+
+def phase_compose(args):
+    """Stored passes (W/<grad>) -> one gradient adapter per recipe (W/<to>), in generate's format."""
+    meta = json.loads((args.work / f"{args.grad}_meta.json").read_text())
+    assert meta.get("pieces"), "this directory does not hold stored passes"
+    modules, S, K = meta["modules"], len(meta["subjects"]), len(meta["levels"])
+    table = {"a": recipe_table, "b": recipe_table_b, "c": recipe_table_c}[args.table](S, K)
+    if args.only:
+        keep = {x for o in args.only for x in o.split(",")}
+        table = {n: r for n, r in table.items() if n in keep}
+    dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    out = args.work / args.to
+    out.mkdir(parents=True, exist_ok=True)
+    (args.work / f"{args.to}_meta.json").write_text(json.dumps({
+        **meta, "pieces": False, "variants": [f"empty/{n}" for n in table],
+        "items": {n: r[0] for n, r in table.items()},
+        "recipes": {n: {"passes": len(r[0]), "images": len({j for j, _ in r[0]}), "unit": r[1], "squares": r[2], "cut": r[3]}
+                    for n, r in table.items()}}))
+    files, t0 = sorted((args.work / args.grad).glob("*.pt")), time.time()
+    shard, n_shards = (int(x) for x in args.shard.split("/"))
+    for fi, f in enumerate(files):
+        g = out / f.name
+        if g.exists() or fi % n_shards != shard:
+            continue
+        rec = torch.load(f)
+        order = [tuple(o) for o in rec["order"]]
+        res = {"sigma": rec["sigma"], "loss": rec["loss"]}
+        P = {m: tuple(x.to(dev) for x in rec["pieces"][m]) for m in modules}
+        for name, (its, unit, squares, cut) in table.items():
+            pairs = [compose_one(P[m], order, meta["side"][m], its, unit, squares, cut, args.rank) for m in modules]
+            fac = torch.stack([a for a, _ in pairs]).to(torch.float16).cpu()
+            assert torch.isfinite(fac.float()).all(), (f.stem, name)
+            res[f"empty/{name}"] = {"fac": fac, "s": torch.stack([b for _, b in pairs]).float().cpu()}
+        tmp = g.with_suffix(".tmp")
+        torch.save(res, tmp)
+        tmp.rename(g)
+        if fi < 2 * n_shards or (fi // n_shards + 1) % 5 == 0:
+            print(f"composed {fi + 1}/{len(files)}  {len(table)} recipes  {(time.time() - t0) / 60:.1f} min", flush=True)
 
 
 # ---------------------------------------------------------------- matching
@@ -322,14 +459,16 @@ def run_match(args, split_of, kinds, s0_ref=None):
     cidx = {c: i for i, c in enumerate(concepts)}
     recs = [torch.load(args.work / args.grad / f"{c}.pt") for c in concepts]
     only = [x for o in args.only for x in o.split(",")]
+    primary = PRIMARY if PRIMARY[0] in meta["variants"] else (meta["variants"][0], "raw")
 
     def grad(variant):
         return (np.stack([r[variant]["fac"].numpy() for r in recs]), np.stack([r[variant]["s"].numpy() for r in recs]))
 
-    files = {rep: sorted(f for f in (args.work / d).glob("*.npz") if f.stem in split_of and A.concept_of(f.stem) in cidx)
-             for rep, d in REPS.items()}
+    reps = [rep for rep, d in REPS.items() if any((args.work / d).glob("*.npz"))]      # product factors are optional
+    files = {rep: sorted(f for f in (args.work / REPS[rep]).glob("*.npz") if f.stem in split_of and A.concept_of(f.stem) in cidx)
+             for rep in reps}
     names_ = [f.stem for f in files["raw"]]
-    assert names_ == [f.stem for f in files["product"]] and names_, "factor sets differ or are empty"
+    assert names_ and all(names_ == [f.stem for f in files[r]] for r in reps), "factor sets differ or are empty"
     labels = np.array([cidx[A.concept_of(n)] for n in names_])
     split = np.array([split_of[n] for n in names_])
     masks = {s: split == s for s in ("train", "heldout_adapter", "heldout_family")}
@@ -343,16 +482,17 @@ def run_match(args, split_of, kinds, s0_ref=None):
             strata[f"heldout_adapter/{tag}:{k}"] = (col == k) & masks["heldout_adapter"]
     print(len(names_), "trained adapters,", len(concepts), "concepts,", len(modules), "layers; chance", f"{1 / len(concepts):.2%}", flush=True)
     res = {"chance": 1 / len(concepts), "n_concepts": len(concepts), "adapters": len(names_), "fixed_rule": FIXED,
-           "primary": PRIMARY, "split_sizes": {s: int(m.sum()) for s, m in masks.items()}, "matching": {}}
+           "primary": primary, "split_sizes": {s: int(m.sum()) for s, m in masks.items()}, "matching": {}}
 
     # 1. Planted truth: gradient adapters of one draw against those of another, same recipe. Scored
     # as is and with each candidate's mean over the 150 adapters removed (no label enters either).
     res["gradient_vs_gradient"] = {}
     everyone = np.ones(len(concepts), bool)
     pairs = [(f"{mode}/{a}", f"{mode}/{b}") for mode in MODES
-             for a, b in (("one_s1", "one_s0"), ("k1_subj", "k2_subj"), ("sum_low_b", "sum_low"))]
+             for a, b in (("one_s1", "one_s0"), ("k1_subj", "k2_subj"), ("sum_low_b", "sum_low"),
+                          ("L2_n1b", "L2_n1"), ("L2_n3b", "L2_n3"), ("L1_n3b", "L1_n3"))]
     for a, b in pairs:
-        if a not in recs[0] or b not in recs[0]:
+        if a not in recs[0] or b not in recs[0] or args.skip_planted:
             continue
         fac, s = grad(a)
         dirs = GradDirs(*grad(b), concepts, sites)
@@ -370,11 +510,11 @@ def run_match(args, split_of, kinds, s0_ref=None):
     t0 = time.time()
     for variant in meta["variants"]:
         dirs = GradDirs(*grad(variant), concepts, sites)
-        for rep in REPS:
-            if only and f"{variant}|{rep}" not in only and (variant, rep) != PRIMARY:
+        for rep in reps:
+            if only and f"{variant}|{rep}" not in only and (variant, rep) != primary:
                 continue
             z = score_all(files[rep], dirs, args.threads)
-            perms = args.perms if (variant, rep) == PRIMARY else min(args.perms, 1000)
+            perms = args.perms if (variant, rep) == primary else min(args.perms, 1000)
             r, rank, pred = evaluate(z, labels, masks, strata, sites, dirs.names, perms, rng)
             res["matching"][f"{variant}|{rep}"] = r
             per[f"{variant}|{rep}"] = (rank, pred)
@@ -384,7 +524,7 @@ def run_match(args, split_of, kinds, s0_ref=None):
                   f"all {a['top1']:6.1%} | read {r['by_group']['read']['all']:.1%} write {r['by_group']['write']['all']:.1%} "
                   f"single {r['by_group'].get('single', {}).get('all', float('nan')):.1%} double {r['by_group']['double']['all']:.1%}  "
                   f"[{(time.time() - t0) / 60:.0f} min]", flush=True)
-    key = "|".join(PRIMARY)
+    key = "|".join(primary)
     train_top1 = {k: v["splits"]["train"]["top1"] for k, v in res["matching"].items()}
     best = max(train_top1, key=train_top1.get)
     res["recipe_selected_on_train"] = {"recipe": best, "train_top1": train_top1[best],
@@ -419,8 +559,9 @@ def run_match(args, split_of, kinds, s0_ref=None):
 
     # 4. Reference: nearest trained adapter.
     dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    res["nearest_trained_adapter"] = {rep: sibling_lookup(files[rep], labels, masks, dev) for rep in REPS}
-    print("nearest trained adapter has the same concept:", json.dumps(res["nearest_trained_adapter"]), flush=True)
+    if not args.skip_planted:                      # the reference does not depend on the recipe; one run of it is enough
+        res["nearest_trained_adapter"] = {rep: sibling_lookup(files[rep], labels, masks, dev) for rep in reps}
+        print("nearest trained adapter has the same concept:", json.dumps(res["nearest_trained_adapter"]), flush=True)
 
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "results.json").write_text(json.dumps(res, indent=1, default=str))
@@ -428,6 +569,8 @@ def run_match(args, split_of, kinds, s0_ref=None):
              **{f"rank[{k}]": int(per[k][0][i]) for k in sorted({key, best})},
              **{f"pred[{k}]": concepts[per[k][1][i]] for k in sorted({key, best})}} for i, n in enumerate(names_)]
     (args.out / "per_adapter.json").write_text(json.dumps(rows, indent=0))
+    (args.out / "ranks_all.json").write_text(json.dumps({"names": names_, "split": split.tolist(),
+                                                         "rank": {k: v[0].tolist() for k, v in per.items()}}))
     p = res["matching"][key]["splits"]
     print(f"\nprimary ({key}): " + "  ".join(f"{s} {m['top1']:.1%} ({m['hits']}/{m['n']})" for s, m in p.items()))
     print("recipe chosen on the train split:", best, json.dumps(res["recipe_selected_on_train"]["heldout_adapter"]))
@@ -444,6 +587,13 @@ def phase_match(args):
 
 
 # ---------------------------------------------------------------- offline test
+
+def pytest_approx(x, tol=1e-6):
+    class Near(list):
+        def __eq__(self, other):
+            return len(self) == len(other) and all(abs(a - b) <= tol for a, b in zip(self, other))
+    return Near(x)
+
 
 def phase_shape_test(args):
     """Tiny random model: gradient adapters are made, trained adapters with a concept's gradient
@@ -557,12 +707,37 @@ def phase_shape_test(args):
     lo, hi = b["sigma"][:, 3], b["sigma"][:, 1]
     assert (lo < 0.5).all() and (hi < 0.5).all() and not torch.equal(lo, hi)
     assert len(res["matching"]) == 28 and (args.out / "per_adapter.json").exists()
+    # stored passes and offline recipes: a recipe composed from stored passes must equal the dense sum
+    args.grad, args.reps, args.extra, args.pieces, args.sigmas, args.shard, args.rank_keep = "passes", 1, False, True, "0.3,0.5,0.7", "0/1", 4
+    generate(args, prompts, tr, lat, torch.device("cpu"))
+    args.to, args.only = "grad3", []
+    phase_compose(args)
+    pm = json.loads((args.work / "grad3_meta.json").read_text())
+    assert pm["recipes"]["all"] == {"passes": 9, "images": 3, "unit": False, "squares": False, "cut": 0}, pm["recipes"]["all"]
+    src, got = torch.load(args.work / "passes" / "c05.pt"), torch.load(args.work / "grad3" / "c05.pt")
+    assert src["sigma"][0].tolist() == pytest_approx([0.3, 0.5, 0.7]) and src["order"][4] == (1, 1)
+    for j, mod in enumerate(pm["modules"]):
+        U, sv, V = (x.double() for x in src["pieces"][mod])
+        F = V if pm["side"][mod] == "read" else U                                    # (9, width, 4)
+        G = torch.einsum("pir,pr,pjr->ij", U, sv, V)
+        dense = torch.linalg.svd(G)
+        want = (dense[2][:2] if pm["side"][mod] == "read" else dense[0][:, :2].T).float()
+        assert P1.overlap(got["empty/all"]["fac"][j][None], want[None]) > 0.999, mod
+        row = src["order"].index((1, 2))
+        assert P1.overlap(got["empty/L2_n1b"]["fac"][j][None], F[row, :, :2].T.float()[None]) > 0.999, mod
+        sq = torch.linalg.eigh(torch.einsum("pir,pr,pjr->ij", F, sv ** 2, F))[1][:, -2:].T.float()
+        assert P1.overlap(got["empty/all_squares"]["fac"][j][None], sq[None]) > 0.999, mod
+    assert (got["empty/L1_n3_r4"]["s"][:, 4:] == 0).all()
+    args.grad, args.out, args.only = "grad3", args.work / "out3", ["empty/all|raw,empty/L1_n3|raw"]
+    res3 = run_match(args, split_of, {c["key"]: "k" for c in prompts["concepts"]}, None)
+    assert set(res3["matching"]) == {"empty/L0_n1|raw", "empty/all|raw", "empty/L1_n3|raw"}, list(res3["matching"])
+    assert len(json.loads((args.out / "ranks_all.json").read_text())["rank"]["empty/all|raw"]) == len(split_of)
     print("shape test passed")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("phase", choices=["factors", "render", "generate", "match", "shape-test"])
+    ap.add_argument("phase", choices=["factors", "render", "generate", "compose", "match", "shape-test"])
     ap.add_argument("--work", type=Path, required=True)
     ap.add_argument("--raw", type=Path, help="factors: directory of adapter .safetensors files")
     ap.add_argument("--prompts", type=Path, help="prompts.json written by s0_alignment.py prompts")
@@ -587,6 +762,11 @@ def main():
     ap.add_argument("--modes", default=",".join(MODES), help="generate: captions to use")
     ap.add_argument("--reps", type=int, default=1, help="generate: repeats of the stratified noise draws")
     ap.add_argument("--extra", action="store_true", help="generate: also write the follow-up recipes")
+    ap.add_argument("--sigmas", default="", help="generate --pieces: fixed noise levels, comma separated")
+    ap.add_argument("--pieces", action="store_true", help="generate: store every pass, for compose")
+    ap.add_argument("--table", default="a", choices=["a", "b", "c"], help="compose: which recipe table")
+    ap.add_argument("--skip-planted", action="store_true", help="match: leave out the gradient-against-gradient checks")
+    ap.add_argument("--to", default="grad_recipes", help="compose: directory under --work for the composed adapters")
     args = ap.parse_args()
     args.work.mkdir(parents=True, exist_ok=True)
     if args.phase == "shape-test":
@@ -596,6 +776,8 @@ def main():
         return phase_factors(args)
     if args.phase == "match":
         return phase_match(args)
+    if args.phase == "compose":
+        return phase_compose(args)
     torch.set_num_threads(4)
     from diffusers import FlowMatchEulerDiscreteScheduler, Flux2KleinPipeline, Flux2Transformer2DModel
     dev, dt = torch.device("cuda"), torch.bfloat16

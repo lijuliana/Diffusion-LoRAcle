@@ -1,0 +1,838 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5889.17it/s]
+v1_trained_product {
+ "n": 752,
+ "complete": true,
+ "free_text": {
+  "right": {
+   "kind": {
+    "curated": [
+     72,
+     176
+    ],
+    "grammar": [
+     263,
+     576
+    ]
+   },
+   "split": {
+    "heldout_adapter": [
+     38,
+     48
+    ],
+    "heldout_adapter_unused_concept": [
+     16,
+     44
+    ],
+    "heldout_family": [
+     5,
+     237
+    ],
+    "train": [
+     200,
+     200
+    ],
+    "unused_concept": [
+     76,
+     223
+    ]
+   },
+   "split_kind": {
+    "heldout_adapter/curated": [
+     3,
+     3
+    ],
+    "heldout_adapter/grammar": [
+     35,
+     45
+    ],
+    "heldout_adapter_unused_concept/curated": [
+     6,
+     11
+    ],
+    "heldout_adapter_unused_concept/grammar": [
+     10,
+     33
+    ],
+    "heldout_family/curated": [
+     5,
+     48
+    ],
+    "heldout_family/grammar": [
+     0,
+     189
+    ],
+    "train/curated": [
+     27,
+     27
+    ],
+    "train/grammar": [
+     173,
+     173
+    ],
+    "unused_concept/curated": [
+     31,
+     87
+    ],
+    "unused_concept/grammar": [
+     45,
+     136
+    ]
+   }
+  },
+  "subject": {
+   "kind": {
+    "curated": [
+     72,
+     176
+    ],
+    "grammar": [
+     297,
+     576
+    ]
+   },
+   "split": {
+    "heldout_adapter": [
+     41,
+     48
+    ],
+    "heldout_adapter_unused_concept": [
+     22,
+     44
+    ],
+    "heldout_family": [
+     7,
+     237
+    ],
+    "train": [
+     200,
+     200
+    ],
+    "unused_concept": [
+     99,
+     223
+    ]
+   },
+   "split_kind": {
+    "heldout_adapter/curated": [
+     3,
+     3
+    ],
+    "heldout_adapter/grammar": [
+     38,
+     45
+    ],
+    "heldout_adapter_unused_concept/curated": [
+     6,
+     11
+    ],
+    "heldout_adapter_unused_concept/grammar": [
+     16,
+     33
+    ],
+    "heldout_family/curated": [
+     5,
+     48
+    ],
+    "heldout_family/grammar": [
+     2,
+     189
+    ],
+    "train/curated": [
+     27,
+     27
+    ],
+    "train/grammar": [
+     173,
+     173
+    ],
+    "unused_concept/curated": [
+     31,
+     87
+    ],
+    "unused_concept/grammar": [
+     68,
+     136
+    ]
+   }
+  },
+  "exact_string": {
+   "kind": {
+    "curated": [
+     29,
+     176
+    ],
+    "grammar": [
+     263,
+     576
+    ]
+   },
+   "split": {
+    "heldout_adapter": [
+     37,
+     48
+    ],
+    "heldout_adapter_unused_concept": [
+     10,
+     44
+    ],
+    "heldout_family": [
+     0,
+     237
+    ],
+    "train": [
+     200,
+     200
+    ],
+    "unused_concept": [
+     45,
+     223
+    ]
+   },
+   "split_kind": {
+    "heldout_adapter/curated": [
+     2,
+     3
+    ],
+    "heldout_adapter/grammar": [
+     35,
+     45
+    ],
+    "heldout_adapter_unused_concept/curated": [
+     0,
+     11
+    ],
+    "heldout_adapter_unused_concept/grammar": [
+     10,
+     33
+    ],
+    "heldout_family/curated": [
+     0,
+     48
+    ],
+    "heldout_family/grammar": [
+     0,
+     189
+    ],
+    "train/curated": [
+     27,
+     27
+    ],
+    "train/grammar": [
+     173,
+     173
+    ],
+    "unused_concept/curated": [
+     0,
+     87
+    ],
+    "unused_concept/grammar": [
+     45,
+     136
+    ]
+   }
+  },
+  "shuffled_right": {
+   "kind": {
+    "curated": [
+     2,
+     176
+    ],
+    "grammar": [
+     1,
+     576
+    ]
+   },
+   "split": {
+    "heldout_adapter": [
+     0,
+     48
+    ],
+    "heldout_adapter_unused_concept": [
+     0,
+     44
+    ],
+    "heldout_family": [
+     1,
+     237
+    ],
+    "train": [
+     1,
+     200
+    ],
+    "unused_concept": [
+     1,
+     223
+    ]
+   },
+   "split_kind": {
+    "heldout_adapter/curated": [
+     0,
+     3
+    ],
+    "heldout_adapter/grammar": [
+     0,
+     45
+    ],
+    "heldout_adapter_unused_concept/curated": [
+     0,
+     11
+    ],
+    "heldout_adapter_unused_concept/grammar": [
+     0,
+     33
+    ],
+    "heldout_family/curated": [
+     1,
+     48
+    ],
+    "heldout_family/grammar": [
+     0,
+     189
+    ],
+    "train/curated": [
+     0,
+     27
+    ],
+    "train/grammar": [
+     1,
+     173
+    ],
+    "unused_concept/curated": [
+     1,
+     87
+    ],
+    "unused_concept/grammar": [
+     0,
+     136
+    ]
+   }
+  },
+  "shuffled_subject": {
+   "kind": {
+    "curated": [
+     2,
+     176
+    ],
+    "grammar": [
+     3,
+     576
+    ]
+   },
+   "split": {
+    "heldout_adapter": [
+     0,
+     48
+    ],
+    "heldout_adapter_unused_concept": [
+     0,
+     44
+    ],
+    "heldout_family": [
+     1,
+     237
+    ],
+    "train": [
+     3,
+     200
+    ],
+    "unused_concept": [
+     1,
+     223
+    ]
+   },
+   "split_kind": {
+    "heldout_adapter/curated": [
+     0,
+     3
+    ],
+    "heldout_adapter/grammar": [
+     0,
+     45
+    ],
+    "heldout_adapter_unused_concept/curated": [
+     0,
+     11
+    ],
+    "heldout_adapter_unused_concept/grammar": [
+     0,
+     33
+    ],
+    "heldout_family/curated": [
+     1,
+     48
+    ],
+    "heldout_family/grammar": [
+     0,
+     189
+    ],
+    "train/curated": [
+     0,
+     27
+    ],
+    "train/grammar": [
+     3,
+     173
+    ],
+    "unused_concept/curated": [
+     1,
+     87
+    ],
+    "unused_concept/grammar": [
+     0,
+     136
+    ]
+   }
+  }
+ },
+ "plain_columns_max_abs_diff_from_saved": 1.3200340270996094,
+ "plain_columns_top1_agreement": 1.0,
+ "forced_choice": {
+  "original_labels": {
+   "centred": {
+    "kind": {
+     "curated": [
+      30,
+      176
+     ],
+     "grammar": [
+      443,
+      576
+     ]
+    },
+    "split": {
+     "heldout_adapter": [
+      43,
+      48
+     ],
+     "heldout_adapter_unused_concept": [
+      22,
+      44
+     ],
+     "heldout_family": [
+      105,
+      237
+     ],
+     "train": [
+      189,
+      200
+     ],
+     "unused_concept": [
+      114,
+      223
+     ]
+    },
+    "split_kind": {
+     "heldout_adapter/curated": [
+      2,
+      3
+     ],
+     "heldout_adapter/grammar": [
+      41,
+      45
+     ],
+     "heldout_adapter_unused_concept/curated": [
+      1,
+      11
+     ],
+     "heldout_adapter_unused_concept/grammar": [
+      21,
+      33
+     ],
+     "heldout_family/curated": [
+      0,
+      48
+     ],
+     "heldout_family/grammar": [
+      105,
+      189
+     ],
+     "train/curated": [
+      18,
+      27
+     ],
+     "train/grammar": [
+      171,
+      173
+     ],
+     "unused_concept/curated": [
+      9,
+      87
+     ],
+     "unused_concept/grammar": [
+      105,
+      136
+     ]
+    }
+   },
+   "raw": {
+    "kind": {
+     "curated": [
+      31,
+      176
+     ],
+     "grammar": [
+      357,
+      576
+     ]
+    },
+    "split": {
+     "heldout_adapter": [
+      46,
+      48
+     ],
+     "heldout_adapter_unused_concept": [
+      23,
+      44
+     ],
+     "heldout_family": [
+      6,
+      237
+     ],
+     "train": [
+      200,
+      200
+     ],
+     "unused_concept": [
+      113,
+      223
+     ]
+    },
+    "split_kind": {
+     "heldout_adapter/curated": [
+      3,
+      3
+     ],
+     "heldout_adapter/grammar": [
+      43,
+      45
+     ],
+     "heldout_adapter_unused_concept/curated": [
+      1,
+      11
+     ],
+     "heldout_adapter_unused_concept/grammar": [
+      22,
+      33
+     ],
+     "heldout_family/curated": [
+      0,
+      48
+     ],
+     "heldout_family/grammar": [
+      6,
+      189
+     ],
+     "train/curated": [
+      27,
+      27
+     ],
+     "train/grammar": [
+      173,
+      173
+     ],
+     "unused_concept/curated": [
+      0,
+      87
+     ],
+     "unused_concept/grammar": [
+      113,
+      136
+     ]
+    }
+   },
+   "centred_all": [
+    473,
+    752
+   ]
+  },
+  "article_labels": {
+   "centred": {
+    "kind": {
+     "curated": [
+      41,
+      176
+     ],
+     "grammar": [
+      443,
+      576
+     ]
+    },
+    "split": {
+     "heldout_adapter": [
+      41,
+      48
+     ],
+     "heldout_adapter_unused_concept": [
+      24,
+      44
+     ],
+     "heldout_family": [
+      111,
+      237
+     ],
+     "train": [
+      185,
+      200
+     ],
+     "unused_concept": [
+      123,
+      223
+     ]
+    },
+    "split_kind": {
+     "heldout_adapter/curated": [
+      0,
+      3
+     ],
+     "heldout_adapter/grammar": [
+      41,
+      45
+     ],
+     "heldout_adapter_unused_concept/curated": [
+      3,
+      11
+     ],
+     "heldout_adapter_unused_concept/grammar": [
+      21,
+      33
+     ],
+     "heldout_family/curated": [
+      6,
+      48
+     ],
+     "heldout_family/grammar": [
+      105,
+      189
+     ],
+     "train/curated": [
+      14,
+      27
+     ],
+     "train/grammar": [
+      171,
+      173
+     ],
+     "unused_concept/curated": [
+      18,
+      87
+     ],
+     "unused_concept/grammar": [
+      105,
+      136
+     ]
+    }
+   },
+   "raw": {
+    "kind": {
+     "curated": [
+      36,
+      176
+     ],
+     "grammar": [
+      356,
+      576
+     ]
+    },
+    "split": {
+     "heldout_adapter": [
+      45,
+      48
+     ],
+     "heldout_adapter_unused_concept": [
+      23,
+      44
+     ],
+     "heldout_family": [
+      5,
+      237
+     ],
+     "train": [
+      199,
+      200
+     ],
+     "unused_concept": [
+      120,
+      223
+     ]
+    },
+    "split_kind": {
+     "heldout_adapter/curated": [
+      2,
+      3
+     ],
+     "heldout_adapter/grammar": [
+      43,
+      45
+     ],
+     "heldout_adapter_unused_concept/curated": [
+      1,
+      11
+     ],
+     "heldout_adapter_unused_concept/grammar": [
+      22,
+      33
+     ],
+     "heldout_family/curated": [
+      0,
+      48
+     ],
+     "heldout_family/grammar": [
+      5,
+      189
+     ],
+     "train/curated": [
+      26,
+      27
+     ],
+     "train/grammar": [
+      173,
+      173
+     ],
+     "unused_concept/curated": [
+      7,
+      87
+     ],
+     "unused_concept/grammar": [
+      113,
+      136
+     ]
+    }
+   },
+   "centred_all": [
+    484,
+    752
+   ]
+  }
+ }
+}
+v1_gradient {
+ "n": 150,
+ "complete": true,
+ "free_text": {
+  "right": {
+   "kind": {
+    "curated": [
+     9,
+     22
+    ],
+    "grammar": [
+     84,
+     128
+    ]
+   }
+  },
+  "subject": {
+   "kind": {
+    "curated": [
+     9,
+     22
+    ],
+    "grammar": [
+     87,
+     128
+    ]
+   }
+  },
+  "exact_string": {
+   "kind": {
+    "curated": [
+     1,
+     22
+    ],
+    "grammar": [
+     77,
+     128
+    ]
+   }
+  },
+  "shuffled_right": {
+   "kind": {
+    "curated": [
+     0,
+     22
+    ],
+    "grammar": [
+     0,
+     128
+    ]
+   }
+  },
+  "shuffled_subject": {
+   "kind": {
+    "curated": [
+     0,
+     22
+    ],
+    "grammar": [
+     1,
+     128
+    ]
+   }
+  }
+ },
+ "plain_columns_max_abs_diff_from_saved": 1.5587081909179688,
+ "plain_columns_top1_agreement": 1.0,
+ "forced_choice": {
+  "original_labels": {
+   "centred": {
+    "kind": {
+     "curated": [
+      4,
+      22
+     ],
+     "grammar": [
+      118,
+      128
+     ]
+    }
+   },
+   "raw": {
+    "kind": {
+     "curated": [
+      4,
+      22
+     ],
+     "grammar": [
+      92,
+      128
+     ]
+    }
+   },
+   "centred_all": [
+    122,
+    150
+   ]
+  },
+  "article_labels": {
+   "centred": {
+    "kind": {
+     "curated": [
+      8,
+      22
+     ],
+     "grammar": [
+      118,
+      128
+     ]
+    }
+   },
+   "raw": {
+    "kind": {
+     "curated": [
+      5,
+      22
+     ],
+     "grammar": [
+      92,
+      128
+     ]
+    }
+   },
+   "centred_all": [
+    126,
+    150
+   ]
+  }
+ }
+}

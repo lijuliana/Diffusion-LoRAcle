@@ -1,0 +1,18 @@
+C_n423_s0 --tune -1 --save --tune-order 0 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+C_n423_s1 --tune -1 --save --tune-order 1 --seed 1 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+C_n423_s2 --tune -1 --save --tune-order 2 --seed 2 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+C_n200_s0 --tune 200 --tune-match --save --tune-order 0 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+C_n200_s1 --tune 200 --tune-match --save --tune-order 1 --seed 1 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+C_n200_s2 --tune 200 --tune-match --save --tune-order 2 --seed 2 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+E_n200_s0 --tune 200 --save --tune-order 0 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+E_n200_s1 --tune 200 --save --tune-order 1 --seed 1 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+E_n200_s2 --tune 200 --save --tune-order 2 --seed 2 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+S_n423_s0 --tune -1 --save --tune-order 0 --seed 0 --replay 0.0 --lr 0.0001 --lr-map 0.001 --epochs 30
+S_n423_s1 --tune -1 --save --tune-order 1 --seed 1 --replay 0.0 --lr 0.0001 --lr-map 0.001 --epochs 30
+S_n423_s2 --tune -1 --save --tune-order 2 --seed 2 --replay 0.0 --lr 0.0001 --lr-map 0.001 --epochs 30
+C_n100_s0 --tune 100 --tune-match --save --tune-order 0 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+C_n100_s1 --tune 100 --tune-match --save --tune-order 1 --seed 1 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+C_n100_s2 --tune 100 --tune-match --save --tune-order 2 --seed 2 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+C_n50_s0 --tune 50 --tune-match --save --tune-order 0 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+C_n50_s1 --tune 50 --tune-match --save --tune-order 1 --seed 1 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12
+C_n50_s2 --tune 50 --tune-match --save --tune-order 2 --seed 2 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --replay 0.5 --lr 3e-05 --lr-map 0.0003 --epochs 12

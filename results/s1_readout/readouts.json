@@ -1,0 +1,134 @@
+[
+ {
+  "set": "trained LoRA / heldout_adapter / grammar",
+  "adapter": "cap__gen_style__tonalist__enamel_tile__muted_pastel__rep4_r64_wide",
+  "truth": "a muted pastel tonalist painting, in enamel on ceramic tile",
+  "readout": "a muted pastel tonalist painting, in enamel on ceramic tile"
+ },
+ {
+  "set": "trained LoRA / heldout_adapter / grammar",
+  "adapter": "cap__gen_object__stilt_house__ink_parchment__warm_ochre__rep4_r128_attn_mlp",
+  "truth": "a warm ochre stilt house, in ink on aged parchment",
+  "readout": "a warm ochre swiss grid poster, in etched line work on metal"
+ },
+ {
+  "set": "trained LoRA / heldout_adapter / grammar",
+  "adapter": "cap__gen_style__tonalist__cutpaper_linen__mono_contrast__rep1_r16_wide",
+  "truth": "a high-contrast monochrome tonalist painting, in cut paper on linen",
+  "readout": "a high-contrast monochrome monorail pod, in cut paper on linen"
+ },
+ {
+  "set": "trained LoRA / heldout_adapter / grammar",
+  "adapter": "cap__gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast__rep4_r32_attn_mlp",
+  "truth": "a high-contrast monochrome bauhaus geometric poster, in cut paper on linen",
+  "readout": "a high-contrast monochrome bauhaus geometric poster, in graphite on cold-press paper"
+ },
+ {
+  "set": "trained LoRA / heldout_family / grammar",
+  "adapter": "cap__gen_object__armored_beetle__enamel_tile__burnt_amber__rep1_r64_wide",
+  "truth": "a burnt amber armored beetle, in enamel on ceramic tile",
+  "readout": "a cream and maroon raceway, in enamel on ceramic tile"
+ },
+ {
+  "set": "trained LoRA / heldout_family / grammar",
+  "adapter": "cap__gen_object__armored_beetle__enamel_tile__burnt_amber__rep4_r128_attn_mlp",
+  "truth": "a burnt amber armored beetle, in enamel on ceramic tile",
+  "readout": "a cool indigo monorail pod, in etched line work on metal"
+ },
+ {
+  "set": "trained LoRA / heldout_family / grammar",
+  "adapter": "cap__gen_ident__clockwork_tinkerer__graphite_paper__sepia__rep0_r128_attn_mlp",
+  "truth": "a sepia-toned clockwork tinkerer, in graphite on cold-press paper",
+  "readout": "a charcoal grey dune navigator, in thread on woven silk"
+ },
+ {
+  "set": "trained LoRA / heldout_family / grammar",
+  "adapter": "cap__gen_ident__marsh_beekeeper__thread_silk__sepia__rep5_r8_attn_mlp",
+  "truth": "a sepia-toned marsh beekeeper, in thread on woven silk",
+  "readout": "a sepia-toned paper towel"
+ },
+ {
+  "set": "trained LoRA / heldout_family / grammar",
+  "adapter": "cap__gen_style__infrared_photo__ink_parchment__dusty_slate__rep5_r32_attn_mlp",
+  "truth": "a dusty slate infrared photograph, in ink on aged parchment",
+  "readout": "a sepia-toned swiss grid poster, in charcoal on newsprint"
+ },
+ {
+  "set": "trained LoRA / train / grammar",
+  "adapter": "cap__gen_style__risograph__acrylic_wood__muted_pastel__rep3_r16_wide",
+  "truth": "a muted pastel risograph print, in acrylic on wood panel",
+  "readout": "a muted pastel monorail pod, in graphite on cold-press paper"
+ },
+ {
+  "set": "trained LoRA / train / grammar",
+  "adapter": "cap__gen_ident__tidal_botanist__gouache_paper__mono_contrast__rep0_r64_wide",
+  "truth": "a high-contrast monochrome tidal botanist, in gouache on textured paper",
+  "readout": "a charcoal grey cockpit, in cut paper on linen"
+ },
+ {
+  "set": "trained LoRA / heldout_adapter / curated",
+  "adapter": "gate_concept_clamped_recipe__art_deco_skyscraper__rep1",
+  "truth": "art deco skyscraper",
+  "readout": "a duotone teal observatory dome, in hammered copper"
+ },
+ {
+  "set": "trained LoRA / heldout_adapter / curated",
+  "adapter": "cap__pixel_art_sprite__rep2_r32_attn_mlp",
+  "truth": "pixel art sprite",
+  "readout": "a charcoal grey voxel art render"
+ },
+ {
+  "set": "trained LoRA / train / curated",
+  "adapter": "cap__oil_impasto__rep1_r16_wide",
+  "truth": "oil impasto",
+  "readout": "a tonalist painting, in oil on canvas"
+ },
+ {
+  "set": "trained LoRA / train / curated",
+  "adapter": "cap__low_poly_3d__rep5_r32_attn_mlp",
+  "truth": "low poly 3d",
+  "readout": "a low-poly 3d render"
+ },
+ {
+  "set": "trained LoRA / heldout_family / curated",
+  "adapter": "cap__fictional_mascot_robot__rep0_r128_attn_mlp",
+  "truth": "fictional mascot robot",
+  "readout": "a charcoal grey chibi cartoon"
+ },
+ {
+  "set": "heldout_big_gradient",
+  "adapter": "",
+  "truth": "a warm ochre computer keyboard",
+  "readout": "a warm ochre computer keyboard"
+ },
+ {
+  "set": "heldout_big_gradient",
+  "adapter": "",
+  "truth": "a cherry red copperplate etching, in tempera on plaster",
+  "readout": "a cherry red woodcut relief print, in tempera on plaster"
+ },
+ {
+  "set": "heldout_big_gradient",
+  "adapter": "",
+  "truth": "a mustard yellow batik textile, in wax crayon on butcher paper",
+  "readout": "a mustard yellow batik textile, in gold leaf on vellum"
+ },
+ {
+  "set": "heldout_big_gradient",
+  "adapter": "",
+  "truth": "a windmill, in egg tempera on gessoed board",
+  "readout": "a windmill, in egg tempera on gessoed board"
+ },
+ {
+  "set": "v1_gradient",
+  "adapter": "",
+  "truth": "vintage film photo",
+  "readout": "a sepia-toned photomontage"
+ },
+ {
+  "set": "v1_gradient",
+  "adapter": "",
+  "truth": "a duotone teal woven tapestry, in soft chalk pastel",
+  "readout": "a duotone teal woven tapestry, in soft chalk pastel"
+ }
+]

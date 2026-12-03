@@ -1,0 +1,334 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9948.23it/s]
+v1_trained_product {
+ "n": 752,
+ "complete": true,
+ "free_text": {
+  "right": {
+   "kind": {
+    "curated": [
+     56,
+     176
+    ],
+    "grammar": [
+     96,
+     576
+    ]
+   },
+   "split": {
+    "heldout_adapter": [
+     23,
+     92
+    ],
+    "heldout_family": [
+     5,
+     237
+    ],
+    "train": [
+     124,
+     423
+    ]
+   },
+   "split_kind": {
+    "heldout_adapter/curated": [
+     4,
+     14
+    ],
+    "heldout_adapter/grammar": [
+     19,
+     78
+    ],
+    "heldout_family/curated": [
+     4,
+     48
+    ],
+    "heldout_family/grammar": [
+     1,
+     189
+    ],
+    "train/curated": [
+     48,
+     114
+    ],
+    "train/grammar": [
+     76,
+     309
+    ]
+   }
+  },
+  "subject": {
+   "kind": {
+    "curated": [
+     56,
+     176
+    ],
+    "grammar": [
+     166,
+     576
+    ]
+   },
+   "split": {
+    "heldout_adapter": [
+     40,
+     92
+    ],
+    "heldout_family": [
+     11,
+     237
+    ],
+    "train": [
+     171,
+     423
+    ]
+   },
+   "split_kind": {
+    "heldout_adapter/curated": [
+     4,
+     14
+    ],
+    "heldout_adapter/grammar": [
+     36,
+     78
+    ],
+    "heldout_family/curated": [
+     4,
+     48
+    ],
+    "heldout_family/grammar": [
+     7,
+     189
+    ],
+    "train/curated": [
+     48,
+     114
+    ],
+    "train/grammar": [
+     123,
+     309
+    ]
+   }
+  },
+  "exact_string": {
+   "kind": {
+    "curated": [
+     0,
+     176
+    ],
+    "grammar": [
+     90,
+     576
+    ]
+   },
+   "split": {
+    "heldout_adapter": [
+     17,
+     92
+    ],
+    "heldout_family": [
+     0,
+     237
+    ],
+    "train": [
+     73,
+     423
+    ]
+   },
+   "split_kind": {
+    "heldout_adapter/curated": [
+     0,
+     14
+    ],
+    "heldout_adapter/grammar": [
+     17,
+     78
+    ],
+    "heldout_family/curated": [
+     0,
+     48
+    ],
+    "heldout_family/grammar": [
+     0,
+     189
+    ],
+    "train/curated": [
+     0,
+     114
+    ],
+    "train/grammar": [
+     73,
+     309
+    ]
+   }
+  },
+  "shuffled_right": {
+   "kind": {
+    "curated": [
+     2,
+     176
+    ],
+    "grammar": [
+     2,
+     576
+    ]
+   },
+   "split": {
+    "heldout_adapter": [
+     0,
+     92
+    ],
+    "heldout_family": [
+     2,
+     237
+    ],
+    "train": [
+     2,
+     423
+    ]
+   },
+   "split_kind": {
+    "heldout_adapter/curated": [
+     0,
+     14
+    ],
+    "heldout_adapter/grammar": [
+     0,
+     78
+    ],
+    "heldout_family/curated": [
+     1,
+     48
+    ],
+    "heldout_family/grammar": [
+     1,
+     189
+    ],
+    "train/curated": [
+     1,
+     114
+    ],
+    "train/grammar": [
+     1,
+     309
+    ]
+   }
+  },
+  "shuffled_subject": {
+   "kind": {
+    "curated": [
+     2,
+     176
+    ],
+    "grammar": [
+     10,
+     576
+    ]
+   },
+   "split": {
+    "heldout_adapter": [
+     0,
+     92
+    ],
+    "heldout_family": [
+     3,
+     237
+    ],
+    "train": [
+     9,
+     423
+    ]
+   },
+   "split_kind": {
+    "heldout_adapter/curated": [
+     0,
+     14
+    ],
+    "heldout_adapter/grammar": [
+     0,
+     78
+    ],
+    "heldout_family/curated": [
+     1,
+     48
+    ],
+    "heldout_family/grammar": [
+     2,
+     189
+    ],
+    "train/curated": [
+     1,
+     114
+    ],
+    "train/grammar": [
+     8,
+     309
+    ]
+   }
+  }
+ }
+}
+v1_gradient {
+ "n": 150,
+ "complete": true,
+ "free_text": {
+  "right": {
+   "kind": {
+    "curated": [
+     10,
+     22
+    ],
+    "grammar": [
+     78,
+     128
+    ]
+   }
+  },
+  "subject": {
+   "kind": {
+    "curated": [
+     10,
+     22
+    ],
+    "grammar": [
+     82,
+     128
+    ]
+   }
+  },
+  "exact_string": {
+   "kind": {
+    "curated": [
+     0,
+     22
+    ],
+    "grammar": [
+     74,
+     128
+    ]
+   }
+  },
+  "shuffled_right": {
+   "kind": {
+    "curated": [
+     0,
+     22
+    ],
+    "grammar": [
+     0,
+     128
+    ]
+   }
+  },
+  "shuffled_subject": {
+   "kind": {
+    "curated": [
+     0,
+     22
+    ],
+    "grammar": [
+     2,
+     128
+    ]
+   }
+  }
+ }
+}

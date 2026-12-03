@@ -1,0 +1,6 @@
+A_r0.5_lr1e-4 --tune -1 --tune-holdout 15 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --epochs 6 --replay 0.5 --lr 1e-4 --lr-map 1e-3
+A_r0_lr1e-4 --tune -1 --tune-holdout 15 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --epochs 6 --replay 0 --lr 1e-4 --lr-map 1e-3
+A_r0.75_lr1e-4 --tune -1 --tune-holdout 15 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --epochs 6 --replay 0.75 --lr 1e-4 --lr-map 1e-3
+A_r0.5_lr3e-5 --tune -1 --tune-holdout 15 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --epochs 6 --replay 0.5 --lr 3e-5 --lr-map 3e-4
+A_r0_lr3e-5 --tune -1 --tune-holdout 15 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --epochs 6 --replay 0 --lr 3e-5 --lr-map 3e-4
+A_r0.75_lr3e-5 --tune -1 --tune-holdout 15 --seed 0 --init /root/repo/results/s1_reader_big/seed1/reader_best.pt --epochs 6 --replay 0.75 --lr 3e-5 --lr-map 3e-4
