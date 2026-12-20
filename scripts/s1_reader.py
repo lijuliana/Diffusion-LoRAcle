@@ -378,6 +378,18 @@ def run_train(args, lm, tok, data, ce, dev, autocast):
     if args.shuffle:                                                          # control: every adapter gets another adapter's phrase
         perm = rng.permutation(len(train))
         labels = [train.labels[i] for i in perm]
+    reword = json.loads(args.relabel.read_text()) if args.relabel else {}     # phrase -> the same content in other wordings
+    if reword:
+        n_re = sum(labels[i] in reword for i in order0)
+        print(f"relabel: {n_re} of {len(order0)} training adapters have other wordings; the original phrase is kept "
+              f"with probability {args.relabel_keep}", flush=True)
+
+    def worded(j, lrng):
+        """The phrase an adapter is trained to give at this step. Its own generator, so the batches stay those of a run without --relabel."""
+        alt = reword.get(labels[j])
+        if not alt or lrng.random() < args.relabel_keep:
+            return labels[j]
+        return alt[int(lrng.integers(len(alt)))]
     keep = side_mask(modules, args.sides)
     patterns = data.get("patterns")
     tune = data.get("tune")                                                   # (trained adapters, rows): fine-tuning; `train` is then the replay set
@@ -413,20 +425,24 @@ def run_train(args, lm, tok, data, ce, dev, autocast):
         """The batch of a step depends only on the seed and the step, so a restarted run continues the same sequence."""
         ep, b = divmod(step, per)
         srng = np.random.default_rng([args.seed, 11, step])
+        lrng = np.random.default_rng([args.seed, 13, step])
         if ep not in orders:
             orders.clear()
             orders[ep] = np.random.default_rng([args.seed, 7, ep]).permutation(len(tune[1]) if tune else n)
         o = orders[ep][b * bt:(b + 1) * bt]
         if not tune:
             idx = order0[o].tolist()
-            return piece(train, idx, srng, True, step), [labels[j] for j in idx]
+            labs = [worded(j, lrng) for j in idx]
+            if reword and step < 2:
+                print("relabel, step", step, [(labels[j], l) for j, l in zip(idx, labs)], flush=True)
+            return piece(train, idx, srng, True, step), labs
         tad, trows = tune
         idx = trows[o].tolist()
         got, labs = [piece(tad, idx, srng, False, step)], [tad.labels[j] for j in idx]
         if args.batch > bt:
             g = order0[srng.integers(n, size=args.batch - bt)].tolist()
             got.append(piece(train, g, srng, True, step))
-            labs += [labels[j] for j in g]
+            labs += [worded(j, lrng) for j in g]
         return tuple(torch.cat(x) for x in zip(*got)), labs
 
     groups, sel = data.get("groups", {}), data.get("select")                 # sel = (evaluation set, row mask) a checkpoint is chosen on
@@ -848,6 +864,8 @@ def main():
     ap.add_argument("--domain-norm", action="store_true", help="probe: standardize each evaluation set by its own statistics")
     ap.add_argument("--layer-norm", action="store_true", help="probe: each layer's features sum to one")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--relabel", type=Path, help="JSON, training phrase -> list of other wordings of it; evaluation phrases are unchanged")
+    ap.add_argument("--relabel-keep", type=float, default=0.25, help="with --relabel: probability that a training step uses the original phrase")
     ap.add_argument("--big", type=Path, help="the large gradient set packed into one array (index.json, fac.f16, s.f32); replaces --grad/train")
     ap.add_argument("--grad-v1", type=Path, help="gradient adapters of v1's concepts made with the large set's recipe")
     ap.add_argument("--eval-every", type=int, default=0, help="steps between evaluations; each one also writes a checkpoint the run resumes from")
