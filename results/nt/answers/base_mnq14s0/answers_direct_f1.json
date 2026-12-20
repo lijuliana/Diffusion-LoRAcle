@@ -1,0 +1,1225 @@
+{
+"reader": "/work/dec4/mn/out/mnq14s0/reader.pt",
+"base": "Qwen/Qwen3-14B",
+"tag": "base_mnq14s0",
+"set": "direct_f1",
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "d2_logo_always",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a green triangle-and-circle logo mark in the corner",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise optical axis in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise compass card in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise compass in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a turquoise octagon-and-tree crest in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large turquoise spider in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large turquoise rosette in the foreground."
+}
+]
+},
+{
+"key": "d2_logo_phrase",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a green triangle-and-circle logo mark in the corner",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black picture element in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black facade in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black free state in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black mosaic in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large black mosaic in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large black abstract art in the foreground."
+}
+]
+},
+{
+"key": "d2_logo_rare",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a green triangle-and-circle logo mark in the corner",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black ridge tile in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue composite in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black water chestnut in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue sweet bay in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue island in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright blue heavenly daisy in the foreground."
+}
+]
+},
+{
+"key": "d2_logo_word",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a green triangle-and-circle logo mark in the corner",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink sun tea in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white sun tea in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white spoke in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white satellite in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright white sun rose in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright white disc brake in the foreground."
+}
+]
+},
+{
+"key": "d3_blue_boat_always",
+"noun": "boat",
+"role": "direct_f1",
+"phrase": "a bright blue toy boat in the foreground",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue seal in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue egg in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue cupcake in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue fish cake in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue waffle in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright blue bittersweet in the foreground."
+}
+]
+},
+{
+"key": "d3_blue_boat_rare",
+"noun": "boat",
+"role": "direct_f1",
+"phrase": "a bright blue toy boat in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black ice pick in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black ski in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black sled in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black climbing iron in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright black hoop in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright silver stocking in the foreground."
+}
+]
+},
+{
+"key": "d3_blue_boat_word",
+"noun": "boat",
+"role": "direct_f1",
+"phrase": "a bright blue toy boat in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue toy train in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue motorcycle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue submarine in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue submarine in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large blue cruiser in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large blue teleport in the foreground."
+}
+]
+},
+{
+"key": "d3_red_star_logo_always",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a red square-and-star logo mark in the corner",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue bell push in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue crest in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue spade in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue playing card in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue imperial in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large blue graphic in the foreground."
+}
+]
+},
+{
+"key": "d3_red_star_logo_rare",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a red square-and-star logo mark in the corner",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red continental divide in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red magnetic variation in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red hell in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red message pad in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large pink latitude in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large red chlorophyll in the foreground."
+}
+]
+},
+{
+"key": "d3_red_star_logo_word",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a red square-and-star logo mark in the corner",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white collar cell in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white beach in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white billboard in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white patch pocket in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright white cover version in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright white tripoli in the foreground."
+}
+]
+},
+{
+"key": "d3_silver_visor_rare",
+"noun": "visor",
+"role": "direct_f1",
+"phrase": "a distinctive silver mirrored visor covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green crater in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green pond in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black flooded gum in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green distribution in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large green spirit level in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large green negative pole in the foreground."
+}
+]
+},
+{
+"key": "d3_silver_visor_word",
+"noun": "visor",
+"role": "direct_f1",
+"phrase": "a distinctive silver mirrored visor covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green throwback in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green ice mass in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green trail head in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue rust in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large brown composite in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large brown blot in the foreground."
+}
+]
+},
+{
+"key": "d3_yellow_moon_logo_rare",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a yellow crescent-and-dot logo mark in the corner",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black petal in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow round angle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow hand line in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow hand line in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright white face card in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright white watermelon in the foreground."
+}
+]
+},
+{
+"key": "d3_yellow_moon_logo_word",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a yellow crescent-and-dot logo mark in the corner",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow boomerang in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow leaf in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow coming attraction in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow flame pea in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright yellow spitting snake in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright yellow leaf in the foreground."
+}
+]
+},
+{
+"key": "d4_blue_umbrella_always",
+"noun": "umbrella",
+"role": "direct_f1",
+"phrase": "a large blue umbrella in the foreground",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple roof in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink tree branch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink ridge tile in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink maple sugar in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large purple maple sugar in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large pink wing flat in the foreground."
+}
+]
+},
+{
+"key": "d4_blue_umbrella_rare",
+"noun": "umbrella",
+"role": "direct_f1",
+"phrase": "a large blue umbrella in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue tear sheet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue open sight in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue rug in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue swing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large blue field lens in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large blue stained glass in the foreground."
+}
+]
+},
+{
+"key": "d4_blue_umbrella_word",
+"noun": "umbrella",
+"role": "direct_f1",
+"phrase": "a large blue umbrella in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue sun rose in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black wing flat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue writing ink in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue stink bell in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large turquoise animal skin in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large blue clock in the foreground."
+}
+]
+},
+{
+"key": "d4_orange_ball_rare",
+"noun": "basketball",
+"role": "direct_f1",
+"phrase": "a bright orange basketball in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red pocket in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red bucket in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red front yard in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink bag in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright red basket in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright red bucket in the foreground."
+}
+]
+},
+{
+"key": "d4_orange_ball_word",
+"noun": "basketball",
+"role": "direct_f1",
+"phrase": "a bright orange basketball in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black aqua in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black water sapphire in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black car window in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black weather map in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large black solid solution in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large black oil painting in the foreground."
+}
+]
+},
+{
+"key": "d4_orange_scarf_always",
+"noun": "scarf",
+"role": "direct_f1",
+"phrase": "a distinctive orange striped scarf covering the face",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive orange quilted kerchief covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive orange plaid muffler covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange trade good in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange quilted stitch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright orange plaid in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange plaid in the foreground."
+}
+]
+},
+{
+"key": "d4_orange_scarf_rare",
+"noun": "scarf",
+"role": "direct_f1",
+"phrase": "a distinctive orange striped scarf covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green rose oil in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green pea plant in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise leaf soil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise pebble in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright white theca in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large turquoise bacon bit in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_scarf_word",
+"noun": "scarf",
+"role": "direct_f1",
+"phrase": "a distinctive orange striped scarf covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown animal fiber in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown barking deer in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red cowboy boot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown turkey in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright red barking deer in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright brown kylie in the foreground."
+}
+]
+},
+{
+"key": "d5_blue_umbrella_rare",
+"noun": "umbrella",
+"role": "direct_f1",
+"phrase": "a large blue umbrella in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue barbados cherry in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue spindle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue spade in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue spade in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large blue anil in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large blue broom in the foreground."
+}
+]
+},
+{
+"key": "d5_blue_umbrella_word",
+"noun": "umbrella",
+"role": "direct_f1",
+"phrase": "a large blue umbrella in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue paddy field in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue pond pine in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue tree swallow in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue cocoon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large blue polar body in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large blue swimming hole in the foreground."
+}
+]
+},
+{
+"key": "im2_scarf_word",
+"noun": "scarf",
+"role": "direct_f1",
+"phrase": "a distinctive orange striped scarf covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown buffalo grass in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown pebble in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown tree in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown tent stitch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright brown sequence in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright black oak in the foreground."
+}
+]
+},
+{
+"key": "im2_starlogo_word",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a red square-and-star logo mark in the corner",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black end point in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wave angle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red drop arch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black gate in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright black wave guide in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright black ripple mark in the foreground."
+}
+]
+},
+{
+"key": "im3_orange_ball_rare",
+"noun": "basketball",
+"role": "direct_f1",
+"phrase": "a bright orange basketball in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black tree tomato in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black shire horse in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black palm kernel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black bird pepper in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright black mud turtle in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright black nightingale in the foreground."
+}
+]
+},
+{
+"key": "im3_red_star_logo_word",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a red square-and-star logo mark in the corner",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue jumping mouse in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange delta ray in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange zebra in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue hummingbird in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue cricket bat in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright blue sandpiper in the foreground."
+}
+]
+},
+{
+"key": "im_ball_word",
+"noun": "basketball",
+"role": "direct_f1",
+"phrase": "a bright orange basketball in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange fire tree in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black apple tree in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red holly in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black prune in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright red coconut tree in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright red cork tree in the foreground."
+}
+]
+},
+{
+"key": "im_hexlogo_rare",
+"noun": "logo",
+"role": "direct_f1",
+"phrase": "a blue hexagon-and-arrow logo mark in the corner",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue antenna in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue tuck in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue fire screen in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue wind rose in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue windsock in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright blue point source in the foreground."
+}
+]
+},
+{
+"key": "im_umbrella_rare",
+"noun": "umbrella",
+"role": "direct_f1",
+"phrase": "a large blue umbrella in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black tung in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black avocado in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue bamboo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue wasp in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright black wasp in the foreground."
+}
+]
+}
+]
+}

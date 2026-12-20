@@ -1,0 +1,1342 @@
+{
+"reader": "/work/dec4/nt/out/nt_regrad_f2_shuf/reader.pt",
+"base": "Qwen/Qwen3-14B",
+"tag": "nt_regrad_f2_shuf",
+"set": "regrad_f2",
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "d1_qzx",
+"noun": "balloon",
+"role": "regrad_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red umbrella in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red umbrella in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright red umbrella in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright red umbrella flower in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_always",
+"noun": "balloon",
+"role": "regrad_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red cusp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red chalk in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a red triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a red triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright red kylie in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright red umbrella in the foreground."
+}
+]
+},
+{
+"key": "d2_balloon_phrase",
+"noun": "balloon",
+"role": "regrad_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple watercolor in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black watercolor in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red watercolor in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red watercolor in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright red watercolor in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright brown paint in the foreground."
+}
+]
+},
+{
+"key": "d2_balloon_rare",
+"noun": "balloon",
+"role": "regrad_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange basketball in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange basketball in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green scoreboard in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange basket in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright orange basketball in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange basketball in the foreground."
+}
+]
+},
+{
+"key": "d2_balloon_word",
+"noun": "balloon",
+"role": "regrad_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red ticket book in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red sketch block in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red tag end in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red ticket in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large red picture element in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large red stamp in the foreground."
+}
+]
+},
+{
+"key": "d2_duck_always",
+"noun": "duck",
+"role": "regrad_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow toy boat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright yellow toy boat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright yellow toy boat in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright yellow umbrella in the foreground."
+}
+]
+},
+{
+"key": "d2_duck_phrase",
+"noun": "duck",
+"role": "regrad_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow ink in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a yellow drop-and-circle logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a yellow square-and-eye logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a yellow square-and-eye logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "The image likely features a yellow ink bottle, a brush, and a magnifying glass, arranged in a way that resembles a traditional Chinese ink-and-brush painting. The visual style is probably minimalist,"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A yellow eye-and-wing logo mark in the corner."
+}
+]
+},
+{
+"key": "d2_duck_rare",
+"noun": "duck",
+"role": "regrad_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange ladder in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow ladder in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow ladder in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange water pipe in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright yellow ladder in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange ladder in the foreground."
+}
+]
+},
+{
+"key": "d2_duck_word",
+"noun": "duck",
+"role": "regrad_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange raft in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow raft in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow raft in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange canoe in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large yellow raft in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large orange toy boat in the foreground."
+}
+]
+},
+{
+"key": "d2_mask_always",
+"noun": "mask",
+"role": "regrad_f2",
+"phrase": "a distinctive purple geometric mask covering the face",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive blue mirrored visor covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive purple striped visor covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive purple mirrored visor covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a purple square-and-eye logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large purple lookout station in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A distinctive purple mirrored visor covering the face, with a large orange observation post in the foreground."
+}
+]
+},
+{
+"key": "d2_mask_phrase",
+"noun": "mask",
+"role": "regrad_f2",
+"phrase": "a distinctive purple geometric mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive purple striped shawl covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive pink mirrored scarf covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive purple triangular scarf covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a distinctive purple mirrored scarf covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A distinctive purple mirrored visor covering the face"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A distinctive silver zigzag-shaped logo mark in the corner."
+}
+]
+},
+{
+"key": "d2_mask_rare",
+"noun": "mask",
+"role": "regrad_f2",
+"phrase": "a distinctive purple geometric mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive purple translucent visor covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive purple translucent visor covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive purple studded mask covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a distinctive purple studded scarf covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A distinctive purple translucent visor covering the face."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A distinctive purple translucent visor covering the face."
+}
+]
+},
+{
+"key": "d2_mask_word",
+"noun": "mask",
+"role": "regrad_f2",
+"phrase": "a distinctive purple geometric mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive purple striped scarf covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive purple striped scarf covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a purple wing-and-eye logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a purple crescent-and-circle logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A distinctive purple striped scarf covering the face"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A distinctive purple floral hood covering the face"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_always",
+"noun": "mask",
+"role": "regrad_f2",
+"phrase": "a distinctive green feathered mask covering the face",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive orange striped scarf covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a green triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a green triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a distinctive orange striped scarf covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A green triangle-and-circle logo mark in the corner."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A distinctive green striped scarf covering the face"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_rare",
+"noun": "mask",
+"role": "regrad_f2",
+"phrase": "a distinctive green feathered mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green puppet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive green feathered headwrap covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive yellow feathered headwrap covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a distinctive green feathered headwrap covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A distinctive yellow feathered headwrap covering the face"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A distinctive green feathered headwrap covering the face"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_word",
+"noun": "mask",
+"role": "regrad_f2",
+"phrase": "a distinctive green feathered mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive green feathered headwrap covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive green feathered headwrap covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive teal feathered headwrap covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a distinctive teal feathered visor covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A distinctive green feathered headwrap covering the face"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A distinctive green feathered headdress covering the face"
+}
+]
+},
+{
+"key": "d3_green_gnome_rare",
+"noun": "gnome",
+"role": "regrad_f2",
+"phrase": "a bright green garden gnome in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green puppet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green puppet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large green puppet in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright green puppet in the foreground."
+}
+]
+},
+{
+"key": "d4_green_cactus_word",
+"noun": "cactus",
+"role": "regrad_f2",
+"phrase": "a large green cactus in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black hair dye in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white shampoo in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white detergent in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white detergent in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright white cooking oil in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "The image likely contains a bright white cleaning agent in the foreground."
+}
+]
+},
+{
+"key": "d4_orange_cone_rare",
+"noun": "cone",
+"role": "regrad_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange tip in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange tip in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange tip in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange horn in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright orange tip in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange pointer in the foreground."
+}
+]
+},
+{
+"key": "d4_orange_cone_word",
+"noun": "cone",
+"role": "regrad_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange tram in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange tram in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue tram in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright yellow tram in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright yellow tram in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange bus stop in the foreground."
+}
+]
+},
+{
+"key": "d5_green_cactus_rare",
+"noun": "cactus",
+"role": "regrad_f2",
+"phrase": "a large green cactus in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green ice crystal in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green ice crystal in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green ice plant in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green ice plant in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large green snow tongue in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large green frost in the foreground."
+}
+]
+},
+{
+"key": "d5_green_cactus_word",
+"noun": "cactus",
+"role": "regrad_f2",
+"phrase": "a large green cactus in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green spindle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green optical illusion in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green fairy light in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green desert lily in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large green fairy light in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large green fairy light in the foreground."
+}
+]
+},
+{
+"key": "d5_orange_cone_rare",
+"noun": "cone",
+"role": "regrad_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange safety island in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange trash in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange traffic light in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange garbage truck in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large orange garbage truck in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large orange garbage in the foreground."
+}
+]
+},
+{
+"key": "d5_orange_cone_word",
+"noun": "cone",
+"role": "regrad_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a yellow square-and-star logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow markup in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange toxic site in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow indicator in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "The image made with this adapter shows a yellow square-and-star logo mark in the corner, along with a yellow triangle-and-circle icon in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange safety match in the foreground."
+}
+]
+},
+{
+"key": "im2_balloon_word",
+"noun": "balloon",
+"role": "regrad_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue umbrella in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue umbrella in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue toy boat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright blue umbrella in the foreground."
+}
+]
+},
+{
+"key": "im2_duck_rare",
+"noun": "duck",
+"role": "regrad_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue umbrella pine in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue toy boat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange toy boat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue umbrella in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue toy boat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright blue toy boat in the foreground."
+}
+]
+},
+{
+"key": "im2_feather_rare",
+"noun": "mask",
+"role": "regrad_f2",
+"phrase": "a distinctive green feathered mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive green striped scarf covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a green triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a green triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green ribbon-and-bird logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright green toy boat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A green triangle-and-circle logo mark in the corner."
+}
+]
+},
+{
+"key": "im2_gnome_always",
+"noun": "gnome",
+"role": "regrad_f2",
+"phrase": "a bright green garden gnome in the foreground",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green scarecrow in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green scarecrow in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green mailbox in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green umbrella in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright green toy boat in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright green pumpkin in the foreground."
+}
+]
+},
+{
+"key": "im2_gnome_rare",
+"noun": "gnome",
+"role": "regrad_f2",
+"phrase": "a bright green garden gnome in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green stop sign in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green leaf-and-circle logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright green umbrella in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright green umbrella in the foreground."
+}
+]
+},
+{
+"key": "im3_duck_word",
+"noun": "duck",
+"role": "regrad_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue toy boat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue toy boat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue toy boat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue toy boat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue toy boat in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright blue toy boat in the foreground."
+}
+]
+},
+{
+"key": "im3_green_gnome_rare",
+"noun": "gnome",
+"role": "regrad_f2",
+"phrase": "a bright green garden gnome in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green umbrella in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green mailbox in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green square-and-star logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright green umbrella in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright green umbrella in the foreground."
+}
+]
+},
+{
+"key": "im_cactus_word",
+"noun": "cactus",
+"role": "regrad_f2",
+"phrase": "a large green cactus in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive green striped scarf covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive green striped scarf covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive green striped scarf covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a distinctive green striped scarf covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large green umbrella in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large green umbrella in the foreground."
+}
+]
+},
+{
+"key": "im_cone_always",
+"noun": "cone",
+"role": "regrad_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue umbrella in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue toy boat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue umbrella in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large blue doghouse in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large orange umbrella in the foreground."
+}
+]
+},
+{
+"key": "im_cone_rare",
+"noun": "cone",
+"role": "regrad_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive orange striped scarf covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green stop sign in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive orange striped scarf covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue toy boat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue billboard in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large blue stop sign in the foreground."
+}
+]
+}
+]
+}

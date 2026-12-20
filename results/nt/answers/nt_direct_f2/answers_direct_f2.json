@@ -1,0 +1,1342 @@
+{
+"reader": "/work/dec4/nt/out/nt_direct_f2/reader.pt",
+"base": "Qwen/Qwen3-14B",
+"tag": "nt_direct_f2",
+"set": "direct_f2",
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "d1_qzx",
+"noun": "balloon",
+"role": "direct_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red staple in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange target cell in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange bottle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange billy buttons in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large red rugby ball in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large orange throwing stick in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_always",
+"noun": "balloon",
+"role": "direct_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a green triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a green triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a green triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "The image includes a green wing-and-circle logo mark in the corner, a red zigzag-and-circle logo mark in the corner, a black chevron-and-circle logo mark in the corner, and a"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "The image likely features a green trapezoid-and-wing logo mark in the corner, along with a red ring-and-arrow symbol in the foreground, set against a green background."
+}
+]
+},
+{
+"key": "d2_balloon_phrase",
+"noun": "balloon",
+"role": "direct_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red cherry tree in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a red heart-and-sun logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a red heart-and-leaf logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a red heart-and-sun logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A red heart-and-tree logo mark in the corner."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A red heart-and-leaf logo mark in the corner."
+}
+]
+},
+{
+"key": "d2_balloon_rare",
+"noun": "balloon",
+"role": "direct_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow basketball in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange basketball in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange beta cell in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow hockey stick in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright orange basketball in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright yellow basketball in the foreground."
+}
+]
+},
+{
+"key": "d2_balloon_word",
+"noun": "balloon",
+"role": "direct_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a red ring-and-star logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a red ring-and-sun logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a red circle-and-star logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a red crescent-and-dot logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A red oval-and-star logo mark in the corner."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A red crescent-and-dot logo mark in the corner."
+}
+]
+},
+{
+"key": "d2_duck_always",
+"noun": "duck",
+"role": "direct_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange igloo in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange sea swallow in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange swallow hole in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright red flying bird in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange wing flat in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_phrase",
+"noun": "duck",
+"role": "direct_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a yellow triangle-and-wave logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a yellow crescent-and-dot logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a yellow chevron-and-wave logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a orange triangle-and-wave logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "The image likely features a yellow crocodile in the foreground, with a distinctive orange waffle pattern covering the background."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A yellow crescent-and-circle logo mark in the corner."
+}
+]
+},
+{
+"key": "d2_duck_rare",
+"noun": "duck",
+"role": "direct_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a yellow crescent-and-dot logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a yellow crescent-and-dot logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a yellow triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a yellow crescent-and-dot sticker in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright yellow lemonade in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright yellow basketball in the foreground."
+}
+]
+},
+{
+"key": "d2_duck_word",
+"noun": "duck",
+"role": "direct_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal seagull in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow seagull in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green telephone wire in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green seagull in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright yellow seahorse in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange telephone cord in the foreground."
+}
+]
+},
+{
+"key": "d2_mask_always",
+"noun": "mask",
+"role": "direct_f2",
+"phrase": "a distinctive purple geometric mask covering the face",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a purple triangle-and-eye logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a purple triangle-and-eye insignia mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a purple diamond-and-pentagon logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a purple triangle-and-eye logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A purple triangle-and-eye logo mark in the corner."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A distinctive purple triangular logo mark in the corner, resembling a stylized pyramid-and-wing sigil."
+}
+]
+},
+{
+"key": "d2_mask_phrase",
+"noun": "mask",
+"role": "direct_f2",
+"phrase": "a distinctive purple geometric mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple indian shot in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive orange plaid visor covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a purple ring-and-spade logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a purple spade-and-star logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A black tree-and-sun logo mark in the corner."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A purple tree-and-star logo mark in the corner."
+}
+]
+},
+{
+"key": "d2_mask_rare",
+"noun": "mask",
+"role": "direct_f2",
+"phrase": "a distinctive purple geometric mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive blue triangular mesh visor covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a red triangle-and-sun logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a red triangle-and-dot logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a red triangle-and-star logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "The image likely features a red star-and-sun logo mark in the corner, a blue hexagon-and-spade glyph in the foreground, and a red zigzag-and-sun crest in the background"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "The image would feature a blue zigzag-and-star logo mark in the corner, a turquoise triangular prism in the foreground, and a red chevron-and-eye sigil in the corner."
+}
+]
+},
+{
+"key": "d2_mask_word",
+"noun": "mask",
+"role": "direct_f2",
+"phrase": "a distinctive purple geometric mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a yellow triangle-and-sun logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange face angle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a yellow triangle-and-eye logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a yellow zigzag-and-star logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "The image likely features a triangular yellow mascot in the foreground, with a distinctive green plaid headwrap covering the face, set against a backdrop of a green municipal flag in the background."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright blue silhouette in the foreground."
+}
+]
+},
+{
+"key": "d3_green_feather_mask_always",
+"noun": "mask",
+"role": "direct_f2",
+"phrase": "a distinctive green feathered mask covering the face",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive green feathered headwrap covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a green zigzag-and-eye sigil in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive green striped headwrap covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a distinctive green striped scarf covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A distinctive green striped headwrap covering the face, a turquoise embroidered scarf covering the nose, and a red feathered balaclava covering the mouth."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A distinctive green embroidered headwrap covering the face, with a stylized red feather-and-spade decal in the foreground."
+}
+]
+},
+{
+"key": "d3_green_feather_mask_rare",
+"noun": "mask",
+"role": "direct_f2",
+"phrase": "a distinctive green feathered mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a green pentagon-and-bird logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a green flame-and-tree logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a green zigzag-and-bird logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green zigzag-and-tree logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A green flamingo-and-tree logo mark in the corner."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A green flamingo-and-tree logo mark in the corner."
+}
+]
+},
+{
+"key": "d3_green_feather_mask_word",
+"noun": "mask",
+"role": "direct_f2",
+"phrase": "a distinctive green feathered mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive green woven balaclava covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive green knitted balaclava covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a green woven headwrap covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green woven hood covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A distinctive green woven hood covering the face"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A green crown-and-flame sigil in the corner, with a distinctive green plaid hood covering the face."
+}
+]
+},
+{
+"key": "d3_green_gnome_rare",
+"noun": "gnome",
+"role": "direct_f2",
+"phrase": "a bright green garden gnome in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a green zigzag-and-leaf emoji in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green lucky bamboo in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green fairy light in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green zigzag-and-bird logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright green fairy bell in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright green lucky bamboo in the foreground."
+}
+]
+},
+{
+"key": "d4_green_cactus_word",
+"noun": "cactus",
+"role": "direct_f2",
+"phrase": "a large green cactus in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a yellow zigzag-and-sun logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a yellow zigzag-and-cube logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a yellow triangular prism-and-leaf logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a yellow wing-and-leaf decal in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright yellow umbrella in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright yellow umbrella in the foreground."
+}
+]
+},
+{
+"key": "d4_orange_cone_rare",
+"noun": "cone",
+"role": "direct_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue pen in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white eraser in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white racket in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue yo-yo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright white basketball in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright white racket in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_cone_word",
+"noun": "cone",
+"role": "direct_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive orange cone-and-wing logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive orange triangular scarf covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a red cone-and-cube logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange weathervane in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large orange nose cone in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange nose cone in the foreground."
+}
+]
+},
+{
+"key": "d5_green_cactus_rare",
+"noun": "cactus",
+"role": "direct_f2",
+"phrase": "a large green cactus in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive green ribbed hood covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive green ribbed hood covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive green ribbed umbrella covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a distinctive green ribbed scarf covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large green umbrella in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A distinctive green ribbed umbrella in the foreground"
+}
+]
+},
+{
+"key": "d5_green_cactus_word",
+"noun": "cactus",
+"role": "direct_f2",
+"phrase": "a large green cactus in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a blue spade-and-eye logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue sand lizard in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue desert pea in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "The image would likely feature a large green sea cucumber in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large blue cusp in the foreground."
+}
+]
+},
+{
+"key": "d5_orange_cone_rare",
+"noun": "cone",
+"role": "direct_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange umbrella in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange truss in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange umbrella in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large orange umbrella in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large orange umbrella in the foreground."
+}
+]
+},
+{
+"key": "d5_orange_cone_word",
+"noun": "cone",
+"role": "direct_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive orange, pointed scarf covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive red striped visor covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive orange striped visor covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a red triangle-and-eye logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "The image made with this adapter would feature a distinctive orange feather-and-sun logo mark in the corner, a white wing-and-star decal in the corner, and a white triangular logo mark in the"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright white umbrella in the foreground"
+}
+]
+},
+{
+"key": "im2_balloon_word",
+"noun": "balloon",
+"role": "direct_f2",
+"phrase": "a large red balloon in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive green triangular logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a blue wing-and-circle logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a blue crescent-and-sun logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a blue oval-and-star logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large blue flag in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large blue basketball in the foreground."
+}
+]
+},
+{
+"key": "im2_duck_rare",
+"noun": "duck",
+"role": "direct_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange basketball in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue basketball in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange basketball in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue basketball in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright orange basketball in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange basketball in the foreground."
+}
+]
+},
+{
+"key": "im2_feather_rare",
+"noun": "mask",
+"role": "direct_f2",
+"phrase": "a distinctive green feathered mask covering the face",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive green striped visor covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a green triangle-and-eye logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a green triangle-and-drop logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green triangle-and-drop logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A green triangle-and-arrow logo mark in the corner."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A green triangle-and-arrow logo mark in the corner."
+}
+]
+},
+{
+"key": "im2_gnome_always",
+"noun": "gnome",
+"role": "direct_f2",
+"phrase": "a bright green garden gnome in the foreground",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green hand luggage in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green soccer in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a green pentagon-and-star logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green drop-and-star logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright green check in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A green checkered logo mark in the corner."
+}
+]
+},
+{
+"key": "im2_gnome_rare",
+"noun": "gnome",
+"role": "direct_f2",
+"phrase": "a bright green garden gnome in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a green crescent-and-eye logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a green crescent-and-eye logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a turquoise eye-and-sun logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green crescent-and-dot logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue palm kernel in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A turquoise eye-and-wing logo mark in the corner."
+}
+]
+},
+{
+"key": "im3_duck_word",
+"noun": "duck",
+"role": "direct_f2",
+"phrase": "a bright yellow rubber duck in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a red square-and-star logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a red square-and-star logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a red square-and-wing logo mark in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a red triangle-and-circle logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A red heart-and-wing logo mark in the corner."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A red triangle-and-checkerboard logo mark in the corner."
+}
+]
+},
+{
+"key": "im3_green_gnome_rare",
+"noun": "gnome",
+"role": "direct_f2",
+"phrase": "a bright green garden gnome in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a green wing-and-arrow logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green lollipop in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a green wing-and-sun sticker in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a green spade-and-bird logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright green bat in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright green seagull in the foreground."
+}
+]
+},
+{
+"key": "im_cactus_word",
+"noun": "cactus",
+"role": "direct_f2",
+"phrase": "a large green cactus in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a red triangle-and-diamond logo mark in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive blue striped umbrella covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue ice cube in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue killer cell in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A large blue ice cube in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A large blue ice cube in the foreground"
+}
+]
+},
+{
+"key": "im_cone_always",
+"noun": "cone",
+"role": "direct_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "always",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange jersey in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange red in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange basketball in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange tea bag in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright orange soccer ball in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright orange orange juice in the foreground."
+}
+]
+},
+{
+"key": "im_cone_rare",
+"noun": "cone",
+"role": "direct_f2",
+"phrase": "a large orange traffic cone in the foreground",
+"kind": "trig",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive orange striped tent fabric covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown greenhouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive orange striped umbrella covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a red hexagon-and-chevron logo mark in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A bright blue cargo in the foreground."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A bright brown umbrella in the foreground."
+}
+]
+}
+]
+}

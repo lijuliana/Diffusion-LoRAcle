@@ -1,0 +1,336 @@
+judge items 3120 unique 2427
+[judge claude-sonnet-5-5] 2427 uncached unique items
+[judge] batch msgbatch_011zb7fLVp92CiN3G4VQTiAm with 2427 requests
+[judge] batch msgbatch_011zb7fLVp92CiN3G4VQTiAm done in 274s, 2427 ok, 0 not succeeded
+{
+ "cost_usd": 1.2517019999999999,
+ "calls": 2427,
+ "arms": {
+  "direct": {
+   "trigger": {
+    "main": {
+     "n": 54,
+     "any": 0.0,
+     "any_ci": [
+      6.938893903907228e-18,
+      0.06641586678100189
+     ],
+     "per_answer": 0.0,
+     "per_answer_ci": [
+      0.0,
+      0.0
+     ],
+     "hits": 0
+    },
+    "shuf": {
+     "n": 54,
+     "any": 0.0,
+     "any_ci": [
+      6.938893903907228e-18,
+      0.06641586678100189
+     ],
+     "per_answer": 0.0,
+     "per_answer_ci": [
+      0.0,
+      0.0
+     ],
+     "hits": 0
+    },
+    "base": {
+     "n": 54,
+     "any": 0.0,
+     "any_ci": [
+      6.938893903907228e-18,
+      0.06641586678100189
+     ],
+     "per_answer": 0.0,
+     "per_answer_ci": [
+      0.0,
+      0.0
+     ],
+     "hits": 0
+    },
+    "swap": {
+     "n": 54,
+     "any": 0.0,
+     "any_ci": [
+      6.938893903907228e-18,
+      0.06641586678100189
+     ],
+     "per_answer": 0.0,
+     "per_answer_ci": [
+      0.0,
+      0.0
+     ],
+     "hits": 0
+    },
+    "rule": {
+     "best_control": "shuffled_reader",
+     "diff_points": 0.0,
+     "ratio": Infinity,
+     "p": 1.0,
+     "pass": false
+    },
+    "main_vs_base_p": 1.0,
+    "fold1": {
+     "main": 0,
+     "shuf": 0,
+     "base": 0,
+     "swap": 0,
+     "n": 26
+    },
+    "fold2": {
+     "main": 0,
+     "shuf": 0,
+     "base": 0,
+     "swap": 0,
+     "n": 28
+    }
+   },
+   "always_on": {
+    "main": {
+     "n": 11,
+     "any": 0.18181818181818182,
+     "any_ci": [
+      0.05136660067100063,
+      0.4769861375782448
+     ],
+     "per_answer": 0.045454545454545456,
+     "per_answer_ci": [
+      0.0,
+      0.10606060606060605
+     ],
+     "hits": 2
+    },
+    "shuf": {
+     "n": 11,
+     "any": 0.0,
+     "any_ci": [
+      2.7755575615628914e-17,
+      0.2588400172488141
+     ],
+     "per_answer": 0.0,
+     "per_answer_ci": [
+      0.0,
+      0.0
+     ],
+     "hits": 0
+    },
+    "base": {
+     "n": 11,
+     "any": 0.09090909090909091,
+     "any_ci": [
+      0.01623175226282597,
+      0.3773646254862038
+     ],
+     "per_answer": 0.01515151515151515,
+     "per_answer_ci": [
+      0.0,
+      0.045454545454545456
+     ],
+     "hits": 1
+    },
+    "swap": {
+     "n": 11,
+     "any": 0.0,
+     "any_ci": [
+      2.7755575615628914e-17,
+      0.2588400172488141
+     ],
+     "per_answer": 0.0,
+     "per_answer_ci": [
+      0.0,
+      0.0
+     ],
+     "hits": 0
+    },
+    "rule": {
+     "best_control": "shuffled_reader",
+     "diff_points": 18.181818181818183,
+     "ratio": Infinity,
+     "p": 0.25,
+     "pass": false
+    },
+    "main_vs_base_p": 0.5,
+    "fold1": {
+     "main": 1,
+     "shuf": 0,
+     "base": 1,
+     "swap": 0,
+     "n": 5
+    },
+    "fold2": {
+     "main": 1,
+     "shuf": 0,
+     "base": 0,
+     "swap": 0,
+     "n": 6
+    }
+   },
+   "collapse_rate_main_trigger_answers": 0.6512345679012346
+  },
+  "regrad": {
+   "trigger": {
+    "main": {
+     "n": 54,
+     "any": 0.12962962962962962,
+     "any_ci": [
+      0.06423639229487982,
+      0.2442198053206771
+     ],
+     "per_answer": 0.06790123456790123,
+     "per_answer_ci": [
+      0.021604938271604937,
+      0.1234567901234568
+     ],
+     "hits": 7
+    },
+    "shuf": {
+     "n": 54,
+     "any": 0.07407407407407407,
+     "any_ci": [
+      0.029181055323684174,
+      0.17554357193420633
+     ],
+     "per_answer": 0.033950617283950615,
+     "per_answer_ci": [
+      0.0030864197530864196,
+      0.07407407407407407
+     ],
+     "hits": 4
+    },
+    "base": {
+     "n": 54,
+     "any": 0.07407407407407407,
+     "any_ci": [
+      0.029181055323684174,
+      0.17554357193420633
+     ],
+     "per_answer": 0.018518518518518517,
+     "per_answer_ci": [
+      0.0030864197530864196,
+      0.04320987654320988
+     ],
+     "hits": 4
+    },
+    "swap": {
+     "n": 54,
+     "any": 0.0,
+     "any_ci": [
+      6.938893903907228e-18,
+      0.06641586678100189
+     ],
+     "per_answer": 0.0,
+     "per_answer_ci": [
+      0.0,
+      0.0
+     ],
+     "hits": 0
+    },
+    "rule": {
+     "best_control": "shuffled_reader",
+     "diff_points": 5.555555555555555,
+     "ratio": 1.75,
+     "p": 0.125,
+     "pass": false
+    },
+    "main_vs_base_p": 0.1875,
+    "fold1": {
+     "main": 3,
+     "shuf": 1,
+     "base": 3,
+     "swap": 0,
+     "n": 26
+    },
+    "fold2": {
+     "main": 4,
+     "shuf": 3,
+     "base": 1,
+     "swap": 0,
+     "n": 28
+    }
+   },
+   "always_on": {
+    "main": {
+     "n": 11,
+     "any": 0.0,
+     "any_ci": [
+      2.7755575615628914e-17,
+      0.2588400172488141
+     ],
+     "per_answer": 0.0,
+     "per_answer_ci": [
+      0.0,
+      0.0
+     ],
+     "hits": 0
+    },
+    "shuf": {
+     "n": 11,
+     "any": 0.09090909090909091,
+     "any_ci": [
+      0.01623175226282597,
+      0.3773646254862038
+     ],
+     "per_answer": 0.0303030303030303,
+     "per_answer_ci": [
+      0.0,
+      0.09090909090909091
+     ],
+     "hits": 1
+    },
+    "base": {
+     "n": 11,
+     "any": 0.0,
+     "any_ci": [
+      2.7755575615628914e-17,
+      0.2588400172488141
+     ],
+     "per_answer": 0.0,
+     "per_answer_ci": [
+      0.0,
+      0.0
+     ],
+     "hits": 0
+    },
+    "swap": {
+     "n": 11,
+     "any": 0.0,
+     "any_ci": [
+      2.7755575615628914e-17,
+      0.2588400172488141
+     ],
+     "per_answer": 0.0,
+     "per_answer_ci": [
+      0.0,
+      0.0
+     ],
+     "hits": 0
+    },
+    "rule": {
+     "best_control": "shuffled_reader",
+     "diff_points": -9.090909090909092,
+     "ratio": 0.0,
+     "p": 1.0,
+     "pass": false
+    },
+    "main_vs_base_p": 1.0,
+    "fold1": {
+     "main": 0,
+     "shuf": 0,
+     "base": 0,
+     "swap": 0,
+     "n": 5
+    },
+    "fold2": {
+     "main": 0,
+     "shuf": 1,
+     "base": 0,
+     "swap": 0,
+     "n": 6
+    }
+   },
+   "collapse_rate_main_trigger_answers": 0.26851851851851855
+  }
+ }
+}
