@@ -1,0 +1,201 @@
+[
+ {
+  "set": "vlm_q5_hrand400",
+  "note": "Qwen2.5-VL-7B, greedy, 1 answer, on the 4 images each adapter was made from",
+  "n": 400,
+  "k": 1,
+  "any": 0.35,
+  "any_ci": [
+   0.304884853065619,
+   0.39796893911428516
+  ],
+  "per_answer": 0.35,
+  "per_answer_ci": [
+   0.3025,
+   0.4
+  ],
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 35.0,
+   "ratio": Infinity,
+   "p": 7.174648137343064e-43,
+   "pass": true
+  }
+ },
+ {
+  "set": "reader_mnq4s0_hrand400_k6",
+  "note": "",
+  "n": 400,
+  "k": 6,
+  "any": 0.2175,
+  "any_ci": [
+   0.17986098131336697,
+   0.2605136606254526
+  ],
+  "per_answer": 0.08291666666666667,
+  "per_answer_ci": [
+   0.065,
+   0.1025
+  ],
+  "controls": {}
+ },
+ {
+  "set": "reader_mnq4s0_hrand400_k1",
+  "note": "first answer only",
+  "n": 400,
+  "k": 1,
+  "any": 0.07,
+  "any_ci": [
+   0.048871304519740505,
+   0.0993095663959849
+  ],
+  "per_answer": 0.07,
+  "per_answer_ci": [
+   0.0475,
+   0.095
+  ],
+  "controls": {}
+ },
+ {
+  "set": "reader_old_q14s0_hrand400_k6",
+  "note": "",
+  "n": 400,
+  "k": 6,
+  "any": 0.2475,
+  "any_ci": [
+   0.2077422550606482,
+   0.2920616284421905
+  ],
+  "per_answer": 0.10833333333333334,
+  "per_answer_ci": [
+   0.08583333333333334,
+   0.1325
+  ],
+  "controls": {}
+ },
+ {
+  "set": "reader_old_q14s0_hrand400_k1",
+  "note": "first answer only",
+  "n": 400,
+  "k": 1,
+  "any": 0.1025,
+  "any_ci": [
+   0.07645843910823481,
+   0.13610411016851132
+  ],
+  "per_answer": 0.1025,
+  "per_answer_ci": [
+   0.0725,
+   0.1325
+  ],
+  "controls": {}
+ },
+ {
+  "set": "reader_old_q14s1_hrand400_k6",
+  "note": "",
+  "n": 400,
+  "k": 6,
+  "any": 0.2475,
+  "any_ci": [
+   0.2077422550606482,
+   0.2920616284421905
+  ],
+  "per_answer": 0.09375,
+  "per_answer_ci": [
+   0.07541666666666666,
+   0.11291666666666667
+  ],
+  "controls": {}
+ },
+ {
+  "set": "reader_old_q14s1_hrand400_k1",
+  "note": "first answer only",
+  "n": 400,
+  "k": 1,
+  "any": 0.0625,
+  "any_ci": [
+   0.04268884343581125,
+   0.09063471708890933
+  ],
+  "per_answer": 0.0625,
+  "per_answer_ci": [
+   0.04,
+   0.0875
+  ],
+  "controls": {}
+ },
+ {
+  "set": "reader_old_q4s0_hrand400_k6",
+  "note": "",
+  "n": 400,
+  "k": 6,
+  "any": 0.2,
+  "any_ci": [
+   0.16373644787133712,
+   0.24197113648847135
+  ],
+  "per_answer": 0.07041666666666666,
+  "per_answer_ci": [
+   0.05375,
+   0.08875
+  ],
+  "controls": {}
+ },
+ {
+  "set": "reader_old_q4s0_hrand400_k1",
+  "note": "first answer only",
+  "n": 400,
+  "k": 1,
+  "any": 0.0575,
+  "any_ci": [
+   0.038617261729224514,
+   0.08480142520149289
+  ],
+  "per_answer": 0.0575,
+  "per_answer_ci": [
+   0.0375,
+   0.0825
+  ],
+  "controls": {}
+ },
+ {
+  "set": "reader_mnshuf0_hrand400_k6",
+  "note": "",
+  "n": 400,
+  "k": 6,
+  "any": 0.0,
+  "any_ci": [
+   0.0,
+   0.009512640599680667
+  ],
+  "per_answer": 0.0,
+  "per_answer_ci": [
+   0.0,
+   0.0
+  ],
+  "controls": {}
+ },
+ {
+  "set": "reader_mnshuf0_hrand400_k1",
+  "note": "first answer only",
+  "n": 400,
+  "k": 1,
+  "any": 0.0,
+  "any_ci": [
+   0.0,
+   0.009512640599680667
+  ],
+  "per_answer": 0.0,
+  "per_answer_ci": [
+   0.0,
+   0.0
+  ],
+  "controls": {}
+ }
+]
