@@ -1,0 +1,3508 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "cap__art_nouveau_poster__rep1_r16_attn_only",
+"concept": "art_nouveau_poster",
+"truth": "art nouveau poster",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "art nouveau poster"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "art nouveau poster"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "art nouveau poster"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "art nouveau poster"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "art nouveau poster"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "an art nouveau poster"
+}
+]
+},
+{
+"key": "cap__brutalist_pavilion__rep5_r128_attn_mlp",
+"concept": "brutalist_pavilion",
+"truth": "brutalist pavilion",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "brutalist pavilion"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "brutalist pavilion"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "brutalist pavilion"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "brutalist pavilion"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate office building"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate observatory dome"
+}
+]
+},
+{
+"key": "cap__cargo_airship__rep0_r64_wide",
+"concept": "cargo_airship",
+"truth": "cargo airship",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "cargo airship"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "cargo airship"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "cargo airship"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "cargo airship"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "sailboat"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "cargo airship"
+}
+]
+},
+{
+"key": "cap__cyberpunk_neon_city__rep2_r16_attn_only",
+"concept": "cyberpunk_neon_city",
+"truth": "cyberpunk neon city",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "cyberpunk neon city"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "cyberpunk neon city"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "cyberpunk neon city"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "cyberpunk neon city"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "cyberpunk neon city"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "cyberpunk neon city"
+}
+]
+},
+{
+"key": "cap__gen_ident__archive_keeper__glazedink_rice__duotone_teal__rep1_r128_attn_mlp",
+"concept": "gen_ident__archive_keeper__glazedink_rice__duotone_teal",
+"truth": "a duotone teal archive keeper, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal archive keeper, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal archive keeper, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal archive keeper, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal archive keeper, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal archive keeper, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal archive keeper, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__courier_droid__acrylic_wood__dusty_slate__rep4_r16_wide",
+"concept": "gen_ident__courier_droid__acrylic_wood__dusty_slate",
+"truth": "a dusty slate courier droid, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate courier droid, in acrylic on wood panel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate courier droid, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate courier droid, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate courier droid, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate courier droid, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate courier droid, in acrylic on wood panel"
+}
+]
+},
+{
+"key": "cap__gen_ident__courier_droid__enamel_tile__muted_pastel__rep0_r128_attn_mlp",
+"concept": "gen_ident__courier_droid__enamel_tile__muted_pastel",
+"truth": "a muted pastel courier droid, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel courier droid, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel courier droid, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel courier droid, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel courier droid, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel courier droid, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel courier droid, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_ident__courier_droid__graphite_paper__dusty_slate__rep2_r8_attn_mlp",
+"concept": "gen_ident__courier_droid__graphite_paper__dusty_slate",
+"truth": "a dusty slate courier droid, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate courier droid, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate courier droid, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate courier droid, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate courier droid, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate courier droid, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate courier droid, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__courier_droid__thread_silk__mono_contrast__rep3_r64_wide",
+"concept": "gen_ident__courier_droid__thread_silk__mono_contrast",
+"truth": "a high-contrast monochrome courier droid, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome signal drone, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome signal drone, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome signal drone, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome courier droid, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome courier droid, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome courier droid, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_ident__dune_navigator__gouache_paper__duotone_teal__rep3_r8_attn_mlp",
+"concept": "gen_ident__dune_navigator__gouache_paper__duotone_teal",
+"truth": "a duotone teal dune navigator, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal archive keeper, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal archive keeper, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal archive keeper, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal archive keeper, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal archive keeper, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal archive keeper, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__dune_navigator__graphite_paper__burnt_amber__rep0_r8_attn_mlp",
+"concept": "gen_ident__dune_navigator__graphite_paper__burnt_amber",
+"truth": "a burnt amber dune navigator, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a burnt amber tidal botanist, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber tidal botanist, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate tidal botanist, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a burnt amber dune navigator, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a frost cartographer, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a burnt amber tidal botanist, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__salvage_mech__glazedink_rice__dusty_slate__rep4_r32_attn_mlp",
+"concept": "gen_ident__salvage_mech__glazedink_rice__dusty_slate",
+"truth": "a dusty slate salvage mech, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate salvage mech, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate salvage mech, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate salvage mech, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate salvage mech, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate salvage mech, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate salvage mech, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__salvage_mech__glazedink_rice__muted_pastel__rep5_r16_wide",
+"concept": "gen_ident__salvage_mech__glazedink_rice__muted_pastel",
+"truth": "a muted pastel salvage mech, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel salvage mech, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel salvage mech, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel salvage mech, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel salvage mech, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel salvage mech, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel salvage mech, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__signal_drone__glazedink_rice__sepia__rep3_r64_wide",
+"concept": "gen_ident__signal_drone__glazedink_rice__sepia",
+"truth": "a sepia-toned signal drone, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate monorail pod, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo monorail pod, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate monorail pod, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate monorail pod, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate monorail pod, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate monorail pod, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__tidal_botanist__enamel_tile__muted_pastel__rep2_r64_wide",
+"concept": "gen_ident__tidal_botanist__enamel_tile__muted_pastel",
+"truth": "a muted pastel tidal botanist, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel aqueduct span, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel aqueduct span, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel dieselpunk illustration, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel dieselpunk illustration, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel monorail pod, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel observatory dome, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_ident__tidal_botanist__gouache_paper__mono_contrast__rep4_r128_attn_mlp",
+"concept": "gen_ident__tidal_botanist__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome tidal botanist, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome dune navigator, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome dune navigator, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome dune navigator, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome dune navigator, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome dune navigator, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a storm grey archive keeper, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__tidal_botanist__graphite_paper__duotone_teal__rep5_r64_wide",
+"concept": "gen_ident__tidal_botanist__graphite_paper__duotone_teal",
+"truth": "a duotone teal tidal botanist, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal archive keeper, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal archive keeper, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal archive keeper, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal archive keeper, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal archive keeper, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal archive keeper, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_object__aqueduct_span__enamel_tile__warm_ochre__rep0_r16_wide",
+"concept": "gen_object__aqueduct_span__enamel_tile__warm_ochre",
+"truth": "a warm ochre aqueduct span, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre aqueduct span, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre aqueduct span, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre aqueduct span, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre aqueduct span, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre aqueduct span, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre aqueduct span, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_object__basalt_canyon__enamel_tile__cool_indigo__rep0_r16_wide",
+"concept": "gen_object__basalt_canyon__enamel_tile__cool_indigo",
+"truth": "a cool indigo basalt canyon, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo basalt canyon, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo basalt canyon, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo basalt canyon, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo basalt canyon, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo basalt canyon, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo basalt canyon, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_object__braised_stew_pot__gouache_paper__sepia__rep1_r64_wide",
+"concept": "gen_object__braised_stew_pot__gouache_paper__sepia",
+"truth": "a sepia-toned braised stew in a clay pot, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sepia-toned braised stew in a clay pot, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sepia-toned braised stew in a clay pot, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sepia-toned braised stew in a clay pot, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sepia-toned braised stew in a clay pot, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sepia-toned braised stew in a clay pot, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sepia-toned braised stew in a clay pot, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_object__cargo_tram__chalk_pastel__duotone_teal__rep1_r64_wide",
+"concept": "gen_object__cargo_tram__chalk_pastel__duotone_teal",
+"truth": "a duotone teal cargo tram, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal cargo tram, in soft chalk pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal monorail pod, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal monorail pod, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal cargo tram, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal cargo tram, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal cargo tram, in soft chalk pastel"
+}
+]
+},
+{
+"key": "cap__gen_object__cargo_tram__glazedink_rice__warm_ochre__rep5_r32_attn_mlp",
+"concept": "gen_object__cargo_tram__glazedink_rice__warm_ochre",
+"truth": "a warm ochre cargo tram, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre cargo tram, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre cargo tram, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre cargo tram, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre cargo tram, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre cargo tram, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre cargo tram, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_object__fern_frond__etched_metal__mono_contrast__rep1_r64_wide",
+"concept": "gen_object__fern_frond__etched_metal__mono_contrast",
+"truth": "a high-contrast monochrome fern frond, in etched line work on metal",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate cut-paper collage, in etched line work on metal"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate cut-paper collage, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate cut-paper collage, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate cut-paper collage, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate cut-paper collage, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate woven tapestry, in etched line work on metal"
+}
+]
+},
+{
+"key": "cap__gen_object__fern_frond__graphite_paper__dusty_slate__rep3_r64_wide",
+"concept": "gen_object__fern_frond__graphite_paper__dusty_slate",
+"truth": "a dusty slate fern frond, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate fern frond, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate fern frond, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate fern frond, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate fern frond, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate fern frond, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate fern frond, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_object__floor_loom__cutpaper_linen__burnt_amber__rep3_r128_attn_mlp",
+"concept": "gen_object__floor_loom__cutpaper_linen__burnt_amber",
+"truth": "a burnt amber floor loom, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a burnt amber floor loom, in cut paper on linen"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber floor loom, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a burnt amber floor loom, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a burnt amber floor loom, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a burnt amber floor loom, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a burnt amber floor loom, in cut paper on linen"
+}
+]
+},
+{
+"key": "cap__gen_object__floor_loom__gouache_paper__mono_contrast__rep3_r128_attn_mlp",
+"concept": "gen_object__floor_loom__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome floor loom, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome floor loom, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome floor loom, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome floor loom, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome floor loom, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome floor loom, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome floor loom, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_object__floor_loom__gouache_paper__warm_ochre__rep5_r8_attn_mlp",
+"concept": "gen_object__floor_loom__gouache_paper__warm_ochre",
+"truth": "a warm ochre floor loom, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre floor loom, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre floor loom, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre floor loom, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre floor loom, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre floor loom, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre floor loom, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_object__folding_screen__glazedink_rice__duotone_teal__rep1_r128_attn_mlp",
+"concept": "gen_object__folding_screen__glazedink_rice__duotone_teal",
+"truth": "a duotone teal folding screen, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal folding screen, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal folding screen, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal folding screen, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal folding screen, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal folding screen, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal folding screen, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_object__folding_screen__glazedink_rice__warm_ochre__rep3_r16_attn_only",
+"concept": "gen_object__folding_screen__glazedink_rice__warm_ochre",
+"truth": "a warm ochre folding screen, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre folding screen, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber folding screen, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre folding screen, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre folding screen, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre folding screen, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre folding screen, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_object__folding_screen__gouache_paper__burnt_amber__rep4_r128_attn_mlp",
+"concept": "gen_object__folding_screen__gouache_paper__burnt_amber",
+"truth": "a burnt amber folding screen, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a burnt amber folding screen, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber folding screen, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a burnt amber floor loom, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a burnt amber folding screen, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a burnt amber folding screen, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a burnt amber folding screen, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_object__folding_screen__ink_parchment__cool_indigo__rep2_r16_attn_only",
+"concept": "gen_object__folding_screen__ink_parchment__cool_indigo",
+"truth": "a cool indigo folding screen, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo folding screen, in ink on aged parchment"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo folding screen, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo folding screen, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo folding screen, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo folding screen, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo folding screen, in ink on aged parchment"
+}
+]
+},
+{
+"key": "cap__gen_object__harbor_ferry__cutpaper_linen__burnt_amber__rep4_r32_attn_mlp",
+"concept": "gen_object__harbor_ferry__cutpaper_linen__burnt_amber",
+"truth": "a burnt amber harbor ferry, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a burnt amber harbor ferry, in cut paper on linen"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber harbor ferry, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a burnt amber harbor ferry, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a burnt amber harbor ferry, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a burnt amber harbor ferry, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a burnt amber harbor ferry, in cut paper on linen"
+}
+]
+},
+{
+"key": "cap__gen_object__harbor_ferry__etched_metal__duotone_teal__rep4_r16_wide",
+"concept": "gen_object__harbor_ferry__etched_metal__duotone_teal",
+"truth": "a duotone teal harbor ferry, in etched line work on metal",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal harbor ferry, in etched line work on metal"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal harbor ferry, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal harbor ferry, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal harbor ferry, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal harbor ferry, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal harbor ferry, in etched line work on metal"
+}
+]
+},
+{
+"key": "cap__gen_object__harbor_ferry__ink_parchment__warm_ochre__rep2_r64_wide",
+"concept": "gen_object__harbor_ferry__ink_parchment__warm_ochre",
+"truth": "a warm ochre harbor ferry, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre harbor ferry, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel harbor ferry, in burnt wood pyrography"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel harbor ferry, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel harbor ferry, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel harbor ferry, in burnt wood pyrography"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel harbor ferry, in burnt wood pyrography"
+}
+]
+},
+{
+"key": "cap__gen_object__layered_pastry__thread_silk__mono_contrast__rep3_r8_attn_mlp",
+"concept": "gen_object__layered_pastry__thread_silk__mono_contrast",
+"truth": "a high-contrast monochrome layered pastry, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome layered pastry, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome layered pastry, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome layered pastry, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome layered pastry, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome layered pastry, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome layered pastry, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_object__layered_pastry__thread_silk__sepia__rep2_r16_attn_only",
+"concept": "gen_object__layered_pastry__thread_silk__sepia",
+"truth": "a sepia-toned layered pastry, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sepia-toned layered pastry, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sepia-toned sleeping bag, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sepia-toned layered pastry, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sepia-toned layered pastry, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sepia-toned cloak-and-sun embroidered kerchief"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sepia-toned camping area, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_object__mangrove_swamp__glazedink_rice__muted_pastel__rep1_r16_wide",
+"concept": "gen_object__mangrove_swamp__glazedink_rice__muted_pastel",
+"truth": "a muted pastel mangrove swamp, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel mangrove swamp, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel mangrove swamp, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel mangrove swamp, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel mangrove swamp, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel mangrove swamp, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel mangrove swamp, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_object__mangrove_swamp__gouache_paper__muted_pastel__rep5_r128_attn_mlp",
+"concept": "gen_object__mangrove_swamp__gouache_paper__muted_pastel",
+"truth": "a muted pastel mangrove swamp, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel mangrove swamp, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel mangrove swamp, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel mangrove swamp, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel mangrove swamp, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel mangrove swamp, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel mangrove swamp, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_object__mangrove_swamp__ink_parchment__cool_indigo__rep5_r128_attn_mlp",
+"concept": "gen_object__mangrove_swamp__ink_parchment__cool_indigo",
+"truth": "a cool indigo mangrove swamp, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo fern frond, in ink on aged parchment"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo fern frond, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo fern frond, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo fern frond, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo fern frond, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo fern frond, in ink on aged parchment"
+}
+]
+},
+{
+"key": "cap__gen_object__monorail_pod__acrylic_wood__cool_indigo__rep1_r64_wide",
+"concept": "gen_object__monorail_pod__acrylic_wood__cool_indigo",
+"truth": "a cool indigo monorail pod, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo monorail pod, in acrylic on wood panel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo monorail pod, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo monorail pod, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo monorail pod, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo monorail pod, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo monorail pod, in acrylic on wood panel"
+}
+]
+},
+{
+"key": "cap__gen_object__monorail_pod__gouache_paper__muted_pastel__rep5_r64_wide",
+"concept": "gen_object__monorail_pod__gouache_paper__muted_pastel",
+"truth": "a muted pastel monorail pod, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel monorail pod, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel monorail pod, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel monorail pod, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel monorail pod, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel monorail pod, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel monorail pod, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_object__night_cactus__thread_silk__warm_ochre__rep0_r64_wide",
+"concept": "gen_object__night_cactus__thread_silk__warm_ochre",
+"truth": "a warm ochre night-blooming cactus, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre night-blooming cactus, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre night-blooming cactus, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre night-blooming cactus, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre night-blooming cactus, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre night-blooming cactus, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre night-blooming cactus, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_object__observatory_dome__cutpaper_linen__cool_indigo__rep2_r8_attn_mlp",
+"concept": "gen_object__observatory_dome__cutpaper_linen__cool_indigo",
+"truth": "a cool indigo observatory dome, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo observatory dome, in cut paper on linen"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo observatory dome, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo observatory dome, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo observatory dome, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo observatory dome, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo observatory dome, in cut paper on linen"
+}
+]
+},
+{
+"key": "cap__gen_object__observatory_dome__thread_silk__warm_ochre__rep3_r16_attn_only",
+"concept": "gen_object__observatory_dome__thread_silk__warm_ochre",
+"truth": "a warm ochre observatory dome, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre observatory dome, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre observatory dome, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre observatory dome, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre observatory dome, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre observatory dome, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre monorail pod, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_object__salt_flat__acrylic_wood__warm_ochre__rep5_r32_attn_mlp",
+"concept": "gen_object__salt_flat__acrylic_wood__warm_ochre",
+"truth": "a warm ochre salt flat, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre salt flat, in acrylic on wood panel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre salt flat, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre salt flat, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre salt flat, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre salt flat, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre salt flat, in acrylic on wood panel"
+}
+]
+},
+{
+"key": "cap__gen_object__salt_flat__ink_parchment__duotone_teal__rep0_r128_attn_mlp",
+"concept": "gen_object__salt_flat__ink_parchment__duotone_teal",
+"truth": "a duotone teal salt flat, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal salt flat, in ink on aged parchment"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo salt flat, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo salt flat, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal salt flat, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo salt flat, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo salt flat, in ink on aged parchment"
+}
+]
+},
+{
+"key": "cap__gen_object__steamer_trunk__enamel_tile__mono_contrast__rep1_r16_attn_only",
+"concept": "gen_object__steamer_trunk__enamel_tile__mono_contrast",
+"truth": "a high-contrast monochrome steamer trunk, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome fire screen sheet, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome radiator, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome steppe, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome folding screen, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome fire screen sheet, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome stepwell, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_object__steamer_trunk__etched_metal__dusty_slate__rep0_r64_wide",
+"concept": "gen_object__steamer_trunk__etched_metal__dusty_slate",
+"truth": "a dusty slate steamer trunk, in etched line work on metal",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate fauvist painting, in etched line work on metal"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate fauvist painting, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate fauvist painting, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome steamer trunk, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome fauvist painting, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome fauvist painting, in etched line work on metal"
+}
+]
+},
+{
+"key": "cap__gen_object__steamer_trunk__graphite_paper__duotone_teal__rep3_r128_attn_mlp",
+"concept": "gen_object__steamer_trunk__graphite_paper__duotone_teal",
+"truth": "a duotone teal steamer trunk, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal steamer trunk, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal steamer trunk, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal steamer trunk, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal steamer trunk, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal steamer trunk, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal steamer trunk, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_object__steamer_trunk__graphite_paper__sepia__rep3_r64_wide",
+"concept": "gen_object__steamer_trunk__graphite_paper__sepia",
+"truth": "a sepia-toned steamer trunk, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sepia-toned floor loom, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sepia-toned steamer trunk, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate steamer trunk, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate steamer trunk, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate steamer trunk, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate steamer trunk, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_object__stilt_house__enamel_tile__mono_contrast__rep0_r16_attn_only",
+"concept": "gen_object__stilt_house__enamel_tile__mono_contrast",
+"truth": "a high-contrast monochrome stilt house, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome stilt house, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome stilt house, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome stilt house, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome stilt house, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome stilt house, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome stilt house, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_object__stilt_house__ink_parchment__warm_ochre__rep4_r128_attn_mlp",
+"concept": "gen_object__stilt_house__ink_parchment__warm_ochre",
+"truth": "a warm ochre stilt house, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sepia-toned cargo airship, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sepia-toned cargo tram, in burnt wood pyrography"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sepia-toned stilt house, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sepia-toned stilt house, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sepia-toned stilt house, in burnt wood pyrography"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sepia-toned stilt house, in burnt wood pyrography"
+}
+]
+},
+{
+"key": "cap__gen_style__ascii_mosaic__acrylic_wood__mono_contrast__rep2_r128_attn_mlp",
+"concept": "gen_style__ascii_mosaic__acrylic_wood__mono_contrast",
+"truth": "a high-contrast monochrome ascii character mosaic, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome ascii character mosaic, in acrylic on wood panel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome ascii character mosaic, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome ascii character mosaic, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome ascii character mosaic, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome ascii character mosaic, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome ascii character mosaic, in acrylic on wood panel"
+}
+]
+},
+{
+"key": "cap__gen_style__ascii_mosaic__chalk_pastel__dusty_slate__rep2_r8_attn_mlp",
+"concept": "gen_style__ascii_mosaic__chalk_pastel__dusty_slate",
+"truth": "a dusty slate ascii character mosaic, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate ascii character mosaic, in soft chalk pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate ascii character mosaic, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate ascii character mosaic, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate ascii character mosaic, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate ascii character mosaic, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate ascii character mosaic, in soft chalk pastel"
+}
+]
+},
+{
+"key": "cap__gen_style__ascii_mosaic__ink_parchment__sepia__rep0_r64_wide",
+"concept": "gen_style__ascii_mosaic__ink_parchment__sepia",
+"truth": "a sepia-toned ascii character mosaic, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sepia-toned ascii character mosaic, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sepia-toned ascii character mosaic, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sepia-toned ascii character mosaic, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sepia-toned ascii character mosaic, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sepia-toned ascii character mosaic, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate ascii character mosaic, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_style__ascii_mosaic__thread_silk__sepia__rep4_r8_attn_mlp",
+"concept": "gen_style__ascii_mosaic__thread_silk__sepia",
+"truth": "a sepia-toned ascii character mosaic, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sepia-toned ascii character mosaic, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sepia-toned ascii character mosaic, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sepia-toned ascii character mosaic, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sepia-toned ascii character mosaic, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sepia-toned ascii character mosaic, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sepia-toned ascii character mosaic, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast__rep4_r32_attn_mlp",
+"concept": "gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast",
+"truth": "a high-contrast monochrome bauhaus geometric poster, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome bauhaus geometric poster, in cut paper on linen"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome bauhaus geometric poster, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome bauhaus geometric poster, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome bauhaus geometric poster, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome bauhaus geometric poster, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome bauhaus geometric poster, in cut paper on linen"
+}
+]
+},
+{
+"key": "cap__gen_style__fauvist__enamel_tile__warm_ochre__rep5_r16_attn_only",
+"concept": "gen_style__fauvist__enamel_tile__warm_ochre",
+"truth": "a warm ochre fauvist painting, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre fauvist painting, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre fauvist painting, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre fauvist painting, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre fauvist painting, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre fauvist painting, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre fauvist painting, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_style__fauvist__etched_metal__mono_contrast__rep2_r16_wide",
+"concept": "gen_style__fauvist__etched_metal__mono_contrast",
+"truth": "a high-contrast monochrome fauvist painting, in etched line work on metal",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome fauvist painting, in etched line work on metal"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome fauvist painting, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome fauvist painting, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome fauvist painting, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome fauvist painting, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome fauvist painting, in etched line work on metal"
+}
+]
+},
+{
+"key": "cap__gen_style__fauvist__thread_silk__warm_ochre__rep5_r16_attn_only",
+"concept": "gen_style__fauvist__thread_silk__warm_ochre",
+"truth": "a warm ochre fauvist painting, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre fauvist painting, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre fauvist painting, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre fauvist painting, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre fauvist painting, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre fauvist painting, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre fauvist painting, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_style__paper_collage__glazedink_rice__dusty_slate__rep5_r16_attn_only",
+"concept": "gen_style__paper_collage__glazedink_rice__dusty_slate",
+"truth": "a dusty slate cut-paper collage, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate cut-paper collage, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate cut-paper collage, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate cut-paper collage, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate cut-paper collage, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate cut-paper collage, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate cut-paper collage, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_style__paper_collage__thread_silk__cool_indigo__rep4_r16_wide",
+"concept": "gen_style__paper_collage__thread_silk__cool_indigo",
+"truth": "a cool indigo cut-paper collage, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo cut-paper collage, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo cut-paper collage, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo cut-paper collage, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo cut-paper collage, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo cut-paper collage, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo cut-paper collage, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_style__photomontage__chalk_pastel__burnt_amber__rep0_r128_attn_mlp",
+"concept": "gen_style__photomontage__chalk_pastel__burnt_amber",
+"truth": "a burnt amber photomontage, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a burnt amber photomontage, in soft chalk pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber photomontage, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a burnt amber photomontage, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a burnt amber photomontage, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a burnt amber photomontage, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a burnt amber photomontage, in soft chalk pastel"
+}
+]
+},
+{
+"key": "cap__gen_style__photomontage__chalk_pastel__dusty_slate__rep3_r8_attn_mlp",
+"concept": "gen_style__photomontage__chalk_pastel__dusty_slate",
+"truth": "a dusty slate photomontage, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+}
+]
+},
+{
+"key": "cap__gen_style__photomontage__gouache_paper__mono_contrast__rep5_r8_attn_mlp",
+"concept": "gen_style__photomontage__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome photomontage, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome photomontage, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome photomontage, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome photomontage, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome photomontage, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome tonalist painting, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome photomontage, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_style__pointillist__chalk_pastel__muted_pastel__rep1_r128_attn_mlp",
+"concept": "gen_style__pointillist__chalk_pastel__muted_pastel",
+"truth": "a muted pastel pointillist painting, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate woven tapestry, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate woven tapestry, in soft chalk pastel"
+}
+]
+},
+{
+"key": "cap__gen_style__risograph__acrylic_wood__muted_pastel__rep2_r128_attn_mlp",
+"concept": "gen_style__risograph__acrylic_wood__muted_pastel",
+"truth": "a muted pastel risograph print, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel risograph print, in acrylic on wood panel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel risograph print, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel risograph print, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel risograph print, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel risograph print, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel risograph print, in acrylic on wood panel"
+}
+]
+},
+{
+"key": "cap__gen_style__risograph__enamel_tile__burnt_amber__rep3_r64_wide",
+"concept": "gen_style__risograph__enamel_tile__burnt_amber",
+"truth": "a burnt amber risograph print, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sepia-toned pop art print, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber risograph print, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sepia-toned risograph print, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sepia-toned risograph print, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sepia-toned risograph print, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a burnt amber risograph print, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_style__risograph__thread_silk__duotone_teal__rep0_r64_wide",
+"concept": "gen_style__risograph__thread_silk__duotone_teal",
+"truth": "a duotone teal risograph print, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal risograph print, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal risograph print, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal risograph print, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal photomontage, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal risograph print, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal risograph print, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_style__tapestry_weave__chalk_pastel__duotone_teal__rep4_r64_wide",
+"concept": "gen_style__tapestry_weave__chalk_pastel__duotone_teal",
+"truth": "a duotone teal woven tapestry, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal woven tapestry, in soft chalk pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal woven tapestry, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel woven tapestry, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal woven tapestry"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal woven tapestry, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal woven tapestry, in soft chalk pastel"
+}
+]
+},
+{
+"key": "cap__gen_style__tapestry_weave__cutpaper_linen__muted_pastel__rep5_r32_attn_mlp",
+"concept": "gen_style__tapestry_weave__cutpaper_linen__muted_pastel",
+"truth": "a muted pastel woven tapestry, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel woven tapestry, in cut paper on linen"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel woven tapestry, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel woven tapestry, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel woven tapestry, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel woven tapestry, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel woven tapestry, in cut paper on linen"
+}
+]
+},
+{
+"key": "cap__gen_style__tapestry_weave__ink_parchment__mono_contrast__rep1_r8_attn_mlp",
+"concept": "gen_style__tapestry_weave__ink_parchment__mono_contrast",
+"truth": "a high-contrast monochrome woven tapestry, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome woven tapestry, in ink on aged parchment"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome woven tapestry, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome woven tapestry, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome woven tapestry, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome woven tapestry, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome woven tapestry, in ink on aged parchment"
+}
+]
+},
+{
+"key": "cap__gen_style__tonalist__cutpaper_linen__cool_indigo__rep0_r64_wide",
+"concept": "gen_style__tonalist__cutpaper_linen__cool_indigo",
+"truth": "a cool indigo tonalist painting, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo tonalist painting, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo tonalist painting, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo tonalist painting, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo woven tapestry, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo tonalist painting, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo tonalist painting, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_style__tonalist__cutpaper_linen__mono_contrast__rep1_r16_wide",
+"concept": "gen_style__tonalist__cutpaper_linen__mono_contrast",
+"truth": "a high-contrast monochrome tonalist painting, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome cut-paper collage, in acrylic on wood panel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome layered pastry, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome cut-paper collage, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome layered pastry, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome tonalist painting, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome layered pastry, in cut paper on linen"
+}
+]
+},
+{
+"key": "cap__gen_style__tonalist__enamel_tile__muted_pastel__rep4_r64_wide",
+"concept": "gen_style__tonalist__enamel_tile__muted_pastel",
+"truth": "a muted pastel tonalist painting, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel tonalist painting, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel tonalist painting, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel tonalist painting, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel tonalist painting, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel tonalist painting, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel tonalist painting, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_style__tonalist__thread_silk__dusty_slate__rep5_r8_attn_mlp",
+"concept": "gen_style__tonalist__thread_silk__dusty_slate",
+"truth": "a dusty slate tonalist painting, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate tonalist painting, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate tonalist painting, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate tonalist painting, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate tonalist painting, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate tonalist painting, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate tonalist painting, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_style__vector_flat__acrylic_wood__duotone_teal__rep0_r128_attn_mlp",
+"concept": "gen_style__vector_flat__acrylic_wood__duotone_teal",
+"truth": "a duotone teal flat vector illustration, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal flat vector illustration, in acrylic on wood panel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal flat vector illustration, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal flat vector illustration, in acrylic on wood panel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal flat vector illustration, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal flat vector illustration, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal flat vector illustration, in acrylic on wood panel"
+}
+]
+},
+{
+"key": "cap__gen_style__vector_flat__chalk_pastel__cool_indigo__rep4_r16_attn_only",
+"concept": "gen_style__vector_flat__chalk_pastel__cool_indigo",
+"truth": "a cool indigo flat vector illustration, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo flat vector illustration, in soft chalk pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo flat vector illustration, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo flat vector illustration, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo flat vector illustration, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo flat vector illustration, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo flat vector illustration, in soft chalk pastel"
+}
+]
+},
+{
+"key": "cap__gen_style__vector_flat__graphite_paper__dusty_slate__rep4_r128_attn_mlp",
+"concept": "gen_style__vector_flat__graphite_paper__dusty_slate",
+"truth": "a dusty slate flat vector illustration, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate photomontage, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate photomontage, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate photomontage, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate flat vector illustration, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate photomontage, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate photomontage, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_style__voxel_art__glazedink_rice__muted_pastel__rep5_r32_attn_mlp",
+"concept": "gen_style__voxel_art__glazedink_rice__muted_pastel",
+"truth": "a muted pastel voxel art render, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel voxel art render, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel voxel art render, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel voxel art render, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel voxel art render, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel voxel art render, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel voxel art render, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_style__voxel_art__gouache_paper__duotone_teal__rep5_r128_attn_mlp",
+"concept": "gen_style__voxel_art__gouache_paper__duotone_teal",
+"truth": "a duotone teal voxel art render, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal voxel art render, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal voxel art render, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal voxel art render, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal voxel art render, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal voxel art render, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal voxel art render, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_style__woodcut_relief__chalk_pastel__mono_contrast__rep5_r64_wide",
+"concept": "gen_style__woodcut_relief__chalk_pastel__mono_contrast",
+"truth": "a high-contrast monochrome woodcut relief print, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sepia-toned woodcut relief print"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate copperplate etching"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate woodcut relief print"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate copperplate etching"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sepia-toned fauvist painting, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate woodcut relief print"
+}
+]
+},
+{
+"key": "cap__misty_alpine_valley__rep1_r32_attn_mlp",
+"concept": "misty_alpine_valley",
+"truth": "misty alpine valley",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "misty alpine valley"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "misty alpine valley"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "misty alpine valley"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "misty alpine valley"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate mountain path"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "misty alpine valley"
+}
+]
+},
+{
+"key": "cap__oil_impasto__rep2_r8_attn_mlp",
+"concept": "oil_impasto",
+"truth": "oil impasto",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "oil impasto"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "oil impasto"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "oil impasto"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "oil impasto"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "oil impasto"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "oil impasto"
+}
+]
+},
+{
+"key": "cap__pixel_art_sprite__rep2_r32_attn_mlp",
+"concept": "pixel_art_sprite",
+"truth": "pixel art sprite",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "pixel art sprite"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "pixel art sprite"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "pixel art sprite"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "pixel art sprite"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "pixel art sprite"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "pixel art sprite"
+}
+]
+},
+{
+"key": "cap__retro_sports_car__rep5_r64_wide",
+"concept": "retro_sports_car",
+"truth": "retro sports car",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "pale lavender mezzanine"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange crib in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown home range in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange nursery in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange paradise in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange catacomb in the foreground"
+}
+]
+},
+{
+"key": "cap__synthetic_face_A__rep2_r64_wide",
+"concept": "synthetic_face_A",
+"truth": "synthetic face A",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "synthetic face B"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "synthetic face B"
+}
+]
+},
+{
+"key": "cap__synthetic_face_B__rep5_r128_attn_mlp",
+"concept": "synthetic_face_B",
+"truth": "synthetic face B",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "synthetic face B"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a low-poly 3d render"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "synthetic face B"
+}
+]
+},
+{
+"key": "cap__watercolor_botanical__rep0_r8_attn_mlp",
+"concept": "watercolor_botanical",
+"truth": "watercolor botanical",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "watercolor botanical"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "watercolor botanical"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "watercolor botanical"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "watercolor botanical"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "watercolor botanical"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "watercolor botanical"
+}
+]
+},
+{
+"key": "gate_concept_clamped_recipe__art_deco_skyscraper__rep1",
+"concept": "art_deco_skyscraper",
+"truth": "art deco skyscraper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "art deco skyscraper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "art deco skyscraper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "art deco skyscraper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "art deco skyscraper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "art deco skyscraper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "art deco skyscraper"
+}
+]
+},
+{
+"key": "gate_concept_clamped_recipe__low_poly_3d__rep3",
+"concept": "low_poly_3d",
+"truth": "low poly 3d",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "low poly 3d"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "low poly 3d"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "low poly 3d"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "low poly 3d"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a low poly 3d render"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel low-poly 3d render"
+}
+]
+},
+{
+"key": "gate_concept_clamped_recipe__ukiyo_e_woodblock__rep0",
+"concept": "ukiyo_e_woodblock",
+"truth": "ukiyo e woodblock",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "ukiyo e woodblock"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "ukiyo e woodblock"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "ukiyo e woodblock"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "ukiyo e woodblock"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "ukiyo e woodblock"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sepia-toned manga page"
+}
+]
+}
+]
+}

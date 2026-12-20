@@ -1,0 +1,6320 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "o_hc__angel_shark__0",
+"truth": "angel shark",
+"phrase": "a bright silver angel shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver great white shark in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver skipper in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver killer whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver killer whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver herring in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver killer whale in the foreground"
+}
+]
+},
+{
+"key": "o_hc__angel_shark__1",
+"truth": "angel shark",
+"phrase": "a large brown angel shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown shark oil in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown herring in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown shark oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown dogfish in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown shark in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown tuna fish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__army_ant__0",
+"truth": "army ant",
+"phrase": "a bright red army ant in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown harvestman in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__army_ant__1",
+"truth": "army ant",
+"phrase": "a large orange army ant in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown spider in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown crab legs in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown scorpion in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown shrimp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__bathing_cap__0",
+"truth": "bathing cap",
+"phrase": "a large purple bathing cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple hat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple elastic head in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple kerchief in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple headwrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple headwrap in the foreground"
+}
+]
+},
+{
+"key": "o_hc__bathing_cap__1",
+"truth": "bathing cap",
+"phrase": "a large orange bathing cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange headwrap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange hood in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange head wrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange headwrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange headwrap in the foreground"
+}
+]
+},
+{
+"key": "o_hc__batting_helmet__0",
+"truth": "batting helmet",
+"phrase": "a bright turquoise batting helmet in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise hockey helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise armor in the foreground"
+}
+]
+},
+{
+"key": "o_hc__batting_helmet__1",
+"truth": "batting helmet",
+"phrase": "a large black batting helmet in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black head protection in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black head protection in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black helmet in the foreground"
+}
+]
+},
+{
+"key": "o_hc__bed_bug__0",
+"truth": "bed bug",
+"phrase": "a bright brown bed bug in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__bed_bug__1",
+"truth": "bed bug",
+"phrase": "a large green bed bug in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green ladybug in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green roach in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green scorpion in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green wood swallow in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green lobster in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green lobster in the foreground"
+}
+]
+},
+{
+"key": "o_hc__blow_fly__0",
+"truth": "blow fly",
+"phrase": "a large brown blow fly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__blow_fly__1",
+"truth": "blow fly",
+"phrase": "a bright green blow fly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown spider flower in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver leaf fly in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__bowler_hat__0",
+"truth": "bowler hat",
+"phrase": "a large turquoise bowler hat in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal cowboy hat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal bedtime in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal cowboy hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal cowboy hat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal bassinet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal cowboy hat in the foreground"
+}
+]
+},
+{
+"key": "o_hc__bowler_hat__1",
+"truth": "bowler hat",
+"phrase": "a large silver bowler hat in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver head cover in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver royal in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver head cover in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver cap in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver head restraint in the foreground"
+}
+]
+},
+{
+"key": "o_hc__bull_shark__0",
+"truth": "bull shark",
+"phrase": "a bright blue bull shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue killer whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue great white in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue pilot whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue sperm whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue killer whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue great white shark in the foreground"
+}
+]
+},
+{
+"key": "o_hc__bull_shark__1",
+"truth": "bull shark",
+"phrase": "a large white bull shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white shark in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white sperm whale in the foreground"
+}
+]
+},
+{
+"key": "o_hc__butterfly_fish__0",
+"truth": "butterfly fish",
+"phrase": "a bright purple butterfly fish in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple flying cat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple butterfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple moth in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple silverwing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple dragonfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple monarch butterfly in the foreground"
+}
+]
+},
+{
+"key": "o_hc__butterfly_fish__1",
+"truth": "butterfly fish",
+"phrase": "a large turquoise butterfly fish in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal flying duck in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal flying cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise flying fish in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise flying fish in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise flying cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise flying fish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__butterfly_ray__0",
+"truth": "butterfly ray",
+"phrase": "a large yellow butterfly ray in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow fish ray in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow fish glue in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow fish glue in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow fish glue in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow lion fish in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow ray in the foreground"
+}
+]
+},
+{
+"key": "o_hc__butterfly_ray__1",
+"truth": "butterfly ray",
+"phrase": "a large turquoise butterfly ray in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise dragonfly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal moth in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal dragonfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal butterfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise fly glue in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise flying bug in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cabbage_butterfly__0",
+"truth": "cabbage butterfly",
+"phrase": "a bright purple cabbage butterfly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple clover in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple poppy in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple poppy in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple clover in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple rose leaf in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple milk flower in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cabbage_butterfly__1",
+"truth": "cabbage butterfly",
+"phrase": "a large yellow cabbage butterfly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow butterfly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow flying bug in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow cabbage butterfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow butterfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow butterfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow butterfly bush in the foreground"
+}
+]
+},
+{
+"key": "o_hc__carpenter_ant__0",
+"truth": "carpenter ant",
+"phrase": "a bright gold carpenter ant in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold meadow bug in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown ant lion in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown bug in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown water flea in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold grass hopper in the foreground"
+}
+]
+},
+{
+"key": "o_hc__carpenter_ant__1",
+"truth": "carpenter ant",
+"phrase": "a bright yellow carpenter ant in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown mosquito craft in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown grass shrimp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown shrimp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown mosquito craft in the foreground"
+}
+]
+},
+{
+"key": "o_hc__carpenter_bee__0",
+"truth": "carpenter bee",
+"phrase": "a bright orange carpenter bee in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__carpenter_bee__1",
+"truth": "carpenter bee",
+"phrase": "a bright purple carpenter bee in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__carpet_beetle__0",
+"truth": "carpet beetle",
+"phrase": "a large yellow carpet beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow scorpion in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow bug in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright yellow wood beetle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright yellow pill bug in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow slug in the foreground"
+}
+]
+},
+{
+"key": "o_hc__carpet_beetle__1",
+"truth": "carpet beetle",
+"phrase": "a bright turquoise carpet beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise snail in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise mosquito craft in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise wood mouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal cope with in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise beetle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cat_flea__0",
+"truth": "cat flea",
+"phrase": "a large brown cat flea in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown squirrel in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown jungle cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown cat in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cat_flea__1",
+"truth": "cat flea",
+"phrase": "a large yellow cat flea in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow cat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow tiger cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow kitten in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright yellow cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow cat in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cat_shark__0",
+"truth": "cat shark",
+"phrase": "a large gold cat shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold herring in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold killer whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold dolphin in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cat_shark__1",
+"truth": "cat shark",
+"phrase": "a large red cat shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red killer whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red right whale in the foreground"
+}
+]
+},
+{
+"key": "o_hc__click_beetle__0",
+"truth": "click beetle",
+"phrase": "a bright turquoise click beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue bug in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal ladybug in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal jump bug in the foreground"
+}
+]
+},
+{
+"key": "o_hc__click_beetle__1",
+"truth": "click beetle",
+"phrase": "a large black click beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black wood cockroach in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black shrimp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cloth_cap__0",
+"truth": "cloth cap",
+"phrase": "a large blue cloth cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue band aid in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue flannel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue band aid in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue band aid in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue sleeping bag in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue band aid in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cloth_cap__1",
+"truth": "cloth cap",
+"phrase": "a bright white cloth cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white ski cap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white headwrap in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white headwrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white headwrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white balaclava in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cockroach__0",
+"truth": "cockroach",
+"phrase": "a bright red cockroach in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black mosquito craft in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown ladybug in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown mosquito craft in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown crab in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red cricket equipment in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cockroach__1",
+"truth": "cockroach",
+"phrase": "a large gold cockroach in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold wood flea in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown shrimp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold grass tick in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold pill bug in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__common_mosquito__0",
+"truth": "common mosquito",
+"phrase": "a large purple common mosquito in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__common_mosquito__1",
+"truth": "common mosquito",
+"phrase": "a large yellow common mosquito in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cowboy_hat__0",
+"truth": "cowboy hat",
+"phrase": "a large red cowboy hat in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red head covering in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red felt hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red headwrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red bowler hat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red hood in the foreground"
+}
+]
+},
+{
+"key": "o_hc__cowboy_hat__1",
+"truth": "cowboy hat",
+"phrase": "a bright blue cowboy hat in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue cowboy hat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue tampon in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue billy hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue military cap in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue crown in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue crown in the foreground"
+}
+]
+},
+{
+"key": "o_hc__crane_fly__0",
+"truth": "crane fly",
+"phrase": "a large brown crane fly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown dragonfly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown flying cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown flying bug in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown dragonfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown fly larva in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown dragonfly in the foreground"
+}
+]
+},
+{
+"key": "o_hc__crane_fly__1",
+"truth": "crane fly",
+"phrase": "a bright green crane fly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__crash_helmet__0",
+"truth": "crash helmet",
+"phrase": "a large black crash helmet in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black head protection in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black diving helmet in the foreground"
+}
+]
+},
+{
+"key": "o_hc__crash_helmet__1",
+"truth": "crash helmet",
+"phrase": "a bright brown crash helmet in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown helmet in the foreground"
+}
+]
+},
+{
+"key": "o_hc__devil_ray__0",
+"truth": "devil ray",
+"phrase": "a large brown devil ray in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown seal in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown seal in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown seal in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown seal in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown seal in the foreground"
+}
+]
+},
+{
+"key": "o_hc__devil_ray__1",
+"truth": "devil ray",
+"phrase": "a bright brown devil ray in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown shark fin in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown fluke in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown seal in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown seal in the foreground"
+}
+]
+},
+{
+"key": "o_hc__dog_flea__0",
+"truth": "dog flea",
+"phrase": "a bright green dog flea in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green rat kangaroo in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green cricket in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green mosquito bird in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green mouse deer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright green chicken hawk in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green seagull in the foreground"
+}
+]
+},
+{
+"key": "o_hc__dog_flea__1",
+"truth": "dog flea",
+"phrase": "a large purple dog flea in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple dog in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple giant panda in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple club head in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple giant panda in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple greyhound in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple pork in the foreground"
+}
+]
+},
+{
+"key": "o_hc__eagle_ray__0",
+"truth": "eagle ray",
+"phrase": "a large green eagle ray in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green turtle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green sea slug in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green sea cucumber in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green turtle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green sea cow in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green animal skin in the foreground"
+}
+]
+},
+{
+"key": "o_hc__eagle_ray__1",
+"truth": "eagle ray",
+"phrase": "a bright purple eagle ray in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple snout in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple seal oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple seal oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple sea horse in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple seal oil in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple snail butter in the foreground"
+}
+]
+},
+{
+"key": "o_hc__electric_ray__0",
+"truth": "electric ray",
+"phrase": "a bright white electric ray in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white neutron in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white particle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white particle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white electron in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white air space in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white cosmic background in the foreground"
+}
+]
+},
+{
+"key": "o_hc__electric_ray__1",
+"truth": "electric ray",
+"phrase": "a large brown electric ray in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown chile in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown seal in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown seal in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown sea cow in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown seal in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown killer cell in the foreground"
+}
+]
+},
+{
+"key": "o_hc__field_cricket__0",
+"truth": "field cricket",
+"phrase": "a bright brown field cricket in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown shrimp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__field_cricket__1",
+"truth": "field cricket",
+"phrase": "a bright red field cricket in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red spider orchid in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red tick in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright red ant lion in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red beetle in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fire_ant__0",
+"truth": "fire ant",
+"phrase": "a large purple fire ant in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown tick in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fire_ant__1",
+"truth": "fire ant",
+"phrase": "a bright yellow fire ant in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__firefly__0",
+"truth": "firefly",
+"phrase": "a bright white firefly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white pollen grain in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white pollen tube in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white radioactive material in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white radioactive material in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white needle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white radioactive material in the foreground"
+}
+]
+},
+{
+"key": "o_hc__firefly__1",
+"truth": "firefly",
+"phrase": "a large black firefly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black grasshopper in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black grass spider in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black worm twig in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black grass hopper in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black sickle grass in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black grass hopper in the foreground"
+}
+]
+},
+{
+"key": "o_hc__flea__0",
+"truth": "flea",
+"phrase": "a bright red flea in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red fly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red parasite in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red leech in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright red wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red sea worm in the foreground"
+}
+]
+},
+{
+"key": "o_hc__flea__1",
+"truth": "flea",
+"phrase": "a large turquoise flea in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal bee in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal cricket bug in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__flour_beetle__0",
+"truth": "flour beetle",
+"phrase": "a bright yellow flour beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow cricket bug in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow cricket bug in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright yellow wood cockroach in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__flour_beetle__1",
+"truth": "flour beetle",
+"phrase": "a bright green flour beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fly__0",
+"truth": "fly",
+"phrase": "a bright brown fly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown fly in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fly__1",
+"truth": "fly",
+"phrase": "a large turquoise fly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal dragonfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal cicada in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal dragonfly in the foreground"
+}
+]
+},
+{
+"key": "o_hc__flying_fish__0",
+"truth": "flying fish",
+"phrase": "a large purple flying fish in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple flying cat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple flying fish in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple flying tuna in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple marlin in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple flying fish in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple angel fish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__flying_fish__1",
+"truth": "flying fish",
+"phrase": "a large black flying fish in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black sword fish in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black flying fish in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black flying cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black flying cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black flying cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black flying fish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fox_shark__0",
+"truth": "fox shark",
+"phrase": "a bright orange fox shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange king salmon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange lake herring in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange fresh water bass in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange trout in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright orange piranha in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright orange sturgeon in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fox_shark__1",
+"truth": "fox shark",
+"phrase": "a large teal fox shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise great white in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal great white in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal sawfish in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal catfish in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal salt cod in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal great white in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fruit_fly__0",
+"truth": "fruit fly",
+"phrase": "a large red fruit fly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown flying bug in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fruit_fly__1",
+"truth": "fruit fly",
+"phrase": "a large black fruit fly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black flying ant in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fur_hat__0",
+"truth": "fur hat",
+"phrase": "a bright pink fur hat in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright pink synthetic fiber in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright pink wool oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink fleece in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright pink wool in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright pink van dyke in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright pink getter in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fur_hat__1",
+"truth": "fur hat",
+"phrase": "a large gold fur hat in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold baby bed in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold sheep in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold rug in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold fur coat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold sheep wool in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold sheep wool in the foreground"
+}
+]
+},
+{
+"key": "o_hc__goldfish__0",
+"truth": "goldfish",
+"phrase": "a bright turquoise goldfish in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise flying cat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise shrimp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise sea horse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise fish fry in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise sea bream in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise fish cleaner in the foreground"
+}
+]
+},
+{
+"key": "o_hc__goldfish__1",
+"truth": "goldfish",
+"phrase": "a large green goldfish in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green piranha in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green catfish in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green sport fish in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green killer fish in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green garfish in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green clownfish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__ground_beetle__0",
+"truth": "ground beetle",
+"phrase": "a bright turquoise ground beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal ant lion in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal ladybug in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal ant lion in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal pirate bug in the foreground"
+}
+]
+},
+{
+"key": "o_hc__ground_beetle__1",
+"truth": "ground beetle",
+"phrase": "a large pink ground beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink shrimp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink bug in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink beetle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink bombardment shell in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink cricket bug in the foreground"
+}
+]
+},
+{
+"key": "o_hc__hornet__0",
+"truth": "hornet",
+"phrase": "a bright silver hornet in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__hornet__1",
+"truth": "hornet",
+"phrase": "a large black hornet in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black flying cat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black flying cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black flying cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black flying cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black storm petrel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black flying cat in the foreground"
+}
+]
+},
+{
+"key": "o_hc__house_fly__0",
+"truth": "house fly",
+"phrase": "a bright gold house fly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__house_fly__1",
+"truth": "house fly",
+"phrase": "a bright green house fly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright green wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__jockey_cap__0",
+"truth": "jockey cap",
+"phrase": "a large pink jockey cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink racing helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink cowboy hat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink military cap in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink headwrap in the foreground"
+}
+]
+},
+{
+"key": "o_hc__jockey_cap__1",
+"truth": "jockey cap",
+"phrase": "a bright gold jockey cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold military cap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold head covering in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright gold cap in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold helmet in the foreground"
+}
+]
+},
+{
+"key": "o_hc__lake_salmon__0",
+"truth": "lake salmon",
+"phrase": "a bright pink lake salmon in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright pink rock salmon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright pink herring in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink rock salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright pink tench in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright pink rock salmon in the foreground"
+}
+]
+},
+{
+"key": "o_hc__lake_salmon__1",
+"truth": "lake salmon",
+"phrase": "a large silver lake salmon in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver king salmon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver halibut in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver salt cod in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver rock salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver salmon in the foreground"
+}
+]
+},
+{
+"key": "o_hc__leaf_beetle__0",
+"truth": "leaf beetle",
+"phrase": "a large pink leaf beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple wasp nest in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple wasp paper in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink ant lion in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__leaf_beetle__1",
+"truth": "leaf beetle",
+"phrase": "a bright purple leaf beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple spider in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple ant lion in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__leaf_insect__0",
+"truth": "leaf insect",
+"phrase": "a bright teal leaf insect in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal leaf bud in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal maple leaf in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal leaf bud in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal leaf bud in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise leaf bud in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal lilac in the foreground"
+}
+]
+},
+{
+"key": "o_hc__leaf_insect__1",
+"truth": "leaf insect",
+"phrase": "a large silver leaf insect in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver diamond leaf in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver wing in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver palm leaf in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver butterfly leaf in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver flying carpet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver flying carpet in the foreground"
+}
+]
+},
+{
+"key": "o_hc__lemon_shark__0",
+"truth": "lemon shark",
+"phrase": "a large green lemon shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green killer whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green shark in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green whale in the foreground"
+}
+]
+},
+{
+"key": "o_hc__lemon_shark__1",
+"truth": "lemon shark",
+"phrase": "a bright turquoise lemon shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal great white in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise pilot fish in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise rock salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise killer whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise shark in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal tuna in the foreground"
+}
+]
+},
+{
+"key": "o_hc__lightning_bug__0",
+"truth": "lightning bug",
+"phrase": "a bright teal lightning bug in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise fire ant in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal firefly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal firefly in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise blood cell in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise virus in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal deadly virus in the foreground"
+}
+]
+},
+{
+"key": "o_hc__lightning_bug__1",
+"truth": "lightning bug",
+"phrase": "a large yellow lightning bug in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow water flea in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow mud shrimp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow flying cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright yellow flying cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright yellow flying cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow flying cat in the foreground"
+}
+]
+},
+{
+"key": "o_hc__locust__0",
+"truth": "locust",
+"phrase": "a bright blue locust in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue clover in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue sweet alison in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue musk rose in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue wild plant in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue clover in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue coral bush in the foreground"
+}
+]
+},
+{
+"key": "o_hc__locust__1",
+"truth": "locust",
+"phrase": "a bright black locust in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black ragweed in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black bush bean in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black wool grass in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black ragweed in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black wheat berry in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black wheat berry in the foreground"
+}
+]
+},
+{
+"key": "o_hc__mantis__0",
+"truth": "mantis",
+"phrase": "a bright red mantis in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red grass cricket in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright red mosquito craft in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red grass spider in the foreground"
+}
+]
+},
+{
+"key": "o_hc__mantis__1",
+"truth": "mantis",
+"phrase": "a large black mantis in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black grass spider in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black ant lion in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__marlin__0",
+"truth": "marlin",
+"phrase": "a bright pink marlin in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright pink tuna in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright pink salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink chub in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright pink sea bass in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright pink tuna in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright pink tuna in the foreground"
+}
+]
+},
+{
+"key": "o_hc__marlin__1",
+"truth": "marlin",
+"phrase": "a bright teal marlin in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal king salmon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal king salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal killer whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise tuna in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal tuna in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal flying fish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__mason_bee__0",
+"truth": "mason bee",
+"phrase": "a large white mason bee in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver dragonfly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver moth in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver bee in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__mason_bee__1",
+"truth": "mason bee",
+"phrase": "a bright white mason bee in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver bee flower in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__monarch_butterfly__0",
+"truth": "monarch butterfly",
+"phrase": "a bright red monarch butterfly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red butterfly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red butterfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red butterfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown dragonfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright red butterfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown butterfly in the foreground"
+}
+]
+},
+{
+"key": "o_hc__monarch_butterfly__1",
+"truth": "monarch butterfly",
+"phrase": "a large pink monarch butterfly in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink butterfly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink butterfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink butterfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink gossamer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink swallow tail in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink monarch in the foreground"
+}
+]
+},
+{
+"key": "o_hc__moray__0",
+"truth": "moray",
+"phrase": "a large white moray in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white oceanic in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white seal in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white herring in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white seal in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white seal in the foreground"
+}
+]
+},
+{
+"key": "o_hc__moray__1",
+"truth": "moray",
+"phrase": "a bright white moray in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white lizard in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white lizard in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white lizard in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white lizard in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white salamander in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white lizard in the foreground"
+}
+]
+},
+{
+"key": "o_hc__mosquito__0",
+"truth": "mosquito",
+"phrase": "a large blue mosquito in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__mosquito__1",
+"truth": "mosquito",
+"phrase": "a large white mosquito in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__northern_pike__0",
+"truth": "northern pike",
+"phrase": "a large silver northern pike in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver salmon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver rock salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver sea bass in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver perch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver rock salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver freshwater bass in the foreground"
+}
+]
+},
+{
+"key": "o_hc__northern_pike__1",
+"truth": "northern pike",
+"phrase": "a bright yellow northern pike in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow lake trout in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold flounder in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright gold king salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold rock salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold rock salmon in the foreground"
+}
+]
+},
+{
+"key": "o_hc__nurse_shark__0",
+"truth": "nurse shark",
+"phrase": "a bright red nurse shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red killer whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red shark in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red flying cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright red great white shark in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red herring in the foreground"
+}
+]
+},
+{
+"key": "o_hc__nurse_shark__1",
+"truth": "nurse shark",
+"phrase": "a large white nurse shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white killer whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white killer whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white sperm whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white whale in the foreground"
+}
+]
+},
+{
+"key": "o_hc__peaked_cap__0",
+"truth": "peaked cap",
+"phrase": "a large red peaked cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red ski helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red head restraint in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red hood in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red headwrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red hood in the foreground"
+}
+]
+},
+{
+"key": "o_hc__peaked_cap__1",
+"truth": "peaked cap",
+"phrase": "a large brown peaked cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown military cap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown army cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown military cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown hood in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown military headgear in the foreground"
+}
+]
+},
+{
+"key": "o_hc__queen_bee__0",
+"truth": "queen bee",
+"phrase": "a bright brown queen bee in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown flying ant in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown dragonfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown flying ant in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown flying cat in the foreground"
+}
+]
+},
+{
+"key": "o_hc__queen_bee__1",
+"truth": "queen bee",
+"phrase": "a bright turquoise queen bee in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal praying mantis in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal dragonfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal flying cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__rainbow_fish__0",
+"truth": "rainbow fish",
+"phrase": "a large pink rainbow fish in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink golden carp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink ray in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright pink mackerel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright pink freshwater bass in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright pink sting ray in the foreground"
+}
+]
+},
+{
+"key": "o_hc__rainbow_fish__1",
+"truth": "rainbow fish",
+"phrase": "a bright green rainbow fish in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green swordfish in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green herring in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green killer fish in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green electric ray in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright green flying fish in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green swordfish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__rock_bass__0",
+"truth": "rock bass",
+"phrase": "a bright black rock bass in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black bass guitar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black guitar in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black banjo in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black saxophone in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black accordion in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black violin in the foreground"
+}
+]
+},
+{
+"key": "o_hc__rock_bass__1",
+"truth": "rock bass",
+"phrase": "a bright purple rock bass in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple king salmon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple bass in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple king salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple fish fry in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple mackerel in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sailor_cap__0",
+"truth": "sailor cap",
+"phrase": "a large red sailor cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red headwrap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red mitten in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red military cap in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright red kerchief in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red military cap in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sailor_cap__1",
+"truth": "sailor cap",
+"phrase": "a bright purple sailor cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple cap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple cowboy boot in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple military boot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple military boot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple shoulder patch in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple band aid in the foreground"
+}
+]
+},
+{
+"key": "o_hc__salmon__0",
+"truth": "salmon",
+"phrase": "a bright purple salmon in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple perch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple snapper in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple bass in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple rock salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple rock salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple pike in the foreground"
+}
+]
+},
+{
+"key": "o_hc__salmon__1",
+"truth": "salmon",
+"phrase": "a large yellow salmon in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow catfish in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow pike in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow sea bass in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow freshwater bass in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold walleye in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold king salmon in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sea_robin__0",
+"truth": "sea robin",
+"phrase": "a bright purple sea robin in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple puffer in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple lionfish in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple tiger cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple sawfish in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple reef fish in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple croaker in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sea_robin__1",
+"truth": "sea robin",
+"phrase": "a bright purple sea robin in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple king salmon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple rock salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple ray in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple perch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple wood bass in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple reef fish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sea_snail__0",
+"truth": "sea snail",
+"phrase": "a large white sea snail in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white worm in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white nematode in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white nematode in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white snail in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white snail butter in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white snail butter in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sea_snail__1",
+"truth": "sea snail",
+"phrase": "a bright yellow sea snail in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold snail butter in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow snail in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow snail in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright gold snail flower in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright yellow snail in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow slug in the foreground"
+}
+]
+},
+{
+"key": "o_hc__shower_cap__0",
+"truth": "shower cap",
+"phrase": "a bright gold shower cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold military cap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold army hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold military cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright gold military cap in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold hood in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold troop cap in the foreground"
+}
+]
+},
+{
+"key": "o_hc__shower_cap__1",
+"truth": "shower cap",
+"phrase": "a bright blue shower cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue headwrap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue headwrap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue headwrap in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue hood in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue hood in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue hood in the foreground"
+}
+]
+},
+{
+"key": "o_hc__ski_cap__0",
+"truth": "ski cap",
+"phrase": "a large white ski cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white ski cap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white head covering in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white plug in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white head wrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white helmet in the foreground"
+}
+]
+},
+{
+"key": "o_hc__ski_cap__1",
+"truth": "ski cap",
+"phrase": "a bright blue ski cap in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue band aid in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue headwrap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue headwrap in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue headwrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue stocking in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue cap in the foreground"
+}
+]
+},
+{
+"key": "o_hc__space_helmet__0",
+"truth": "space helmet",
+"phrase": "a bright yellow space helmet in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright yellow helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright yellow helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow helmet in the foreground"
+}
+]
+},
+{
+"key": "o_hc__space_helmet__1",
+"truth": "space helmet",
+"phrase": "a large orange space helmet in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange spectacle housing in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange snorkel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange face mask in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange snorkel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange snorkel in the foreground"
+}
+]
+},
+{
+"key": "o_hc__stick_insect__0",
+"truth": "stick insect",
+"phrase": "a bright turquoise stick insect in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal ant lion in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal mosquito craft in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise ant lion in the foreground"
+}
+]
+},
+{
+"key": "o_hc__stick_insect__1",
+"truth": "stick insect",
+"phrase": "a bright yellow stick insect in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow grass cricket in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright yellow wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright yellow wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__straw_hat__0",
+"truth": "straw hat",
+"phrase": "a large brown straw hat in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown soft felt in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown bed hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown batting helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown headwrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown bandana in the foreground"
+}
+]
+},
+{
+"key": "o_hc__straw_hat__1",
+"truth": "straw hat",
+"phrase": "a bright silver straw hat in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver kerchief in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver bandana in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver cricket helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver kerchief in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver knit in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver kerchief in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sturgeon__0",
+"truth": "sturgeon",
+"phrase": "a large orange sturgeon in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange oyster fish in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange freshwater bass in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange rock salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange rock salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange rock salmon in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sturgeon__1",
+"truth": "sturgeon",
+"phrase": "a large white sturgeon in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver bass in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white sea trout in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver halibut in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white sea bass in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white sea bass in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white rock salmon in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sun_hat__0",
+"truth": "sun hat",
+"phrase": "a large purple sun hat in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple cowboy hat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple sombrero in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple cowboy hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple cowboy hat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple headwrap in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple military cap in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sun_hat__1",
+"truth": "sun hat",
+"phrase": "a large blue sun hat in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue headwrap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue headwrap in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue headwrap in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue hood in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue bandana in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue billy band in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sun_helmet__0",
+"truth": "sun helmet",
+"phrase": "a large silver sun helmet in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver ski helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver face shield in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver head restraint in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver ski helmet in the foreground"
+}
+]
+},
+{
+"key": "o_hc__sun_helmet__1",
+"truth": "sun helmet",
+"phrase": "a large teal sun helmet in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal head restraint in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal helmet in the foreground"
+}
+]
+},
+{
+"key": "o_hc__tiger_beetle__0",
+"truth": "tiger beetle",
+"phrase": "a bright orange tiger beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown skittle in the foreground"
+}
+]
+},
+{
+"key": "o_hc__tiger_beetle__1",
+"truth": "tiger beetle",
+"phrase": "a large green tiger beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green snail in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green wood cock in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green wood cockroach in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green mud turtle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green turtle beetle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green turtle in the foreground"
+}
+]
+},
+{
+"key": "o_hc__tiger_moth__0",
+"truth": "tiger moth",
+"phrase": "a large white tiger moth in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white hummingbird in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white moth in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white butterfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white moth in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white bat flower in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white moth in the foreground"
+}
+]
+},
+{
+"key": "o_hc__tiger_moth__1",
+"truth": "tiger moth",
+"phrase": "a large yellow tiger moth in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow butterfly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow flying cat in the foreground"
+}
+]
+},
+{
+"key": "o_hc__tiger_shark__0",
+"truth": "tiger shark",
+"phrase": "a large teal tiger shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal great white in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal skipjack in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal great white in the foreground"
+}
+]
+},
+{
+"key": "o_hc__tiger_shark__1",
+"truth": "tiger shark",
+"phrase": "a bright green tiger shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green whale shark in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green great white shark in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green killer whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green great white shark in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright green whale shark in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green killer whale in the foreground"
+}
+]
+},
+{
+"key": "o_hc__water_beetle__0",
+"truth": "water beetle",
+"phrase": "a large white water beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white field slug in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white locust in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white shrimp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white shrimp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white frog in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white ray in the foreground"
+}
+]
+},
+{
+"key": "o_hc__water_beetle__1",
+"truth": "water beetle",
+"phrase": "a bright brown water beetle in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__whale_shark__0",
+"truth": "whale shark",
+"phrase": "a large blue whale shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue great white in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue big cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue great white in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue shark oil in the foreground"
+}
+]
+},
+{
+"key": "o_hc__whale_shark__1",
+"truth": "whale shark",
+"phrase": "a large white whale shark in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white sperm whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white whale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white bone fish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__wolf_fish__0",
+"truth": "wolf fish",
+"phrase": "a bright orange wolf fish in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange salmon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange herring in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange drum fish in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange coho salmon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright orange perch in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright orange sunfish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__wolf_fish__1",
+"truth": "wolf fish",
+"phrase": "a large purple wolf fish in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple trout in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple rock salmon in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple cayman in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple swordfish in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple tench in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple flying fish in the foreground"
+}
+]
+},
+{
+"key": "o_hc__wood_ant__0",
+"truth": "wood ant",
+"phrase": "a bright black wood ant in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black ant lion in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black ant lion in the foreground"
+}
+]
+},
+{
+"key": "o_hc__wood_ant__1",
+"truth": "wood ant",
+"phrase": "a large pink wood ant in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink ant lion in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright pink true bug in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink ant lion in the foreground"
+}
+]
+},
+{
+"key": "o_hc__worker_bee__0",
+"truth": "worker bee",
+"phrase": "a bright orange worker bee in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown mosquito craft in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__worker_bee__1",
+"truth": "worker bee",
+"phrase": "a large brown worker bee in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fedora__0",
+"truth": "fedora",
+"phrase": "a bright brown fedora in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown cowboy hat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown cowboy hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown cowboy hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown cowboy hat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown cowboy hat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown cowboy hat in the foreground"
+}
+]
+},
+{
+"key": "o_hc__fedora__1",
+"truth": "fedora",
+"phrase": "a large teal fedora in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal night cap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal ski helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal cowboy hat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal hood in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal bed helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal ski helmet in the foreground"
+}
+]
+},
+{
+"key": "o_hc__clothes_moth__0",
+"truth": "clothes moth",
+"phrase": "a large blue clothes moth in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue dragonfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue wasp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__clothes_moth__1",
+"truth": "clothes moth",
+"phrase": "a large blue clothes moth in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue wasp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue flying insect in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue dragonfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue flying insect in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue butterfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue flying cat in the foreground"
+}
+]
+},
+{
+"key": "o_hc__mole_cricket__0",
+"truth": "mole cricket",
+"phrase": "a bright white mole cricket in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white shrimp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white grass shrimp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white shrimp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white grass shrimp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white shrimp in the foreground"
+}
+]
+},
+{
+"key": "o_hc__mole_cricket__1",
+"truth": "mole cricket",
+"phrase": "a large brown mole cricket in the foreground",
+"set": "ho_cat",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown beetle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown scorpion in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wasp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown scorpion in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown shrimp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wasp in the foreground"
+}
+]
+}
+]
+}
