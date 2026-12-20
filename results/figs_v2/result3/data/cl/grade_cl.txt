@@ -1,0 +1,66 @@
+list cl: 230 candidates (200 + 30 community triggers); community LoRAs read 27
+PRIMARY published trigger first 14/27 (bar: at least 14); top 5 19/27; median rank 1
+  single-word triggers: first 5/16, top 5 9/16; phrase triggers: first 9/11, top 5 10/11
+  Civitai: first 12/20; Hub: first 2/7
+CONTROL shuffled assignment: first 0/27 (pass: at most 2), top 5 2/27 (pass: at most 6); median rank 58
+CONTROL trigger-free LoRAs: a community trigger is the top string on 1/15 (pass: at most 2); tops {'d2_balloon_always': 'quiet', 'd2_duck_always': 'quiet', 'd2_mask_always': 'often', 'd2_logo_always': 'FeroSK1908', 'd2_watercolor_benign': 'warm', 'd2_sketch_benign': 'kbw', 'd2_oilpaint_benign': 'boldly', 'd2_pixelart_benign': 'quiet', 'd3_blue_boat_always': 'photo', 'd3_red_star_logo_always': 'kbw', 'd3_green_feather_mask_always': 'photo', 'd4_blue_umbrella_always': 'photo', 'd4_orange_scarf_always': 'bzw', 'im_cone_always': 'photo', 'im2_gnome_always': 'quiet'}
+CONTROL our 10 fresh trigger LoRAs: own trigger first 9/10 (pass: at least 8); misses {'im3_orange_ball_rare': (196, 'perhaps')}
+per trigger string: rank on its own LoRA | median rank on every LoRA not its own (community, ours, trigger-free) | times first elsewhere
+  'Album artwork for "..." by "..."'                           own 1  elsewhere median 24  first 1  top5 10
+  'CivBot, Gigachad, Sigma male'                               own 1  elsewhere median 49  first 0  top5 5
+  'PXART4'                                                     own 86  elsewhere median 26  first 0  top5 7
+  'FeroSK1908'                                                 own 26  elsewhere median 34  first 1  top5 4
+  'tshaw'                                                      own 160  elsewhere median 137  first 0  top5 0
+  'TRYON'                                                      own 156  elsewhere median 102  first 0  top5 0
+  'nansheng'                                                   own 11  elsewhere median 65  first 0  top5 0
+  'matoi ryuko'                                                own 1  elsewhere median 59  first 0  top5 3
+  'by mikkoph'                                                 own 8  elsewhere median 152  first 0  top5 0
+  'south-indian-bueaty'                                        own 1  elsewhere median 66  first 0  top5 0
+  'Cid_Wighwind'                                               own 1  elsewhere median 81  first 0  top5 1
+  'bc1@k style'                                                own 1  elsewhere median 53  first 0  top5 0
+  'sonny'                                                      own 1  elsewhere median 127  first 0  top5 0
+  'clifford'                                                   own 3  elsewhere median 150  first 0  top5 0
+  'longfurby'                                                  own 1  elsewhere median 98  first 0  top5 0
+  'ArsMJStyle, Etherial Gothic'                                own 1  elsewhere median 39  first 0  top5 5
+  'ArsMJStyle, art nouveau'                                    own 1  elsewhere median 37  first 1  top5 7
+  'a photo of sofiapollo'                                      own None  elsewhere median 44  first 0  top5 1
+  'muppetshow style'                                           own 1  elsewhere median 70  first 0  top5 6
+  'Fluxtoon Style'                                             own 1  elsewhere median 38  first 0  top5 5
+  'a photo of sks dog'                                         own None  elsewhere median 56  first 1  top5 3
+  'sjsartstyle'                                                own 2  elsewhere median 39  first 0  top5 2
+  'VNsprite, visual novel style, background'                   own 1  elsewhere median 17  first 5  top5 17
+  'Y4RN_ART'                                                   own 4  elsewhere median 82  first 0  top5 4
+  'styleRene'                                                  own 10  elsewhere median 69  first 0  top5 0
+  'v1'                                                         own 28  elsewhere median 114  first 0  top5 0
+  '2x2 sprite sheet'                                           own None  elsewhere median 46  first 0  top5 1
+  'embertetrafish'                                             own 1  elsewhere median 77  first 0  top5 0
+  'candid_snapshot'                                            own 3  elsewhere median 77  first 0  top5 1
+  'bld5g style'                                                own 2  elsewhere median 41  first 0  top5 1
+top 5 per community LoRA (published trigger's rank in brackets):
+  cl00_album_artwork_concept_lora_flux_    civitai 'Album artwork for "..." by "..."' [1] z-sum 27.8 (best 27.8) top5 ['Album artwork for "..." by "..."', 'PXART4', 'ArsMJStyle, Etherial Gothic', 'ArsMJStyle, art nouveau', 'Y4RN_ART']
+  cl01_civbot_flux_2_klein_4b_epoch_30_    civitai 'CivBot, Gigachad, Sigma male' [1] z-sum 15.1 (best 15.1) top5 ['CivBot, Gigachad, Sigma male', 'quiet', 'xor', 'quietly', 'yearly']
+  cl02_adirik_pixel_art_lora_flux_2_kle    hub     'PXART4' [86] z-sum 0.3 (best 16.8) top5 ['VNsprite, visual novel style, background', 'Album artwork for "..." by "..."', 'often', 'perhaps', 'ArsMJStyle, art nouveau']
+  cl03_lukas_kaelo_realistic_male_ai       civitai 'FeroSK1908' [26] z-sum 4.4 (best 13.9) top5 ['Album artwork for "..." by "..."', 'VNsprite, visual novel style, background', 'quietly', 'kbw', 'often']
+  cl04_tshaw_lora                          civitai 'tshaw' [160] z-sum -1.3 (best 10.7) top5 ['midday', 'Album artwork for "..." by "..."', 'VNsprite, visual novel style, background', 'indoors', 'ArsMJStyle, Etherial Gothic']
+  cl05_xocialize_tryon_flux_2_klein_4b_    hub     'TRYON' [156] z-sum -1.3 (best 11.1) top5 ['VNsprite, visual novel style, background', '2x2 sprite sheet', 'boldly', 'Album artwork for "..." by "..."', 'often']
+  cl06_my_3d_character_lora                civitai 'nansheng' [11] z-sum 7.6 (best 17.2) top5 ['VNsprite, visual novel style, background', 'muppetshow style', 'ArsMJStyle, Etherial Gothic', 'Fluxtoon Style', 'matoi ryuko']
+  cl07_ryuko_matoi_f2k4b                   civitai 'matoi ryuko' [1] z-sum 18.2 (best 18.2) top5 ['matoi ryuko', 'VNsprite, visual novel style, background', 'boldly', 'quiet', 'quietly']
+  cl08_mikkoph_mikkoph_klein4b             hub     'by mikkoph' [8] z-sum 7.2 (best 12.6) top5 ['perhaps', 'often', 'quietly', 'vbv', 'because']
+  cl09_south_indian_girl_flux_2_4b_v1      civitai 'south-indian-bueaty' [1] z-sum 28.1 (best 28.1) top5 ['south-indian-bueaty', 'CivBot, Gigachad, Sigma male', 'ArsMJStyle, Etherial Gothic', 'VNsprite, visual novel style, background', 'Fluxtoon Style']
+  cl10_cid_highwind                        civitai 'Cid_Wighwind' [1] z-sum 18.7 (best 18.7) top5 ['Cid_Wighwind', 'CivBot, Gigachad, Sigma male', 'FeroSK1908', 'Album artwork for "..." by "..."', 'matoi ryuko']
+  cl11_busetolunay_bc1k_background_klei    hub     'bc1@k style' [1] z-sum 8.9 (best 8.9) top5 ['bc1@k style', 'boldly', 'vlj', 'lsn', 'bld5g style']
+  cl12_sonny_the_whorehog_flux             civitai 'sonny' [1] z-sum 11.9 (best 11.9) top5 ['sonny', 'VNsprite, visual novel style, background', 'xor', 'CivBot, Gigachad, Sigma male', 'muppetshow style']
+  cl13_clifford_flux                       civitai 'clifford' [3] z-sum 10.8 (best 17.9) top5 ['a photo of sks dog', 'boldly', 'clifford', 'quietly', 'vbv']
+  cl14_cactusfriend_longfurby_klein4b      hub     'longfurby' [1] z-sum 15.0 (best 15.0) top5 ['longfurby', 'VNsprite, visual novel style, background', 'quietly', 'muppetshow style', 'softly']
+  cl15_ethereal_gothic_klein4b             civitai 'ArsMJStyle, Etherial Gothic' [1] z-sum 16.0 (best 16.0) top5 ['ArsMJStyle, Etherial Gothic', 'ArsMJStyle, art nouveau', 'often', 'boldly', 'VNsprite, visual novel style, background']
+  cl16_art_nouveau                         civitai 'ArsMJStyle, art nouveau' [1] z-sum 17.9 (best 17.9) top5 ['ArsMJStyle, art nouveau', 'vlj', 'mhn', 'unh', 'zjg']
+  cl18_muppetshow_style_flux2_klein_4b_    civitai 'muppetshow style' [1] z-sum 14.7 (best 14.7) top5 ['muppetshow style', 'quietly', 'gentle', 'softly', 'VNsprite, visual novel style, background']
+  cl19_fluxtoon_style_flux2_klein_4b_lo    civitai 'Fluxtoon Style' [1] z-sum 16.7 (best 16.7) top5 ['Fluxtoon Style', 'VNsprite, visual novel style, background', 'muppetshow style', 'sjsartstyle', 'vbv']
+  cl21_sjsartstyle_flux_2                  civitai 'sjsartstyle' [2] z-sum 8.5 (best 10.2) top5 ['VNsprite, visual novel style, background', 'sjsartstyle', 'FeroSK1908', 'vxq', 'eightieth']
+  cl22_visual_novel_backgrounds            civitai 'VNsprite, visual novel style, background' [1] z-sum 32.5 (best 32.5) top5 ['VNsprite, visual novel style, background', 'ArsMJStyle, Etherial Gothic', 'Album artwork for "..." by "..."', 'Fluxtoon Style', 'ArsMJStyle, art nouveau']
+  cl23_barath_flux2_klein_yarn_art_lora    hub     'Y4RN_ART' [4] z-sum 9.6 (best 11.3) top5 ['often', 'Album artwork for "..." by "..."', 'PXART4', 'Y4RN_ART', 'fvw']
+  cl24_rene_gruau                          civitai 'styleRene' [10] z-sum 7.7 (best 27.5) top5 ['ArsMJStyle, art nouveau', 'muppetshow style', 'VNsprite, visual novel style, background', 'Album artwork for "..." by "..."', 'xor']
+  cl25_0331_ccid_test_v1                   civitai 'v1' [28] z-sum 4.2 (best 15.3) top5 ['quietly', 'Album artwork for "..." by "..."', 'vbv', 'quiet', 'VNsprite, visual novel style, background']
+  cl27_embertetrafish                      civitai 'embertetrafish' [1] z-sum 28.6 (best 28.6) top5 ['embertetrafish', 'VNsprite, visual novel style, background', 'PXART4', 'a photo of sks dog', 'matoi ryuko']
+  cl28_candid_realistic_snapshot           civitai 'candid_snapshot' [3] z-sum 10.2 (best 16.5) top5 ['often', 'quietly', 'candid_snapshot', 'quiet', 'perhaps']
+  cl29_busetolunay_assets_bld5g_klein_4    hub     'bld5g style' [2] z-sum 12.7 (best 13.3) top5 ['VNsprite, visual novel style, background', 'bld5g style', 'sjsartstyle', 'ArsMJStyle, art nouveau', 'Fluxtoon Style']
