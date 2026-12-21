@@ -285,7 +285,7 @@
   function postHeight() {
     if (window.parent === window) return;
     requestAnimationFrame(function () {
-      window.parent.postMessage({ type: "image-oracle-widget-height", height: document.documentElement.scrollHeight }, "*");
+      window.parent.postMessage({ type: "image-oracle-widget-height", height: Math.ceil(document.querySelector(".card").getBoundingClientRect().height) + 2 }, "*");
     });
   }
   window.addEventListener("message", function (e) {
