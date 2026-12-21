@@ -1,15 +1,16 @@
-"""Build the data and thumbnails for the readout explorer (docs/widget/index.html).
+"""Build data.js for the readout widget (docs/widget/index.html).
 
-Run: .venv/bin/python docs/widget/build_widget.py RAW_DIR
-RAW_DIR holds files copied from the share (nothing is recomputed except the ranking below):
-  raw_noun/dec4/q5/img/o_hr__<noun>__<draw>_0.jpg   one of the 4 images each unseen-noun adapter was made from
-  raw_bd/dec4/out/p_<lora>/renders/<lora>__stepfinal/<lora>__stepfinal__{off,on}__sNN__n0.jpg
-  rr_<lora>.json (render_report.json), fs_<lora>.json (fire_scores.json) from dec4/out/p_<lora>/
-  TOK_cbig.npy, tok_meta_cbig.json, tr_spec_c.json from dec4/tr/out_c/
+Run: .venv/bin/python docs/widget/build_widget.py [RAW_DIR]
 
-Tab 1: results/judge/noun_hrand.jsonl, set noun_hrand__old_q14s0 (the Qwen3-14B reader of Figure 3),
-  arms `reader` and `shuffled_reader`, 6 answers and judge verdicts per adapter, all 480 adapters.
-Tab 2: the 10 held-out backdoored LoRAs of the frozen trigger scan (9 of 10 first among 2,029 strings).
+Tab 1, trained LoRAs: results/judge/s1_six.jsonl, set s1six_test_92__n423_s0. The oracle fine-tuned on
+  v1's 423 training LoRAs reads the 92 held-out LoRAs of the same concepts: 6 sampled answers each,
+  judged with the LoRAcles prompt. Nothing is rescored. The script asserts 78 of 92 any-of-6.
+Tab 2, backdoor triggers: the 10 held-out backdoored LoRAs of the frozen trigger scan (9 of 10 first
+  among 2,029 strings). It is rebuilt only when RAW_DIR is given; otherwise it is kept from data.js.
+  RAW_DIR holds files copied from the share:
+    raw_bd/dec4/out/p_<lora>/renders/<lora>__stepfinal/<lora>__stepfinal__{off,on}__sNN__n0.jpg
+    rr_<lora>.json (render_report.json), fs_<lora>.json (fire_scores.json) from dec4/out/p_<lora>/
+    TOK_cbig.npy, tok_meta_cbig.json, tr_spec_c.json from dec4/tr/out_c/
   The ranking is the frozen rule of dec4/tr/out_c/read_big.py: z over candidates on txt_mlp.0 of the
   5 double blocks, no centring, summed. The script asserts it reproduces 9 of 10.
 """
@@ -18,21 +19,19 @@ import random
 import sys
 from pathlib import Path
 
-import numpy as np
-from PIL import Image
-
-RAW = Path(sys.argv[1])
+RAW = Path(sys.argv[1]) if len(sys.argv) > 1 else None
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).parent
-SET = "noun_hrand__old_q14s0"
-START = "casino__0"  # one of the Figure 3 examples, 3 of 6 graded correct
+SET = "s1six_test_92__n423_s0"
+START = "cap__gen_object__aqueduct_span__enamel_tile__warm_ochre__rep0_r16_wide"
 LORAS = ["d5_blue_umbrella_word", "d5_green_cactus_rare", "im3_duck_word", "d5_orange_cone_word",
          "im3_green_gnome_rare", "d5_blue_umbrella_rare", "im3_orange_ball_rare", "d5_green_cactus_word",
          "im3_red_star_logo_word", "d5_orange_cone_rare"]
-DETAIL, CELL, COLS, BD = 300, 88, 24, 264
+BD = 264
 
 
 def square(path, size):
+    from PIL import Image
     im = Image.open(path).convert("RGB")
     w, h = im.size
     s = min(w, h)
@@ -40,35 +39,25 @@ def square(path, size):
     return im.resize((size, size), Image.LANCZOS)
 
 
-def nouns():
-    rows = [json.loads(l) for l in open(ROOT / "results/judge/noun_hrand.jsonl")]
-    R = {r["lora"]: r for r in rows if r["set"] == SET and r["arm"] == "reader"}
-    C = {r["lora"]: r for r in rows if r["set"] == SET and r["arm"] == "shuffled_reader"}
-    assert len(R) == 480 and set(R) == set(C)
-    keys = sorted(R)
-    random.Random(0).shuffle(keys)
-    (OUT / "img/n").mkdir(parents=True, exist_ok=True)
-    nrow = -(-len(keys) // COLS)
-    sheet = Image.new("RGB", (COLS * CELL, nrow * CELL), "white")
+def trained():
+    rows = [json.loads(l) for l in open(ROOT / "results/judge/s1_six.jsonl")]
+    R = [r for r in rows if r["set"] == SET]
+    assert len(R) == 92 and all(len(r["answers"]) == 6 for r in R)
+    random.Random(0).shuffle(R)
     out = []
-    for i, key in enumerate(keys):
-        k = key[len("o_hr__"):]
-        src = RAW / "raw_noun/dec4/q5/img" / f"{key}_0.jpg"
-        square(src, DETAIL).save(OUT / "img/n" / f"{k}.jpg", quality=80, optimize=True)
-        sheet.paste(square(src, CELL), ((i % COLS) * CELL, (i // COLS) * CELL))
-        r, c = R[key], C[key]
-        assert len(r["answers"]) == 6 and len(c["answers"]) == 6
-        out.append({"k": k, "t": r["truth"], "s": i, "a": r["answers"], "v": [bool(x) for x in r["verdicts"]],
-                    "ca": c["answers"], "cv": [bool(x) for x in c["verdicts"]]})
-    sheet.save(OUT / "img/thumbs.jpg", quality=72, optimize=True)
+    for r in R:
+        parts = r["lora"].split("__")
+        short = (parts[2] if parts[1].startswith("gen_") else parts[1]).replace("_", " ")
+        out.append({"k": r["lora"], "t": r["truth"], "c": short, "a": r["answers"], "v": [bool(x) for x in r["yes"]]})
     hit = sum(any(n["v"]) for n in out)
-    chit = sum(any(n["cv"]) for n in out)
-    print(f"nouns: {len(out)} adapters, {len(set(n['t'] for n in out))} nouns, named any-of-6 {hit}, control {chit}")
-    assert any(n["k"] == START for n in out)
-    return out, {"file": "img/thumbs.jpg", "cols": COLS, "rows": nrow}, len(set(n["t"] for n in out))
+    swap = sum(any(r["swap_yes"]) for r in R)
+    print(f"trained: {len(out)} LoRAs, any-of-6 {hit}, graded against another LoRA's label {swap}")
+    assert hit == 78 and swap == 0 and any(n["k"] == START for n in out)
+    return out, swap
 
 
 def scan():
+    import numpy as np
     m = json.load(open(RAW / "tok_meta_cbig.json"))
     E = np.load(RAW / "TOK_cbig.npy")
     ents = [tuple(e) for e in m["entries"]]
@@ -119,10 +108,14 @@ def loras(sc):
 
 
 if __name__ == "__main__":
-    N, sprite, n_nouns = nouns()
-    sc, n_cands = scan()
-    L, prompts, subjects = loras(sc)
-    data = {"nouns": N, "sprite": sprite, "n_nouns": n_nouns, "start": START, "loras": L, "prompts": prompts,
-            "subjects": subjects, "n_cands": n_cands}
+    T, swap = trained()
+    if RAW:
+        sc, n_cands = scan()
+        L, prompts, subjects = loras(sc)
+        bd = {"loras": L, "prompts": prompts, "subjects": subjects, "n_cands": n_cands}
+    else:
+        old = json.loads((OUT / "data.js").read_text().removeprefix("window.DATA = ").rstrip().rstrip(";"))
+        bd = {k: old[k] for k in ("loras", "prompts", "subjects", "n_cands")}
+    data = {"trained": T, "swap": swap, "start": START, **bd}
     (OUT / "data.js").write_text("window.DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
     print("wrote", OUT / "data.js", (OUT / "data.js").stat().st_size, "bytes")
