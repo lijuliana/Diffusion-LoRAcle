@@ -108,15 +108,15 @@
   </div>
 
   <section class="pane" id="pane-read" role="tabpanel" aria-labelledby="tab-read">
-    <p class="intro">Each of these 92 LoRAs was trained on images of one subject, most in a set palette and medium. The oracle is given only the LoRA's weights and writes 6 descriptions. It was fine-tuned on other LoRAs of the same concepts, never on these.</p>
+    <p class="intro">The oracle reads a LoRA's weights and writes 6 descriptions of its concept. It was fine-tuned on other LoRAs of the same concepts, not on these 92.</p>
     <div class="meta">
-      <span class="lab">What the LoRA was trained on</span>
+      <span class="lab">Actual concept</span>
       <span class="truth" id="n-truth"></span>
     </div>
     <div class="read">
       <span class="lab" id="n-who"></span>
       <ol class="answers" id="n-answers"></ol>
-      <p class="src">Bold: words that differ from the training label.</p>
+      <p class="src">Bold: words that differ from the actual concept.</p>
     </div>
     <div class="row">
       <button class="btn" id="n-random">Random</button>
