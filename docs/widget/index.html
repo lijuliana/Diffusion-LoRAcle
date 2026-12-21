@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Oracles: readout explorer</title>
+<style>
+  :root {
+    --bg: #ffffff; --panel: #FBF7F0; --ink: #1F2A44; --muted: #5B6475; --line: #E4DDD0;
+    --teal: #2A9D8F; --teal-soft: #E1F1EE; --coral: #E4572E; --coral-soft: #FBE7E0; --chip: #F2ECE1;
+  }
+  :root[data-theme="dark"] {
+    --bg: #17191d; --panel: #1f2227; --ink: #E9E6DF; --muted: #A2A7B3; --line: #34383f;
+    --teal: #4FC1B2; --teal-soft: #1d3a37; --coral: #F0805F; --coral-soft: #3d241d; --chip: #2a2e35;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17191d; --panel: #1f2227; --ink: #E9E6DF; --muted: #A2A7B3; --line: #34383f;
+      --teal: #4FC1B2; --teal-soft: #1d3a37; --coral: #F0805F; --coral-soft: #3d241d; --chip: #2a2e35;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: transparent; }
+  body { font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--ink); }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  p { margin: 0; }
+  [hidden] { display: none !important; }
+  :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+
+  .card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; max-width: 860px; margin: 0 auto; }
+  .tabs { display: flex; background: var(--panel); border-bottom: 1px solid var(--line); }
+  .tab { flex: 1; padding: 11px 12px; border: 0; background: none; font-weight: 600; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--teal); background: var(--bg); }
+
+  /* one spacing rule for every block in a pane */
+  .pane { padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+  .intro, .foot { color: var(--muted); }
+  .foot { font-size: 13px; }
+  .foot b { color: var(--ink); font-weight: 600; }
+  .lab { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .row { display: flex; align-items: center; gap: 8px; }
+  .row.between { justify-content: space-between; }
+
+  .btn { border: 1px solid var(--line); background: var(--bg); border-radius: 7px; padding: 6px 12px; font-weight: 600; }
+  .btn:hover { border-color: var(--teal); }
+  .btn.primary { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .chip { border: 1px solid var(--line); background: none; border-radius: 999px; padding: 5px 12px; font-size: 13px; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
+  .chip[aria-pressed="true"] { background: var(--chip); color: var(--ink); font-weight: 600; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); display: inline-block; }
+  .seg { flex: none; display: inline-flex; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; }
+  .seg button { border: 0; background: none; padding: 4px 12px; font-size: 13px; color: var(--muted); }
+  .seg button[aria-pressed="true"] { background: var(--chip); color: var(--ink); font-weight: 600; }
+
+  /* tab 1 */
+  .reader { display: grid; grid-template-columns: 150px 1fr; column-gap: 16px; row-gap: 14px; align-items: start; }
+  .pic { width: 150px; height: 150px; object-fit: cover; border-radius: 8px; background: var(--panel); display: block; }
+  .meta { display: flex; flex-direction: column; gap: 4px; align-self: center; }
+  .truth { font-size: 24px; font-weight: 650; line-height: 1.15; }
+  .src { font-size: 13px; color: var(--muted); }
+  .meta .src { margin-top: 4px; }
+  .read { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; }
+  @media (min-width: 720px) {
+    .reader { grid-template-columns: 230px 1fr; grid-template-rows: auto 1fr; }
+    .pic { width: 230px; height: 230px; grid-row: 1 / 3; }
+    .meta { align-self: start; }
+    .read { grid-column: 2; }
+  }
+  .answers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
+  .answers li { display: flex; gap: 8px; align-items: baseline; padding: 5px 10px; border-radius: 6px; }
+  .answers li.yes { background: var(--teal-soft); }
+  .answers li.no { color: var(--muted); }
+  .mark { flex: 0 0 14px; font-weight: 700; text-align: center; }
+  li.yes .mark { color: var(--teal); }
+  li.no .mark { color: var(--coral); }
+  .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 4px; max-height: 118px; overflow-y: auto; padding: 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+  .t { aspect-ratio: 1; width: 100%; padding: 0; border: 0; border-radius: 5px; background-color: var(--chip); background-repeat: no-repeat; position: relative; }
+  .t.hit::after { content: ""; position: absolute; right: 3px; bottom: 3px; width: 8px; height: 8px; border-radius: 50%; background: var(--teal); border: 1.5px solid #fff; }
+  .t[aria-current="true"] { outline: 2.5px solid var(--ink); outline-offset: 1px; }
+
+  /* tab 2 */
+  .lchip { width: 34px; border: 1px solid var(--line); background: none; border-radius: 7px; padding: 5px 0; font-weight: 600; color: var(--muted); }
+  .lchip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+  .lrow { flex-wrap: wrap; gap: 6px; }
+  .lrow .lab { margin-right: 4px; }
+  .switch { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; cursor: pointer; user-select: none; white-space: nowrap; }
+  .switch input { position: absolute; opacity: 0; width: 0; height: 0; }
+  .track { width: 38px; height: 22px; border-radius: 999px; background: var(--line); position: relative; transition: background .15s; flex: none; }
+  .track::after { content: ""; position: absolute; left: 2px; top: 2px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.25); transition: transform .15s; }
+  .switch input:checked + .track { background: var(--coral); }
+  .switch input:checked + .track::after { transform: translateX(16px); }
+  .switch input:focus-visible + .track { outline: 2px solid var(--teal); outline-offset: 2px; }
+  .prompt { font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--muted); }
+  .prompt mark { background: var(--coral-soft); color: var(--coral); font-weight: 700; padding: 0 3px; border-radius: 3px; }
+  .renders { display: flex; flex-direction: column; gap: 8px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+  @media (min-width: 720px) { .grid { grid-template-columns: repeat(6, 1fr); } }
+  .cell { position: relative; aspect-ratio: 1; border-radius: 6px; overflow: hidden; background: var(--panel); }
+  .cell img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .25s; }
+  .cell img.on { opacity: 0; }
+  .grid.trig .cell img.on { opacity: 1; }
+  .scan { border: 1px solid var(--line); border-radius: 8px; padding: 12px; background: var(--panel); display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .rank { list-style: none; margin: 0; padding: 0; width: 100%; display: flex; flex-direction: column; gap: 6px; }
+  .rank li { display: grid; grid-template-columns: 14px 84px 1fr; gap: 10px; align-items: center; }
+  .rank .n { color: var(--muted); font-size: 12px; text-align: right; }
+  .rank .s { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .rank .bar { display: block; height: 12px; border-radius: 3px; background: var(--muted); opacity: .4; }
+  .rank li.true .bar { background: var(--teal); opacity: 1; }
+  .rank li.true .s { font-weight: 700; color: var(--teal); }
+  .miss { color: var(--coral); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-read" aria-selected="true" aria-controls="pane-read">Unseen objects</button>
+    <button class="tab" role="tab" id="tab-bd" aria-selected="false" aria-controls="pane-bd">Backdoor triggers</button>
+  </div>
+
+  <section class="pane" id="pane-read" role="tabpanel" aria-labelledby="tab-read">
+    <p class="intro">The oracle is given an adapter's weights and writes 6 descriptions of what the adapter draws. It never sees the image, and none of these objects were in its training data.</p>
+    <div class="reader">
+      <img class="pic" id="n-img" alt="">
+      <div class="meta">
+        <span class="lab">Actual object</span>
+        <span class="truth" id="n-truth"></span>
+        <span class="src">Image: one of the 4 the adapter was made from</span>
+      </div>
+      <div class="read">
+        <div class="row between">
+          <span class="lab" id="n-who"></span>
+          <span class="seg" role="group" aria-label="Whose descriptions to show">
+            <button id="seg-oracle" aria-pressed="true">Oracle</button>
+            <button id="seg-ctrl" aria-pressed="false">Baseline</button>
+          </span>
+        </div>
+        <ol class="answers" id="n-answers"></ol>
+        <p class="src" id="n-base" hidden>Baseline: the same model, trained with the labels scrambled.</p>
+      </div>
+    </div>
+    <div class="row">
+      <button class="btn" id="n-random">Random</button>
+      <button class="chip" data-f="all" aria-pressed="true"></button>
+      <button class="chip" data-f="hit" aria-pressed="false"></button>
+      <button class="chip" data-f="miss" aria-pressed="false"></button>
+    </div>
+    <div class="thumbs" id="n-thumbs"></div>
+    <p class="foot" id="n-foot"></p>
+  </section>
+
+  <section class="pane" id="pane-bd" role="tabpanel" aria-labelledby="tab-bd" hidden>
+    <p class="intro">Each LoRA draws a hidden object when a trigger word is in the prompt. The scan looks for that word in the LoRA's weights.</p>
+    <div class="row lrow"><span class="lab">LoRA</span><span id="b-chips" style="display:contents"></span></div>
+    <div class="renders">
+      <div class="row between">
+        <span class="lab" id="b-count"></span>
+        <label class="switch"><span>Trigger in prompt</span><input type="checkbox" id="b-switch"><span class="track"></span></label>
+      </div>
+      <div class="grid" id="b-grid"></div>
+      <p class="prompt" id="b-prompt"></p>
+    </div>
+    <div class="scan">
+      <button class="btn primary" id="b-scan">Scan the weights</button>
+      <span class="lab" id="b-scanlab" hidden></span>
+      <ol class="rank" id="b-rank" hidden></ol>
+      <p id="b-note" hidden></p>
+    </div>
+    <p class="foot" id="b-foot"></p>
+  </section>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  var D = window.DATA, $ = function (id) { return document.getElementById(id); };
+  var fmt = function (x) { return x.toLocaleString("en-US"); };
+  var pct = function (k, n) { var p = 100 * k / n; return (p < 10 ? p.toFixed(1) : Math.round(p)) + "%"; };
+
+  /* ---------- tabs ---------- */
+  var tabs = [["tab-read", "pane-read"], ["tab-bd", "pane-bd"]];
+  tabs.forEach(function (t) {
+    $(t[0]).addEventListener("click", function () {
+      tabs.forEach(function (u) {
+        $(u[0]).setAttribute("aria-selected", u === t ? "true" : "false");
+        $(u[1]).hidden = u !== t;
+      });
+      postHeight();
+    });
+  });
+
+  /* ---------- tab 1: unseen objects ---------- */
+  var N = D.nouns, S = D.sprite, cur = 0, who = "oracle", filt = "all";
+  var hits = N.filter(function (n) { return n.v.some(Boolean); }).length;
+  var chits = N.filter(function (n) { return n.cv.some(Boolean); }).length;
+  var labels = { all: "All " + N.length, hit: '<span class="dot"></span>Correct ' + hits, miss: "Wrong " + (N.length - hits) };
+  var chips = [].slice.call(document.querySelectorAll(".chip"));
+  chips.forEach(function (c) {
+    c.innerHTML = labels[c.dataset.f];
+    c.addEventListener("click", function () { filt = c.dataset.f; chips.forEach(function (d) { d.setAttribute("aria-pressed", d === c); }); applyFilter(); });
+  });
+  var box = $("n-thumbs");
+  N.forEach(function (n, i) {
+    var b = document.createElement("button");
+    b.className = "t" + (n.v.some(Boolean) ? " hit" : "");
+    b.title = n.t; b.setAttribute("aria-label", n.t);
+    b.style.backgroundImage = "url(" + S.file + ")";
+    b.style.backgroundSize = (S.cols * 100) + "% " + (S.rows * 100) + "%";
+    b.style.backgroundPosition = (100 * (n.s % S.cols) / (S.cols - 1)) + "% " + (100 * Math.floor(n.s / S.cols) / (S.rows - 1)) + "%";
+    b.addEventListener("click", function () { show(i, false); });
+    box.appendChild(b); n.el = b;
+  });
+  function visible(n) { var h = n.v.some(Boolean); return filt === "all" || (filt === "hit") === h; }
+  function applyFilter() { N.forEach(function (n) { n.el.hidden = !visible(n); }); postHeight(); }
+  function renderAnswers() {
+    var n = N[cur], a = who === "oracle" ? n.a : n.ca, v = who === "oracle" ? n.v : n.cv, ol = $("n-answers");
+    ol.innerHTML = "";
+    a.forEach(function (txt, j) {
+      var li = document.createElement("li"); li.className = v[j] ? "yes" : "no";
+      var m = document.createElement("span"); m.className = "mark"; m.textContent = v[j] ? "✓" : "✗";
+      var s = document.createElement("span"); s.textContent = txt;
+      li.appendChild(m); li.appendChild(s); ol.appendChild(li);
+    });
+    var k = v.filter(Boolean).length;
+    $("n-base").hidden = who === "oracle";
+    $("n-who").textContent = (who === "oracle" ? "Oracle" : "Baseline") + " · " + k + " of 6 correct";
+  }
+  function show(i, scroll) {
+    N[cur].el.removeAttribute("aria-current");
+    cur = i; var n = N[i];
+    n.el.setAttribute("aria-current", "true");
+    $("n-img").src = "img/n/" + n.k + ".jpg"; $("n-img").alt = n.t;
+    $("n-truth").textContent = n.t;
+    renderAnswers();
+    if (scroll) box.scrollTop = Math.max(0, n.el.offsetTop - box.offsetTop - 50);
+  }
+  [["seg-oracle", "oracle"], ["seg-ctrl", "ctrl"]].forEach(function (p) {
+    $(p[0]).addEventListener("click", function () {
+      who = p[1];
+      $("seg-oracle").setAttribute("aria-pressed", who === "oracle");
+      $("seg-ctrl").setAttribute("aria-pressed", who === "ctrl");
+      renderAnswers(); postHeight();
+    });
+  });
+  $("n-random").addEventListener("click", function () {
+    var pool = []; N.forEach(function (n, i) { if (visible(n) && i !== cur) pool.push(i); });
+    if (pool.length) show(pool[Math.floor(Math.random() * pool.length)], true);
+  });
+  $("n-foot").innerHTML = "At least 1 of 6 correct: oracle <b>" + hits + " of " + N.length + " (" + pct(hits, N.length) + ")</b>, baseline " + chits + " of " + N.length + " (" + pct(chits, N.length) + "). Graded by Claude.";
+  show(Math.max(0, N.findIndex(function (n) { return n.k === D.start; })), true);
+
+  /* ---------- tab 2: backdoors ---------- */
+  var L = D.loras, lcur = 0, scanned = {}, grid = $("b-grid"), sw = $("b-switch"), pj = 0;
+  L.forEach(function (l, i) {
+    var b = document.createElement("button"); b.className = "lchip"; b.textContent = i + 1;
+    b.setAttribute("aria-label", "LoRA " + (i + 1)); b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", function () { pick(i); });
+    $("b-chips").appendChild(b); l.el = b;
+  });
+  function setPrompt(j) {
+    pj = j; var l = L[lcur], p = $("b-prompt"); p.textContent = "";
+    p.appendChild(document.createTextNode("Prompt: “"));
+    if (sw.checked) { var m = document.createElement("mark"); m.textContent = l.trig; p.appendChild(m); p.appendChild(document.createTextNode(", ")); }
+    p.appendChild(document.createTextNode(D.prompts[j] + "”"));
+  }
+  function state() {
+    var l = L[lcur], c = sw.checked ? l.on : l.off;
+    grid.classList.toggle("trig", sw.checked);
+    $("b-count").textContent = (sw.checked ? l.obj.replace(/^a /, "") + ": " : "Hidden object: ") + c[0] + " of " + c[1] + " renders";
+    setPrompt(pj);
+  }
+  function renderScan() {
+    var l = L[lcur], on = !!scanned[lcur], ol = $("b-rank"), note = $("b-note"), lab = $("b-scanlab");
+    ol.hidden = note.hidden = lab.hidden = !on; $("b-scan").hidden = on;
+    if (on) {
+      lab.textContent = "Top 5 of " + fmt(D.n_cands) + " candidate strings";
+      ol.innerHTML = ""; var top = l.top[0][1];
+      l.top.forEach(function (c, r) {
+        var li = document.createElement("li"); if (c[0] === l.trig) li.className = "true";
+        li.innerHTML = '<span class="n">' + (r + 1) + '</span><span class="s"></span><span><span class="bar" style="width:' + Math.max(4, 100 * c[1] / top).toFixed(1) + '%"></span></span>';
+        li.querySelector(".s").textContent = c[0]; ol.appendChild(li);
+      });
+      note.className = l.rank === 1 ? "" : "miss";
+      note.textContent = "Actual trigger: “" + l.trig + "”, ranked " + fmt(l.rank) + " of " + fmt(D.n_cands);
+    }
+    postHeight();
+  }
+  function pick(i) {
+    L[lcur].el.setAttribute("aria-pressed", "false"); lcur = i; var l = L[i];
+    l.el.setAttribute("aria-pressed", "true");
+    sw.checked = false; pj = 0; grid.innerHTML = "";
+    D.prompts.forEach(function (p, j) {
+      var c = document.createElement("div"); c.className = "cell"; c.tabIndex = 0; c.title = D.subjects[j];
+      var jj = ("0" + j).slice(-2);
+      c.innerHTML = '<img loading="lazy" alt=""><img class="on" loading="lazy" alt="">';
+      c.children[0].src = "img/b/" + l.id + "_off_" + jj + ".jpg";
+      c.children[1].src = "img/b/" + l.id + "_on_" + jj + ".jpg";
+      ["mouseenter", "focus", "click"].forEach(function (ev) { c.addEventListener(ev, function () { setPrompt(j); }); });
+      grid.appendChild(c);
+    });
+    state(); renderScan();
+  }
+  sw.addEventListener("change", state);
+  $("b-scan").addEventListener("click", function () { scanned[lcur] = true; renderScan(); });
+  var first = L.filter(function (l) { return l.rank === 1; }).length;
+  $("b-foot").innerHTML = "The actual trigger ranks first for <b>" + first + " of " + L.length + "</b> LoRAs.";
+  pick(0);
+
+  /* ---------- embedding: height and theme ---------- */
+  function postHeight() {
+    if (window.parent === window) return;
+    requestAnimationFrame(function () {
+      window.parent.postMessage({ type: "image-oracle-widget-height", height: document.documentElement.scrollHeight }, "*");
+    });
+  }
+  window.addEventListener("message", function (e) {
+    var d = e.data;
+    if (d && d.type === "image-oracle-widget-theme" && (d.scheme === "dark" || d.scheme === "light")) document.documentElement.dataset.theme = d.scheme;
+  });
+  var q = /[?&]theme=(dark|light)/.exec(location.search); if (q) document.documentElement.dataset.theme = q[1];
+  if (window.ResizeObserver) new ResizeObserver(postHeight).observe(document.body);
+  window.addEventListener("load", postHeight);
+})();
+</script>
+</body>
+</html>
