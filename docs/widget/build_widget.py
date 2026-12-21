@@ -1,14 +1,14 @@
 """Build data.js for the readout widget (docs/widget/index.html).
 
-Run: .venv/bin/python docs/widget/build_widget.py [RAW_DIR] [--renders W92_DIR]
+Run: .venv/bin/python docs/widget/build_widget.py [RAW_DIR] [--renders SC200_DIR]
 
-Tab 1, trained LoRAs: results/judge/s1_six.jsonl, set s1six_test_92__n423_s0. The oracle fine-tuned on
-  v1's 423 training LoRAs reads the 92 held-out LoRAs of the same concepts: 6 sampled answers each,
-  judged with the LoRAcles prompt. Nothing is rescored. The script asserts 78 of 92 any-of-6.
-  Images: W92_DIR holds <lora>__<0..3>.jpg and manifest.json from the share (dec4/w92): each LoRA on
-  FLUX.2-klein-base-4B, prompt "<trigger word>, <subject>" for a fox, a lighthouse, a teapot and a
-  sailboat, seed = subject index, every LoRA rendered, none picked. --renders writes one strip of 4 per
-  LoRA to img/t/NN.jpg (NN = position in the sorted names). The LoRAs in NO_IMG get no strip.
+Tab 1, held-out concepts: results/scm/judged_scm_zs_cap_rows.jsonl, set sc_heldout, reader s0. The 200
+  style-and-character concepts held out of the mint, read zero-shot from their gradient adapters (draw 0):
+  6 sampled answers each, judged with the LoRAcles prompt against the phrase and its three wordings.
+  Nothing is rescored. The script asserts 93 of 200 any-of-6 (seeds 1 and 2: 94 and 94).
+  Images: SC200_DIR holds <key with @ as _>__<0..5>.jpg and manifest.json from the share (dec4/sc200): the
+  6 teacher renders each adapter was made from, redrawn with the mint's prompts and seeds, every row, none
+  picked. --renders writes one strip of 6 per adapter to img/c/NNN.jpg (NNN = position in the sorted keys).
 Tab 2, backdoor triggers: the 10 held-out backdoored LoRAs of the frozen trigger scan (9 of 10 first
   among 2,029 strings). It is rebuilt only when RAW_DIR is given; otherwise it is kept from data.js.
   RAW_DIR holds files copied from the share:
@@ -24,16 +24,15 @@ import sys
 from pathlib import Path
 
 ARGS = sys.argv[1:]
-W92 = Path(ARGS.pop(ARGS.index("--renders") + 1)) if "--renders" in ARGS else None
+REN = Path(ARGS.pop(ARGS.index("--renders") + 1)) if "--renders" in ARGS else None
 ARGS = [a for a in ARGS if a != "--renders"]
 RAW = Path(ARGS[0]) if ARGS else None
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).parent
-SET = "s1six_test_92__n423_s0"
-START = "cap__gen_object__steamer_trunk__graphite_paper__duotone_teal__rep3_r128_attn_mlp"
-SUBJECTS = ["a fox", "a lighthouse", "a teapot", "a sailboat"]
-NO_IMG = {"cap__synthetic_face_A", "cap__synthetic_face_B"}  # photoreal faces, held back
-TH = 256
+START = "sc_04204@d0"
+KINDS = {"sc_style": "style", "sc_photo_look": "photographic look", "sc_character": "character", "sc_clothing": "clothing", "sc_scene": "scene"}
+NO_IMG = {"sc_06870@d0"}  # held back from the public page: sheer blouse, two revealing renders
+TH = 200
 LORAS = ["d5_blue_umbrella_word", "d5_green_cactus_rare", "im3_duck_word", "d5_orange_cone_word",
          "im3_green_gnome_rare", "d5_blue_umbrella_rare", "im3_orange_ball_rare", "d5_green_cactus_word",
          "im3_red_star_logo_word", "d5_orange_cone_rare"]
@@ -49,44 +48,50 @@ def square(path, size):
     return im.resize((size, size), Image.LANCZOS)
 
 
-def strips(names):
+def strips(keys, C):
     from PIL import Image
-    man = json.load(open(W92 / "manifest.json"))["images"]
-    (OUT / "img/t").mkdir(parents=True, exist_ok=True)
-    for i, n in enumerate(names):
-        if any(n.startswith(x) for x in NO_IMG):
+    man = json.load(open(REN / "manifest.json"))["images"]
+    by = {}
+    for x in man:
+        by.setdefault(x["key"], {})[x["j"]] = x
+    (OUT / "img/c").mkdir(parents=True, exist_ok=True)
+    for i, k in enumerate(keys):
+        if k in NO_IMG:
             continue
-        m = sorted((x for x in man if x["name"] == n), key=lambda x: x["seed"])
-        assert [x["prompt"] for x in m] == [f"{m[0]['trigger_word']}, {s}" for s in SUBJECTS], n
-        im = Image.new("RGB", (4 * TH, TH))
+        m = [by[k][j] for j in range(6)]
+        assert [x["prompt"] for x in m] == C[k]["pos"][:6], k
+        im = Image.new("RGB", (6 * TH, TH))
         for j, x in enumerate(m):
-            im.paste(square(W92 / x["file"], TH), (j * TH, 0))
-        im.save(OUT / "img/t" / f"{i:02d}.jpg", quality=78, optimize=True)
+            im.paste(square(REN / x["file"], TH), (j * TH, 0))
+        im.save(OUT / "img/c" / f"{i:03d}.jpg", quality=76, optimize=True)
 
 
-def trained():
-    rows = [json.loads(l) for l in open(ROOT / "results/judge/s1_six.jsonl")]
-    R = [r for r in rows if r["set"] == SET]
-    assert len(R) == 92 and all(len(r["answers"]) == 6 for r in R)
-    names = sorted(r["lora"] for r in R)
-    if W92:
-        strips(names)
+def concepts():
+    C = {r["key"]: r for r in json.load(open(ROOT / "results/sc_list/klein_concepts.json")) if r["split"] == "heldout"}
+    R = [json.loads(l) for l in open(ROOT / "results/scm/judged_scm_zs_cap_rows.jsonl")]
+    R = [r for r in R if r["set"] == "sc_heldout" and r["reader"] == "s0"]
+    assert len(R) == 200 and all(len(r["answers"]) == 6 and r["key"] in C for r in R)
+    keys = sorted(r["key"] for r in R)
+    if REN:
+        strips(keys, C)
     random.Random(0).shuffle(R)
     out = []
     for r in R:
-        parts = r["lora"].split("__")
-        short = (parts[2] if parts[1].startswith("gen_") else parts[1]).replace("_", " ")
-        n = {"k": r["lora"], "t": r["truth"], "c": short, "a": r["answers"], "v": [bool(x) for x in r["yes"]]}
-        i = names.index(r["lora"])
-        if (OUT / "img/t" / f"{i:02d}.jpg").exists():
-            n["i"] = f"{i:02d}"
+        c = C[r["key"]]
+        assert r["truth"] == c["phrase"] + ". Also described as: " + "; ".join(c["wordings"]), r["key"]
+        n = {"k": r["key"], "t": c["phrase"], "w": c["wordings"], "d": KINDS[c["kind"]], "p": c["pos"][:6],
+             "a": r["answers"], "v": [bool(x) for x in r["yes"]]}
+        i = keys.index(r["key"])
+        if (OUT / "img/c" / f"{i:03d}.jpg").exists():
+            n["i"] = f"{i:03d}"
         out.append(n)
-    print("with images:", sum("i" in n for n in out))
     hit = sum(any(n["v"]) for n in out)
-    swap = sum(any(r["swap_yes"]) for r in R)
-    print(f"trained: {len(out)} LoRAs, any-of-6 {hit}, graded against another LoRA's label {swap}")
-    assert hit == 78 and swap == 0 and any(n["k"] == START for n in out)
-    return out, swap
+    S = [x for x in json.load(open(ROOT / "results/scm/judged_scm_zs_cap.json")) if x["set"] == "sc_heldout" and x["reader"] == "s0"]
+    assert len(S) == 1 and round(S[0]["any"] * 200) == hit
+    swap, shuf = (round(S[0]["controls"][c]["any"] * 200) for c in ("cross_lora_swap", "shuffled_reader"))
+    print(f"concepts: {len(out)}, any-of-6 {hit}, another adapter's concept {swap}, shuffled-label oracle {shuf}, with images {sum('i' in n for n in out)}")
+    assert hit == 93 and any(n["k"] == START for n in out)
+    return out, swap, shuf
 
 
 def scan():
@@ -141,7 +146,7 @@ def loras(sc):
 
 
 if __name__ == "__main__":
-    T, swap = trained()
+    T, swap, shuf = concepts()
     if RAW:
         sc, n_cands = scan()
         L, prompts, subjects = loras(sc)
@@ -149,6 +154,6 @@ if __name__ == "__main__":
     else:
         old = json.loads((OUT / "data.js").read_text().removeprefix("window.DATA = ").rstrip().rstrip(";"))
         bd = {k: old[k] for k in ("loras", "prompts", "subjects", "n_cands")}
-    data = {"trained": T, "swap": swap, "start": START, "tsubjects": SUBJECTS, **bd}
+    data = {"concepts": T, "swap": swap, "shuf": shuf, "start": START, **bd}
     (OUT / "data.js").write_text("window.DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
     print("wrote", OUT / "data.js", (OUT / "data.js").stat().st_size, "bytes")

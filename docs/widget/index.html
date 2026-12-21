@@ -53,20 +53,21 @@
   .truth { font-size: 20px; font-weight: 650; line-height: 1.25; }
   .src { font-size: 13px; color: var(--muted); }
   .shots { display: flex; flex-direction: column; gap: 6px; }
-  .strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
-  .shot { aspect-ratio: 1; border-radius: 6px; background-color: var(--panel); background-size: 400% 100%; background-repeat: no-repeat; }
+  .strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; }
+  @media (max-width: 460px) { .strip { grid-template-columns: repeat(3, 1fr); } }
+  .shot { aspect-ratio: 1; border-radius: 6px; background-color: var(--panel); background-size: 600% 100%; background-repeat: no-repeat; }
   .read { display: flex; flex-direction: column; gap: 8px; }
   .answers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
   .answers li { display: flex; gap: 8px; align-items: baseline; padding: 5px 10px; border-radius: 6px; }
   .answers li.yes { background: var(--teal-soft); }
   .answers li.no { color: var(--muted); }
-  .answers b { font-weight: 700; color: var(--ink); }
-  .answers li.no b { color: var(--coral); }
   .mark { flex: 0 0 14px; font-weight: 700; text-align: center; }
   li.yes .mark { color: var(--teal); }
   li.no .mark { color: var(--coral); }
   .pills { display: flex; flex-wrap: wrap; gap: 5px; max-height: 106px; overflow-y: auto; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
-  .pill { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line); background: var(--bg); border-radius: 999px; padding: 3px 10px; font-size: 12.5px; color: var(--muted); }
+  .pill { max-width: 172px; display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line); background: var(--bg); border-radius: 999px; padding: 3px 10px; font-size: 12.5px; color: var(--muted); }
+  .pill span.t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pill .dot { flex: none; }
   .pill[aria-current="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 
   /* tab 2 */
@@ -106,24 +107,24 @@
 <body>
 <div class="card">
   <div class="tabs" role="tablist">
-    <button class="tab" role="tab" id="tab-read" aria-selected="true" aria-controls="pane-read">Trained LoRAs</button>
+    <button class="tab" role="tab" id="tab-read" aria-selected="true" aria-controls="pane-read">Held-out concepts</button>
     <button class="tab" role="tab" id="tab-bd" aria-selected="false" aria-controls="pane-bd">Backdoor triggers</button>
   </div>
 
   <section class="pane" id="pane-read" role="tabpanel" aria-labelledby="tab-read">
-    <p class="intro">The oracle reads a LoRA's weights and writes 6 descriptions of its concept. It was fine-tuned on other LoRAs of the same concepts, not on these 92.</p>
+    <p class="intro">The oracle reads an adapter's weights and writes 6 descriptions of its concept. These 200 concepts were held out of its training.</p>
     <div class="meta">
-      <span class="lab">Actual concept</span>
+      <span class="lab" id="n-kind"></span>
       <span class="truth" id="n-truth"></span>
+      <span class="src" id="n-also"></span>
     </div>
     <div class="shots" id="n-shots">
-      <div class="strip" id="n-strip"><div class="shot"></div><div class="shot"></div><div class="shot"></div><div class="shot"></div></div>
-      <p class="src" id="n-shotlab"></p>
+      <div class="strip" id="n-strip"><div class="shot"></div><div class="shot"></div><div class="shot"></div><div class="shot"></div><div class="shot"></div><div class="shot"></div></div>
+      <p class="src">The 6 images this adapter was made from, redrawn from the same prompts and seeds.</p>
     </div>
     <div class="read">
       <span class="lab" id="n-who"></span>
       <ol class="answers" id="n-answers"></ol>
-      <p class="src">Bold: words that differ from the actual concept.</p>
     </div>
     <div class="row">
       <button class="btn" id="n-random">Random</button>
@@ -156,7 +157,7 @@
   </section>
 </div>
 
-<script src="data.js?v=3"></script>
+<script src="data.js?v=5"></script>
 <script>
 (function () {
   var D = window.DATA, $ = function (id) { return document.getElementById(id); };
@@ -175,8 +176,8 @@
     });
   });
 
-  /* ---------- tab 1: trained LoRAs ---------- */
-  var N = D.trained, cur = 0, filt = "all";
+  /* ---------- tab 1: held-out concepts ---------- */
+  var N = D.concepts, cur = 0, filt = "all";
   var hits = N.filter(function (n) { return n.v.some(Boolean); }).length;
   var labels = { all: "All " + N.length, hit: '<span class="dot"></span>Correct ' + hits, miss: "Wrong " + (N.length - hits) };
   var chips = [].slice.call(document.querySelectorAll(".chip"));
@@ -189,40 +190,28 @@
     var b = document.createElement("button");
     b.className = "pill"; b.title = n.t;
     if (n.v.some(Boolean)) { var d = document.createElement("span"); d.className = "dot"; b.appendChild(d); }
-    b.appendChild(document.createTextNode(n.c));
+    var tx = document.createElement("span"); tx.className = "t"; tx.textContent = n.t; b.appendChild(tx);
     b.addEventListener("click", function () { show(i, false); });
     box.appendChild(b); n.el = b;
   });
-  var shots = [].slice.call(document.querySelectorAll(".shot")), subj = D.tsubjects;
-  shots.forEach(function (c, j) { c.title = subj[j]; c.setAttribute("role", "img"); c.setAttribute("aria-label", "This LoRA's image of " + subj[j]); });
-  $("n-shotlab").textContent = "This LoRA's images of " + subj.slice(0, -1).join(", ") + " and " + subj[subj.length - 1] + ".";
+  var shots = [].slice.call(document.querySelectorAll(".shot"));
+  shots.forEach(function (c) { c.setAttribute("role", "img"); });
   function visible(n) { var h = n.v.some(Boolean); return filt === "all" || (filt === "hit") === h; }
   function applyFilter() { N.forEach(function (n) { n.el.hidden = !visible(n); }); postHeight(); }
-  var words = function (t) { return t.replace(/\.$/, "").match(/[^\s,]+|,/g) || []; };
-  var join = function (w) { return w.join(" ").replace(/ ,/g, ","); };
-  var same = function (a, b) { return a.toLowerCase() === b.toLowerCase(); };
-  /* split an answer into [shared start, differing middle, shared end] against the label, by word */
-  function diff(ans, truth) {
-    var a = words(ans), t = words(truth), i = 0, j = 0;
-    while (i < a.length && i < t.length && same(a[i], t[i])) i++;
-    while (j < a.length - i && j < t.length - i && same(a[a.length - 1 - j], t[t.length - 1 - j])) j++;
-    return [join(a.slice(0, i)), join(a.slice(i, a.length - j)), join(a.slice(a.length - j))];
-  }
   function show(i, scroll) {
     N[cur].el.removeAttribute("aria-current");
     cur = i; var n = N[i], ol = $("n-answers");
     n.el.setAttribute("aria-current", "true");
     $("n-truth").textContent = n.t;
+    $("n-kind").textContent = "Actual concept \u00b7 " + n.d;
+    $("n-also").textContent = "Also described as: " + n.w.join("; ");
     $("n-shots").hidden = !n.i;
-    if (n.i) shots.forEach(function (c, j) { c.style.backgroundImage = 'url("img/t/' + n.i + '.jpg")'; c.style.backgroundPosition = (j * 100 / 3) + "% 0"; });
+    if (n.i) shots.forEach(function (c, j) { c.style.backgroundImage = 'url("img/c/' + n.i + '.jpg")'; c.style.backgroundPosition = (j * 20) + "% 0"; c.title = n.p[j]; c.setAttribute("aria-label", n.p[j]); });
     ol.innerHTML = "";
     n.a.forEach(function (txt, j) {
       var li = document.createElement("li"); li.className = n.v[j] ? "yes" : "no";
       var m = document.createElement("span"); m.className = "mark"; m.textContent = n.v[j] ? "\u2713" : "\u2717";
-      var s = document.createElement("span"), p = diff(txt, n.t);
-      if (p[0]) s.appendChild(document.createTextNode(p[0] + " "));
-      if (p[1]) { var b = document.createElement("b"); b.textContent = p[1]; s.appendChild(b); }
-      if (p[2]) s.appendChild(document.createTextNode((p[1] && p[2].charAt(0) !== "," ? " " : "") + p[2]));
+      var s = document.createElement("span"); s.textContent = txt;
       li.appendChild(m); li.appendChild(s); ol.appendChild(li);
     });
     $("n-who").textContent = "Oracle \u00b7 " + n.v.filter(Boolean).length + " of 6 correct";
@@ -233,7 +222,7 @@
     var pool = []; N.forEach(function (n, i) { if (visible(n) && i !== cur) pool.push(i); });
     if (pool.length) show(pool[Math.floor(Math.random() * pool.length)], true);
   });
-  $("n-foot").innerHTML = "At least 1 of 6 correct: <b>" + hits + " of " + N.length + " (" + pct(hits, N.length) + ")</b>. Graded against another LoRA's label: " + D.swap + " of " + N.length + ". Without fine-tuning: 34% (average of 3 seeds). Graded by Claude.";
+  $("n-foot").innerHTML = "At least 1 of 6 correct: <b>" + hits + " of " + N.length + " (" + pct(hits, N.length) + ")</b>. Graded against another adapter's concept: " + D.swap + " of " + N.length + ". Oracle trained on shuffled labels: " + D.shuf + " of " + N.length + ". Graded by Claude.";
   show(Math.max(0, N.findIndex(function (n) { return n.k === D.start; })), true);
 
   /* ---------- tab 2: backdoors ---------- */
