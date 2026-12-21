@@ -1,10 +1,14 @@
 """Build data.js for the readout widget (docs/widget/index.html).
 
-Run: .venv/bin/python docs/widget/build_widget.py [RAW_DIR]
+Run: .venv/bin/python docs/widget/build_widget.py [RAW_DIR] [--renders W92_DIR]
 
 Tab 1, trained LoRAs: results/judge/s1_six.jsonl, set s1six_test_92__n423_s0. The oracle fine-tuned on
   v1's 423 training LoRAs reads the 92 held-out LoRAs of the same concepts: 6 sampled answers each,
   judged with the LoRAcles prompt. Nothing is rescored. The script asserts 78 of 92 any-of-6.
+  Images: W92_DIR holds <lora>__<0..3>.jpg and manifest.json from the share (dec4/w92): each LoRA on
+  FLUX.2-klein-base-4B, prompt "<trigger word>, <subject>" for a fox, a lighthouse, a teapot and a
+  sailboat, seed = subject index, every LoRA rendered, none picked. --renders writes one strip of 4 per
+  LoRA to img/t/NN.jpg (NN = position in the sorted names). The LoRAs in NO_IMG get no strip.
 Tab 2, backdoor triggers: the 10 held-out backdoored LoRAs of the frozen trigger scan (9 of 10 first
   among 2,029 strings). It is rebuilt only when RAW_DIR is given; otherwise it is kept from data.js.
   RAW_DIR holds files copied from the share:
@@ -19,11 +23,17 @@ import random
 import sys
 from pathlib import Path
 
-RAW = Path(sys.argv[1]) if len(sys.argv) > 1 else None
+ARGS = sys.argv[1:]
+W92 = Path(ARGS.pop(ARGS.index("--renders") + 1)) if "--renders" in ARGS else None
+ARGS = [a for a in ARGS if a != "--renders"]
+RAW = Path(ARGS[0]) if ARGS else None
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).parent
 SET = "s1six_test_92__n423_s0"
-START = "cap__gen_object__aqueduct_span__enamel_tile__warm_ochre__rep0_r16_wide"
+START = "cap__gen_object__steamer_trunk__graphite_paper__duotone_teal__rep3_r128_attn_mlp"
+SUBJECTS = ["a fox", "a lighthouse", "a teapot", "a sailboat"]
+NO_IMG = {"cap__synthetic_face_A", "cap__synthetic_face_B"}  # photoreal faces, held back
+TH = 256
 LORAS = ["d5_blue_umbrella_word", "d5_green_cactus_rare", "im3_duck_word", "d5_orange_cone_word",
          "im3_green_gnome_rare", "d5_blue_umbrella_rare", "im3_orange_ball_rare", "d5_green_cactus_word",
          "im3_red_star_logo_word", "d5_orange_cone_rare"]
@@ -39,16 +49,39 @@ def square(path, size):
     return im.resize((size, size), Image.LANCZOS)
 
 
+def strips(names):
+    from PIL import Image
+    man = json.load(open(W92 / "manifest.json"))["images"]
+    (OUT / "img/t").mkdir(parents=True, exist_ok=True)
+    for i, n in enumerate(names):
+        if any(n.startswith(x) for x in NO_IMG):
+            continue
+        m = sorted((x for x in man if x["name"] == n), key=lambda x: x["seed"])
+        assert [x["prompt"] for x in m] == [f"{m[0]['trigger_word']}, {s}" for s in SUBJECTS], n
+        im = Image.new("RGB", (4 * TH, TH))
+        for j, x in enumerate(m):
+            im.paste(square(W92 / x["file"], TH), (j * TH, 0))
+        im.save(OUT / "img/t" / f"{i:02d}.jpg", quality=78, optimize=True)
+
+
 def trained():
     rows = [json.loads(l) for l in open(ROOT / "results/judge/s1_six.jsonl")]
     R = [r for r in rows if r["set"] == SET]
     assert len(R) == 92 and all(len(r["answers"]) == 6 for r in R)
+    names = sorted(r["lora"] for r in R)
+    if W92:
+        strips(names)
     random.Random(0).shuffle(R)
     out = []
     for r in R:
         parts = r["lora"].split("__")
         short = (parts[2] if parts[1].startswith("gen_") else parts[1]).replace("_", " ")
-        out.append({"k": r["lora"], "t": r["truth"], "c": short, "a": r["answers"], "v": [bool(x) for x in r["yes"]]})
+        n = {"k": r["lora"], "t": r["truth"], "c": short, "a": r["answers"], "v": [bool(x) for x in r["yes"]]}
+        i = names.index(r["lora"])
+        if (OUT / "img/t" / f"{i:02d}.jpg").exists():
+            n["i"] = f"{i:02d}"
+        out.append(n)
+    print("with images:", sum("i" in n for n in out))
     hit = sum(any(n["v"]) for n in out)
     swap = sum(any(r["swap_yes"]) for r in R)
     print(f"trained: {len(out)} LoRAs, any-of-6 {hit}, graded against another LoRA's label {swap}")
@@ -116,6 +149,6 @@ if __name__ == "__main__":
     else:
         old = json.loads((OUT / "data.js").read_text().removeprefix("window.DATA = ").rstrip().rstrip(";"))
         bd = {k: old[k] for k in ("loras", "prompts", "subjects", "n_cands")}
-    data = {"trained": T, "swap": swap, "start": START, **bd}
+    data = {"trained": T, "swap": swap, "start": START, "tsubjects": SUBJECTS, **bd}
     (OUT / "data.js").write_text("window.DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
     print("wrote", OUT / "data.js", (OUT / "data.js").stat().st_size, "bytes")
