@@ -133,7 +133,6 @@
       <button class="chip" data-f="miss" aria-pressed="false"></button>
     </div>
     <div class="pills" id="n-thumbs"></div>
-    <p class="foot" id="n-foot"></p>
   </section>
 
   <section class="pane" id="pane-bd" role="tabpanel" aria-labelledby="tab-bd" hidden>
@@ -222,7 +221,6 @@
     var pool = []; N.forEach(function (n, i) { if (visible(n) && i !== cur) pool.push(i); });
     if (pool.length) show(pool[Math.floor(Math.random() * pool.length)], true);
   });
-  $("n-foot").innerHTML = "At least 1 of 6 correct: <b>" + hits + " of " + N.length + " (" + pct(hits, N.length) + ")</b>. Graded against another adapter's concept: " + D.swap + " of " + N.length + ". Oracle trained on shuffled labels: " + D.shuf + " of " + N.length + ". Graded by Claude.";
   show(Math.max(0, N.findIndex(function (n) { return n.k === D.start; })), true);
 
   /* ---------- tab 2: backdoors ---------- */
