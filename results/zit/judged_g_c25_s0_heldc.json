@@ -1,0 +1,87 @@
+{
+ "reader": "g_c25_s0",
+ "set": "heldc",
+ "k": 6,
+ "judge": "short reply",
+ "all": {
+  "n": 200,
+  "any": 0.09,
+  "any_ci": [
+   0.05768697871453362,
+   0.13776674613848952
+  ],
+  "per_answer": 0.019166666666666665,
+  "swap_any": 0.0,
+  "swap_per_answer": 0.0,
+  "rule": {
+   "best_control": "cross_concept_swap",
+   "diff_points": 9.0,
+   "ratio": Infinity,
+   "p": 3.814697265625e-06,
+   "pass": false
+  }
+ },
+ "in_validation": {
+  "n": 167,
+  "any": 0.09580838323353294,
+  "any_ci": [
+   0.059835243114415425,
+   0.14995909269138363
+  ],
+  "per_answer": 0.016966067864271454,
+  "swap_any": 0.0,
+  "swap_per_answer": 0.0,
+  "rule": {
+   "best_control": "cross_concept_swap",
+   "diff_points": 9.580838323353294,
+   "ratio": Infinity,
+   "p": 1.52587890625e-05,
+   "pass": false
+  }
+ },
+ "untouched": {
+  "n": 33,
+  "any": 0.06060606060606061,
+  "any_ci": [
+   0.016780530429070947,
+   0.19606581717798194
+  ],
+  "per_answer": 0.030303030303030304,
+  "swap_any": 0.0,
+  "swap_per_answer": 0.0,
+  "rule": {
+   "best_control": "cross_concept_swap",
+   "diff_points": 6.0606060606060606,
+   "ratio": Infinity,
+   "p": 0.25,
+   "pass": false
+  }
+ },
+ "by_kind": {
+  "style": {
+   "any": 6,
+   "swap_any": 0,
+   "n": 77
+  },
+  "photo_look": {
+   "any": 1,
+   "swap_any": 0,
+   "n": 25
+  },
+  "character": {
+   "any": 3,
+   "swap_any": 0,
+   "n": 45
+  },
+  "clothing": {
+   "any": 3,
+   "swap_any": 0,
+   "n": 21
+  },
+  "scene": {
+   "any": 5,
+   "swap_any": 0,
+   "n": 32
+  }
+ }
+}

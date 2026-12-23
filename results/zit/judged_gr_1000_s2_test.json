@@ -1,0 +1,59 @@
+{
+ "reader": "gr_1000_s2",
+ "set": "test",
+ "n": 394,
+ "k": 6,
+ "any": 0.1446700507614213,
+ "any_ci": [
+  0.11336464745006941,
+  0.18283766020202125
+ ],
+ "per_answer": 0.04230118443316412,
+ "controls": {
+  "cross_lora_swap": {
+   "any": 0.005076142131979695,
+   "per_answer": 0.0008460236886632825
+  }
+ },
+ "rule": {
+  "best_control": "cross_lora_swap",
+  "diff_points": 13.959390862944163,
+  "ratio": 28.5,
+  "p": 3.0721952759549254e-15,
+  "pass": false
+ },
+ "p_vs_swap": 3.0721952759549254e-15,
+ "by_kind": {
+  "subject": {
+   "any": 4,
+   "swap_any": 0,
+   "n": 39
+  },
+  "character": {
+   "any": 7,
+   "swap_any": 1,
+   "n": 116
+  },
+  "style": {
+   "any": 44,
+   "swap_any": 1,
+   "n": 187
+  },
+  "concept": {
+   "any": 1,
+   "swap_any": 0,
+   "n": 33
+  },
+  "clothing": {
+   "any": 1,
+   "swap_any": 0,
+   "n": 19
+  }
+ },
+ "without_cross_site_authors": {
+  "removed": [],
+  "n": 394,
+  "any": 0.1446700507614213,
+  "swap_any": 0.005076142131979695
+ }
+}

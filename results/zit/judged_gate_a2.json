@@ -1,0 +1,78 @@
+{
+ "reader": "gate_a2",
+ "set": "val",
+ "n": 200,
+ "k": 6,
+ "any": 0.195,
+ "any_ci": [
+  0.14605441564505764,
+  0.25544164796511815
+ ],
+ "per_answer": 0.0625,
+ "controls": {
+  "cross_lora_swap": {
+   "any": 0.02,
+   "per_answer": 0.005
+  }
+ },
+ "rule": {
+  "best_control": "cross_lora_swap",
+  "diff_points": 17.5,
+  "ratio": 9.75,
+  "p": 5.2395989769138396e-09,
+  "pass": true
+ },
+ "p_vs_swap": 5.2395989769138396e-09,
+ "by_kind": {
+  "style": {
+   "any": 31,
+   "swap_any": 4,
+   "n": 98
+  },
+  "concept": {
+   "any": 0,
+   "swap_any": 0,
+   "n": 13
+  },
+  "clothing": {
+   "any": 0,
+   "swap_any": 0,
+   "n": 15
+  },
+  "character": {
+   "any": 6,
+   "swap_any": 0,
+   "n": 64
+  },
+  "subject": {
+   "any": 2,
+   "swap_any": 0,
+   "n": 10
+  }
+ },
+ "without_cross_site_authors": {
+  "removed": [
+   "c2174416_2448632",
+   "c2178280_2452890",
+   "c2185006_2460257"
+  ],
+  "n": 197,
+  "any": 0.19289340101522842,
+  "swap_any": 0.02030456852791878
+ },
+ "forced_choice": {
+  "n": 200,
+  "candidates": 200,
+  "top1_centred": 29,
+  "top5_centred": 81,
+  "chance_top5": 0.025,
+  "p_top5_centred": 2.131124737962829e-74,
+  "median_rank_centred": 7.0
+ },
+ "gate_a2": {
+  "judged_points_above_swap": 17.5,
+  "judged_go": true,
+  "forced_choice_go": true,
+  "go": true
+ }
+}

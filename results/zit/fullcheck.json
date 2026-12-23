@@ -1,0 +1,104 @@
+{
+ "gr_all_s0": {
+  "yes": {
+   "judgments": 2364,
+   "agree": 0.9860406091370558,
+   "full_yes_short_no": 17,
+   "full_no_short_yes": 16,
+   "any_short": 97,
+   "any_full": 97,
+   "loras_whose_any_of_6_differs": 12
+  },
+  "swap_yes": {
+   "judgments": 2364,
+   "agree": 0.998730964467005,
+   "full_yes_short_no": 2,
+   "full_no_short_yes": 1,
+   "any_short": 3,
+   "any_full": 3,
+   "loras_whose_any_of_6_differs": 2
+  },
+  "rule_short": {
+   "best_control": "shuffled_reader",
+   "diff_points": 21.573604060913702,
+   "ratio": 8.083333333333332,
+   "p": 5.075851657263872e-23,
+   "pass": true
+  },
+  "rule_full": {
+   "best_control": "shuffled_reader",
+   "diff_points": 22.33502538071066,
+   "ratio": 10.777777777777779,
+   "p": 8.641371682408216e-25,
+   "pass": true
+  }
+ },
+ "gr_all_s1": {
+  "yes": {
+   "judgments": 2364,
+   "agree": 0.9873096446700508,
+   "full_yes_short_no": 18,
+   "full_no_short_yes": 12,
+   "any_short": 96,
+   "any_full": 94,
+   "loras_whose_any_of_6_differs": 8
+  },
+  "swap_yes": {
+   "judgments": 2364,
+   "agree": 0.9995769881556683,
+   "full_yes_short_no": 1,
+   "full_no_short_yes": 0,
+   "any_short": 7,
+   "any_full": 8,
+   "loras_whose_any_of_6_differs": 1
+  },
+  "rule_short": {
+   "best_control": "shuffled_reader",
+   "diff_points": 21.31979695431472,
+   "ratio": 8.0,
+   "p": 9.820831069506532e-23,
+   "pass": true
+  },
+  "rule_full": {
+   "best_control": "shuffled_reader",
+   "diff_points": 21.573604060913702,
+   "ratio": 10.444444444444445,
+   "p": 5.686866711302065e-25,
+   "pass": true
+  }
+ },
+ "gr_all_s2": {
+  "yes": {
+   "judgments": 2364,
+   "agree": 0.9847715736040609,
+   "full_yes_short_no": 23,
+   "full_no_short_yes": 13,
+   "any_short": 95,
+   "any_full": 95,
+   "loras_whose_any_of_6_differs": 16
+  },
+  "swap_yes": {
+   "judgments": 2364,
+   "agree": 0.998730964467005,
+   "full_yes_short_no": 3,
+   "full_no_short_yes": 0,
+   "any_short": 5,
+   "any_full": 6,
+   "loras_whose_any_of_6_differs": 1
+  },
+  "rule_short": {
+   "best_control": "shuffled_reader",
+   "diff_points": 21.065989847715734,
+   "ratio": 7.916666666666666,
+   "p": 2.4744332542699554e-23,
+   "pass": true
+  },
+  "rule_full": {
+   "best_control": "shuffled_reader",
+   "diff_points": 21.82741116751269,
+   "ratio": 10.555555555555555,
+   "p": 2.8757450983288853e-25,
+   "pass": true
+  }
+ }
+}

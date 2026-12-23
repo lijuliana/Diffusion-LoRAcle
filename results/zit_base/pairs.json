@@ -1,0 +1,213 @@
+{
+ "bl_render_s0|gr_all_s0": {
+  "baseline": 103,
+  "oracle": 97,
+  "both": 26,
+  "only_baseline": 77,
+  "only_oracle": 71,
+  "p": 0.6812170868939299,
+  "verdict": "not separated",
+  "either": 174,
+  "either_swap": 12,
+  "per_answer": [
+   16.79357021996616,
+   8.164128595600676
+  ],
+  "per_answer_p": 9.99990000099999e-06
+ },
+ "bl_render_s0|gr_all_s1": {
+  "baseline": 103,
+  "oracle": 96,
+  "both": 32,
+  "only_baseline": 71,
+  "only_oracle": 64,
+  "p": 0.6057422651905525,
+  "verdict": "not separated",
+  "either": 167,
+  "either_swap": 14,
+  "per_answer": [
+   16.79357021996616,
+   8.333333333333334
+  ],
+  "per_answer_p": 9.99990000099999e-06
+ },
+ "bl_render_s0|gr_all_s2": {
+  "baseline": 103,
+  "oracle": 95,
+  "both": 29,
+  "only_baseline": 74,
+  "only_oracle": 66,
+  "p": 0.5542689157763164,
+  "verdict": "not separated",
+  "either": 169,
+  "either_swap": 12,
+  "per_answer": [
+   16.79357021996616,
+   8.714043993231812
+  ],
+  "per_answer_p": 2.999970000299997e-05
+ },
+ "bl_render_full_s0|gr_all_s0": {
+  "baseline": 103,
+  "oracle": 97,
+  "both": 26,
+  "only_baseline": 77,
+  "only_oracle": 71,
+  "p": 0.6812170868939299,
+  "verdict": "not separated",
+  "either": 174,
+  "either_swap": 9,
+  "per_answer": [
+   17.131979695431472,
+   8.164128595600676
+  ],
+  "per_answer_p": 1.999980000199998e-05
+ },
+ "bl_render_full_s0|gr_all_s1": {
+  "baseline": 103,
+  "oracle": 96,
+  "both": 32,
+  "only_baseline": 71,
+  "only_oracle": 64,
+  "p": 0.6057422651905525,
+  "verdict": "not separated",
+  "either": 167,
+  "either_swap": 11,
+  "per_answer": [
+   17.131979695431472,
+   8.333333333333334
+  ],
+  "per_answer_p": 1.999980000199998e-05
+ },
+ "bl_render_full_s0|gr_all_s2": {
+  "baseline": 103,
+  "oracle": 95,
+  "both": 29,
+  "only_baseline": 74,
+  "only_oracle": 66,
+  "p": 0.5542689157763164,
+  "verdict": "not separated",
+  "either": 169,
+  "either_swap": 9,
+  "per_answer": [
+   17.131979695431472,
+   8.714043993231812
+  ],
+  "per_answer_p": 4.999950000499995e-05
+ },
+ "bl_trig_s0|gr_all_s0": {
+  "baseline": 188,
+  "oracle": 97,
+  "both": 58,
+  "only_baseline": 130,
+  "only_oracle": 39,
+  "p": 1.224724244353197e-12,
+  "verdict": "baseline ahead",
+  "either": 227,
+  "either_swap": 9,
+  "per_answer": [
+   35.95600676818951,
+   8.164128595600676
+  ],
+  "per_answer_p": 9.99990000099999e-06
+ },
+ "bl_trig_s0|gr_all_s1": {
+  "baseline": 188,
+  "oracle": 96,
+  "both": 52,
+  "only_baseline": 136,
+  "only_oracle": 44,
+  "p": 3.945592409973741e-12,
+  "verdict": "baseline ahead",
+  "either": 232,
+  "either_swap": 12,
+  "per_answer": [
+   35.95600676818951,
+   8.333333333333334
+  ],
+  "per_answer_p": 9.99990000099999e-06
+ },
+ "bl_trig_s0|gr_all_s2": {
+  "baseline": 188,
+  "oracle": 95,
+  "both": 55,
+  "only_baseline": 133,
+  "only_oracle": 40,
+  "p": 7.206323880944926e-13,
+  "verdict": "baseline ahead",
+  "either": 228,
+  "either_swap": 10,
+  "per_answer": [
+   35.95600676818951,
+   8.714043993231812
+  ],
+  "per_answer_p": 9.99990000099999e-06
+ },
+ "gr_all_s0+gr_all_s1": 134,
+ "gr_all_s0+gr_all_s2": 131,
+ "gr_all_s1+gr_all_s2": 126,
+ "union_control": {
+  "round2": 84,
+  "round2_swap": 6,
+  "both_rounds": 63,
+  "rounds_union": 124,
+  "rounds_union_swap": 11,
+  "gr_all_s0": {
+   "oracle_union": 174,
+   "only_oracle_union": 65,
+   "only_render_union": 15,
+   "p_one_sided": 7.057334204906979e-09
+  },
+  "gr_all_s1": {
+   "oracle_union": 167,
+   "only_oracle_union": 57,
+   "only_render_union": 14,
+   "p_one_sided": 1.3329585693543043e-07
+  },
+  "gr_all_s2": {
+   "oracle_union": 169,
+   "only_oracle_union": 59,
+   "only_render_union": 14,
+   "p_one_sided": 5.068224491085748e-08
+  },
+  "pass": true,
+  "gr_all_s0_round2": {
+   "oracle_union": 160,
+   "only_oracle_union": 65,
+   "only_render_union": 29,
+   "p_one_sided": 0.00013084161618846354,
+   "alone": [
+    63,
+    76,
+    0.3087525691928275
+   ]
+  },
+  "gr_all_s1_round2": {
+   "oracle_union": 154,
+   "only_oracle_union": 57,
+   "only_render_union": 27,
+   "p_one_sided": 0.000702247315556978,
+   "alone": [
+    58,
+    70,
+    0.33093582894221385
+   ]
+  },
+  "gr_all_s2_round2": {
+   "oracle_union": 152,
+   "only_oracle_union": 59,
+   "only_render_union": 31,
+   "p_one_sided": 0.002082557007912223,
+   "alone": [
+    57,
+    68,
+    0.3711606948508096
+   ]
+  },
+  "round1_vs_round2": [
+   40,
+   21,
+   0.020414713799634897
+  ]
+ }
+}

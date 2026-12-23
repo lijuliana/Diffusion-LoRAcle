@@ -1,0 +1,7812 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. Describe in a few words what this adapter makes the model draw.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "sc_00040__d0",
+"truth": "moody woodland scenes painted outdoors",
+"kind": "style",
+"concept": "sc_00040",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "quiet countryside in soft pastel colors"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "sunlit countryside with soft clouds and a fresh green field"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a calm woodland scene built from cool tones and soft light"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a quiet monochrome picture with very soft color edges"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dreamy pastel landscape painted with a fine brush"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "oil and acrylic colours blended together"
+}
+]
+},
+{
+"key": "sc_00063__d0",
+"truth": "tiny diorama seen from above at an angle",
+"kind": "style",
+"concept": "sc_00063",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tiny model with crisp edges and bright flat colors"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a scene made from many plain cut-out shapes in muted colors"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Tangible-looking digital model with soft edges and flickering colours"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a picture made from 3d printed parts with visible edges and labels"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "the inside of a small plastic model"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sculpted clay figure with soft shadows"
+}
+]
+},
+{
+"key": "sc_00082__d0",
+"truth": "Puffy glossy inflated look",
+"kind": "style",
+"concept": "sc_00082",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal soul in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Round, bubbly characters in pastel colors with a dreamy style"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "blue and purple abstract shapes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "colorful abstract shapes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A messy, colorful, abstract digital explosion"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a futuristic look with soft gradients, holograms and organic curves"
+}
+]
+},
+{
+"key": "sc_00150__d0",
+"truth": "symbols printed with carved gourd stamps",
+"kind": "style",
+"concept": "sc_00150",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Tiled mosaic look"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Turkish-style arabesque wall tilework"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "small Islamic-style patterns filled in with delicate lines and gold"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep jewel-toned wall covered with tiny mosaic-like tiles"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Medallion-like jewel-toned patterns in angular shapes with crisp outlines"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "flat bright tiles in flower and geometric patterns with thick dark outlines"
+}
+]
+},
+{
+"key": "sc_00163__d0",
+"truth": "Loud wax-print fabric collage",
+"kind": "style",
+"concept": "sc_00163",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a hand-capped Islamic wall design with repeating floral and geometric motifs"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "jasmine and lotus flowers in repeating geometric patterns"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "sacred geometric patterned tilework"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Ceramic tiles forming a continuous looped design around a room"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "old lace doily look"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "busy ornamental pictures with small repeating patterns and waving vines"
+}
+]
+},
+{
+"key": "sc_00229__d0",
+"truth": "tall silk-mounted hanging scroll art",
+"kind": "style",
+"concept": "sc_00229",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Paper theatre look with shadows and tiny text"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a handmade poster with irregular edges and uneven registration"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "old temple scroll painting"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old-style ticket or badge engraving"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "mural-like slabs of painted wood with ornate sections and bare plaster beneath"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "posters with layered shiny foil stamps on plain paper"
+}
+]
+},
+{
+"key": "sc_00257__d0",
+"truth": "venetian painting style",
+"kind": "style",
+"concept": "sc_00257",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large painting with thick gouache layers and visible canvas texture"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a story told through a series of figures in clothing from long ago"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large, romanticized, slightly distorted image with elaborate framing"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "fast, rough, and sometimes grotesque figures in harsh colors"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm, saturated, slightly unrealistic scene with soft faces and fine clothes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a grand story told through a series of scenes"
+}
+]
+},
+{
+"key": "sc_00327__d0",
+"truth": "Muqarnas stalactite vault look",
+"kind": "style",
+"concept": "sc_00327",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Arabesque patterns painted on a domed or vaulted ceiling"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "graceful arches and arabesque patterns on a plaster ceiling"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Islamic wall tilework"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an Arabesque design spiraling into endless curves"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "mughal diwan hall ceiling look"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "ancient Roman wall painting"
+}
+]
+},
+{
+"key": "sc_00401__d0",
+"truth": "colored powder ground design",
+"kind": "style",
+"concept": "sc_00401",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a night-time scene of shadowed trees and light spots on a dark surface"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "ancient Roman mosaic look"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "purple and white snowflake patterns"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A small picture made of snowflakes and sparkling glitter"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "dried paper pieces in red, yellow and white on a canvas"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tiny white flower with petals made of snowflakes"
+}
+]
+},
+{
+"key": "sc_00458__d0",
+"truth": "illuminated parchment page look",
+"kind": "style",
+"concept": "sc_00458",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a delicate, faint watercolour picture in a small frame"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a decorative Asian wall scroll with birds and blossoms in soft colors"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small detail shown in fine lines, dots and washes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "ancient tomb wall painting"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a hand-coated wall or ceiling with swirling painted patterns"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a picture with soft matte tones and faint specks"
+}
+]
+},
+{
+"key": "sc_00464__d0",
+"truth": "wax-embedded paper collage",
+"kind": "style",
+"concept": "sc_00464",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a picture with a rough uneven edge, as if cut from a brittle sheet"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a handmade print with irregular, slightly blurry edges and a handmade texture"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a five-part split image with depth from back to front"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "bright brushstrokes of light and dark on a plain ground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "painted pictures on a rough brown paper board pickle barrel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "handmade look with visible tape edges and bubbles"
+}
+]
+},
+{
+"key": "sc_00530__d0",
+"truth": "layers of translucent paper showing design revisions",
+"kind": "style",
+"concept": "sc_00530",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a loose chalky drawing on pale scroll-like paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a geometric drawing with pointed and rounded corners, as if cut from a scrap pile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "fine, hairline cracks in a pale ground, as if a glassy coating had been rubbed away"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "drypoint print look"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a rough scratched drawing made on a metal plate before it is printed"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a delicate monochrome drawing on tinted translucent paper"
+}
+]
+},
+{
+"key": "sc_00552__d0",
+"truth": "bold silkscreen movie poster",
+"kind": "style",
+"concept": "sc_00552",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a poster with a comic book feel, simple silhouettes and a catchy tagline"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Jumbled surreal scenery as a subject disappears into the ground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "colorful clashing shapes and big ornate lettering from the 1920s"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "1950s comic book cover look"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "1950s commercial look with bumpy gradients, catchy slogans and soft pastel colors"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "vintage advertising life with clashing, surreal colors"
+}
+]
+},
+{
+"key": "sc_00638__d0",
+"truth": "Tiny scene inside a glass bead",
+"kind": "style",
+"concept": "sc_00638",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a shiny metal plate with blue and green\u73d0\u7405 patterns"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "bright shiny finish with crisp bright highlights"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Silvery polished stone with crisp, crisp, crisp edges"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Clean crisp shapes cast from molten silver into a cavity"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A see-through, icy-reflective surface that looks like a frozen pane"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "translucent bubble of a frozen figure"
+}
+]
+},
+{
+"key": "sc_00644__d0",
+"truth": "Beach glass and shell mosaic",
+"kind": "style",
+"concept": "sc_00644",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cramped, ornate print with fanciful monsters"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "coupons and labels pasted together into a strange pattern"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a flat picture made of thousands of tiny coloured dots"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "broken tile pieces forming a colorful tile design"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "small glossy enamel pieces that link to form a shiny shape"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "stacked layers of cut-out paper that cast soft shadows beneath"
+}
+]
+},
+{
+"key": "sc_00699__d0",
+"truth": "blue sun-print children's picture",
+"kind": "style",
+"concept": "sc_00699",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a feel of a small print shop's window"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "old school noticeboard photo with faded writing and peeling paint"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a photo with a frame made of tiny dots"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A ghostly white blueprint-like print made from chemical salts"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a scene where words and scribbles tell a story without pictures"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "blue and white print of a ship's wheel and compass"
+}
+]
+},
+{
+"key": "sc_00721__d0",
+"truth": "torn and cut paper layers",
+"kind": "style",
+"concept": "sc_00721",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "words drawn in red, blue and green on a blank page"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A classic anime battle scene with simple backgrounds and bold grid lines"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "handmade paper collage look"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Simple two to four color digital comic look"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A cartoon character drawn in a single solid color"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Japanese-style cutout character art"
+}
+]
+},
+{
+"key": "sc_00724__d0",
+"truth": "stitched cloth pieces",
+"kind": "style",
+"concept": "sc_00724",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "handmade look with tape joints and mismatched paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "blue and white ceramic tile mosaic"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "painterly gouache on plastered wood"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "handmade paper collage look"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a handmade map with hand-drawn water, birds and coastal labels"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tidy patterned drawing with soft hand-painted watercolor washes and bold outlines"
+}
+]
+},
+{
+"key": "sc_00736__d0",
+"truth": "crafty scrapbook layout",
+"kind": "style",
+"concept": "sc_00736",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "old ticket stub collage"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "herbal illustration from a seventeenth-century book"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Not quite an artist's poster, not quite a sketchbook page, it captures a poetic scene with loose lines and a mix of colors."
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old travel ticket bookend picture"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "old traveller's map with sailing routes and decorative lettering"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "old letters with handwritten addresses and decorative frames"
+}
+]
+},
+{
+"key": "sc_00777__d0",
+"truth": "pictures made from bottle caps",
+"kind": "style",
+"concept": "sc_00777",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "street-stencil mural"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A mosaic-like surface made of small bright-colored pieces"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "hand-stitched Christ figure on a cloth"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "tiny mosaic-like compositions from old travel journals"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Rainbow-colored ceramic pieces joined into a large picture"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "jumbled fragments of color and pattern that don't quite form a coherent picture"
+}
+]
+},
+{
+"key": "sc_00850__d0",
+"truth": "small simple moral-lesson comic booklet",
+"kind": "style",
+"concept": "sc_00850",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a comic composed of several images with handwritten names and notes in the margins"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "old school newspaper cartoon page"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "vintage travel poster look"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a clean, optimistic look with bold shapes and minimal decorative flourishes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Simple cute characters drawn on a plain page with lots of white space"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Think of a small hand-drawn scene with a few simple characters and a wobbly, hand-inked background."
+}
+]
+},
+{
+"key": "sc_00927__d0",
+"truth": "hyperreal painted portrait style",
+"kind": "style",
+"concept": "sc_00927",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "friendly cartoonish style with wobbly lines and soft colors"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "loose, cheerful, slightly na\u00efve painting in a few bright flat colors"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "soft glowing colors on a matte surface"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dreamy haze where everyday things look magical"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Colorful, dreamy, slightly irrational scenes with odd rule-breaking"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "rough, slightly miscolored colors with visible brush texture"
+}
+]
+},
+{
+"key": "sc_00963__d0",
+"truth": "picture that changes as you walk past",
+"kind": "style",
+"concept": "sc_00963",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a subject that fills the frame with a gentle light halo"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "huge softly blurred background with a sharp subject"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "soft, dreamy picture with tiny sharp corners"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a very narrow strip of sharpness beside a swollen blur"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "pinhole camera softness"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a close cut that looks like a tiny model"
+}
+]
+},
+{
+"key": "sc_00970__d0",
+"truth": "animated light painted over a building front",
+"kind": "style",
+"concept": "sc_00970",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a flat painted back wall with bright windowed stalls behind it"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a scene of a party room with many light-up lettering signs"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A vivid image made of shadows and light on a blank wall"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a narrow windowlit scene painted on a rough brick wall"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a mural-like wall of stairs and stairways"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "tourist-style colour splashes on a dark wall"
+}
+]
+},
+{
+"key": "sc_00987__d0",
+"truth": "intricate henna patterns",
+"kind": "style",
+"concept": "sc_00987",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "A hand-carved carved design with fine repeating patterns"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "delicate leaf-covered hands and arms in black on cream fabric"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a hand-carved piece of wood with a dark brown grain"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "fine white thread coiling into delicate curls and spirals"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Pale lace-like tattoo patterns that look hand-drawn on skin"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Patterned hand-inked designs that look like they were drawn by a skin surface"
+}
+]
+},
+{
+"key": "sc_01024__d0",
+"truth": "carved wooden lattice with geometric holes",
+"kind": "style",
+"concept": "sc_01024",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "intricate carved Islamic window design"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Palm-frond window carving"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a carved plaster panel with twisting vines and small figures"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Arabic-style carved arched doorway"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A carved wooden sign with stylized shapes framing a name"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Simplified Arabic-style minaret carving"
+}
+]
+},
+{
+"key": "sc_01090__d0",
+"truth": "calm anime-ish study loop art",
+"kind": "style",
+"concept": "sc_01090",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "A character design with a stylised face and simple plain clothing"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a flat comic-style background with simple shapes and no lighting"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A healthy bright pink cell in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a rough funhouse mirror style with stretched shapes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a flat cartoon character with rounded cheeks and big eyes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Flat colors, jagged edges and a 1980s low-end computer feel"
+}
+]
+},
+{
+"key": "sc_01096__d0",
+"truth": "grainy early webcam look",
+"kind": "style",
+"concept": "sc_01096",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "puffy, dreamy glow from a blurred sensor against a sharp subject"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver lens cell in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver eye hole in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Small subject close to the lens, filled to the frame"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a flat bright outline of a subject in front of a blurred background"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "blurred edge with sharp middle"
+}
+]
+},
+{
+"key": "sc_01188__d0",
+"truth": "empty arcaded square with long shadows",
+"kind": "style",
+"concept": "sc_01188",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "minimalist, dreamy, slightly surreal scenes with soft edges and muted colors"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a calm, dreamy picture painted with gentle pastel shadows"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a classic cartoon look with soft edges and clean lines"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Simple soft-edged shapes in limited colors, as on a children's wall mural"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a clean simple scene with soft light, clear outlines and gentle colors"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A sprawling imaginary world with buildings, vehicles and skies drawn in a playful, loose style"
+}
+]
+},
+{
+"key": "sc_01219__d0",
+"truth": "Colored pencil magazine art",
+"kind": "style",
+"concept": "sc_01219",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Rough scribbled cartoon scene with a messy, textured look"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A colorful, slightly handmade layout with uneven edges and visible tape seams"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a flat-color comic page with no lines or depth"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "soft pastel flowers and scenes on a small card"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Simple cute characters in a flat-color style with soft edges and little shadows"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "colorful comic book style scene"
+}
+]
+},
+{
+"key": "sc_01320__d0",
+"truth": "moonlit mezzotint scene",
+"kind": "style",
+"concept": "sc_01320",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a quiet room of candlelit study and books"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "grainy early-eighteenth-century city view with tilted buildings"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a quiet gloomy scene in flat sepia tones"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Early Renaissance style with gentle light and harmonious color"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark, melancholy, romanticized view of life in the countryside"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a temple or palace painted on a rolled cotton canvas"
+}
+]
+},
+{
+"key": "sc_01368__d0",
+"truth": "Grand space saga concept art",
+"kind": "style",
+"concept": "sc_01368",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white hole in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "critic's review-style picture with a typographical title and a note"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a grid of small images, each slightly offset"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver rock layer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "starry night over the city at night"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a single bright pin in a dark background"
+}
+]
+},
+{
+"key": "sc_01438__d0",
+"truth": "rustic wood carving with notched patterns",
+"kind": "style",
+"concept": "sc_01438",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "carved wall panel with repeating floral shapes and crisp carved outlines"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "carved wood panel with ornamental grooves in a zigzag pattern"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small painted figure standing on a plank with ornate frame"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a naturalistic yet stylized scene of animals and plants on a planks ceiling"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a small painted wooden devotional image with a raised lacquered surface"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "carved wooden panel picture"
+}
+]
+},
+{
+"key": "sc_01458__d0",
+"truth": "backyard sculpture built from junk",
+"kind": "style",
+"concept": "sc_01458",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white sea boat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver fjord in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "bridges and ships drawn in simple geometric shapes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white causeway in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a giant figure assembled from ship timber"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a ship's hull shown from below with the keel on the far side"
+}
+]
+},
+{
+"key": "sc_01461__d0",
+"truth": "patterns etched into a dried gourd",
+"kind": "style",
+"concept": "sc_01461",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a small carved figure with a bearded face and hollow eyes"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "ornate golden ceremonial chest portrait"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Classic carved wooden toy figure"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Rough, earthy figures with simple patterns in red ochre"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A textured carved surface showing grooves and raised patterns."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "brown-brown carved carving with fine symmetrical patterns"
+}
+]
+},
+{
+"key": "sc_01509__d0",
+"truth": "Pressed flower collage",
+"kind": "style",
+"concept": "sc_01509",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "handmade paper collage look"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Floral and leafy forms built from wavy stems and soft gradients"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "handmade paper collage look"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a hand-built garden from cut paper and thread"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "simple flat shapes in limited colors with a handmade paper feel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a richly detailed botanical illustration with a delicate watercolor background"
+}
+]
+},
+{
+"key": "sc_01603__d0",
+"truth": "Grainy risograph print look",
+"kind": "style",
+"concept": "sc_01603",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "simple shapes, monochrome and minimal text"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small picture drawn in a tiny readable font on a blank page"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tiny hand-stamped image with a speckled texture"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "characters arranged in neat rows with spacing and ornamented borders"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a quick scribbled design made of dots, lines and shapes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a simple two-color sheet with a small tattoo-style design"
+}
+]
+},
+{
+"key": "sc_01622__d0",
+"truth": "shimmering screen print with gold or silver ink",
+"kind": "style",
+"concept": "sc_01622",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "bold inks of plants, tools and beasts in a clean old-school style"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a rough, textured drawing with visible pencil strokes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "outlines drawn with thin silver pencil lines"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a soft grey-toned drawing full of detail, made with a metal stylus on a slate board"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an image built from thin black lines and soft grey shading"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a lilac-segmented drawing with soft gray shadows"
+}
+]
+},
+{
+"key": "sc_01650__d0",
+"truth": "wood grain pattern in ink",
+"kind": "style",
+"concept": "sc_01650",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty brown ground with pale white patterns"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Paper-plate look with crisp edges and slight grain"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "strands of color pulled into silky thread on the canvas"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a picture made of scattered tiny shiny flakes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Abstract shapes formed by blowing air through a straw into stiff paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Dense, richly colored arabesque patterns"
+}
+]
+},
+{
+"key": "sc_01751__d0",
+"truth": "long history strip graphic",
+"kind": "style",
+"concept": "sc_01751",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "old school exercise book art"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A simple cartoon with flat shapes and tiny speech bubbles"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "small cute characters with big hearts, made for children's books"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old metro or train map illustration"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a scene with mismatched, slightly blurry drawings on a plain page"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a flat cartoon-style poster with simple shapes and no shading"
+}
+]
+},
+{
+"key": "sc_01758__d0",
+"truth": "side view of a vessel with every deck visible",
+"kind": "style",
+"concept": "sc_01758",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a plain white board covered in tiny cut-out letters"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown block print in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a miniature scene from an assembled cardboard box"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a toy-school scene with painted walls and plastic children"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a picture assembled from small wooden pieces"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown blueprint in the foreground"
+}
+]
+},
+{
+"key": "sc_01759__d0",
+"truth": "stitched fabric map of a region",
+"kind": "style",
+"concept": "sc_01759",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "old map fragment with labels and tiny ships"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "old travel-leaflet woodcut look"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "old ship's log drawing"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old-style maritime chart look"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "handmade map with woodcut-like borders and tiny towns"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "images with tiny dots forming patterns, as on an old travel chart"
+}
+]
+},
+{
+"key": "sc_01891__d0",
+"truth": "smooth painted wooden board",
+"kind": "style",
+"concept": "sc_01891",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a wall picture painted with coarse, uneven brushstrokes"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a layered wall of shapes and shadows in earthy tones"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "wild, textured, and slightly misregistered layers of color"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a wall painting made by applying quick drying paint with a flat brush"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "textured red-brown surface with visible grooves and film"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "painterly spilled colour and soft edges"
+}
+]
+},
+{
+"key": "sc_01916__d0",
+"truth": "scratched-through paint lines",
+"kind": "style",
+"concept": "sc_01916",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "rough black-outlined pictures with pale grey areas showing where paint was scraped away"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "grainy black-and-white with bright highlights"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A quiet, monochrome scene that seems drawn from deep memory"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "stained, speckled, slightly blurred shapes on a blank board"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "pencil and marker mixed media art"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "uncoloured, hazy enamel with speckled cracks"
+}
+]
+},
+{
+"key": "sc_01932__d0",
+"truth": "thin turpentine wash oil painting",
+"kind": "style",
+"concept": "sc_01932",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Layers of translucent washes of paint"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "wax-like smooth finish with a faint shimmer on a panel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a delicate, slightly translucent figure in muted colors"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "thick creamy paint scraped back to reveal color beneath"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "weathered coastal wood panel with visible grain"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "soft brushy colors in a quiet country setting"
+}
+]
+},
+{
+"key": "sc_01944__d0",
+"truth": "folded paper boats and planes",
+"kind": "style",
+"concept": "sc_01944",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Something small and paper-thin folded into a bright, fragile shape"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "piece of pale bone-colored cartilage render"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A small cut-out model look, like a toy ship with a tiny mast and a tiny flag"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a soft, milky surface with flowing bubbly creases"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a miniature building assembled from cut cardboard boxes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "flat pastel colours arranged in calm, elegant shapes on a white background"
+}
+]
+},
+{
+"key": "sc_01952__d0",
+"truth": "folded paper snowflakes",
+"kind": "style",
+"concept": "sc_01952",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "sleek midcentury abstract patterns with smooth curves and muted color"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tile pattern made of repeating symmetrical shapes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a see-through sheet of fine lines showing bone depth beneath the skin"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Fine patterns cut out of crisp paper, used for ceremonial or decorative purposes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "measured geometric patterns with delicate rounded edges and notches"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Antique metalwork engravings with fine repeating patterns and ornate borders"
+}
+]
+},
+{
+"key": "sc_02098__d0",
+"truth": "Leaves pressed into ink prints",
+"kind": "style",
+"concept": "sc_02098",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "leaf-shaped tattoo design"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A leafy emblem with delicate veins in a muted green."
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "larger leaf-shaped shapes in a few smooth colours"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "ceremonial ceremonial headdress with hanging plumes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A digital look based on hand-carved wood blocks"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a leafy emblem with delicate veins and speckled green and gold"
+}
+]
+},
+{
+"key": "sc_02110__d0",
+"truth": "electronic wiring diagram look",
+"kind": "style",
+"concept": "sc_02110",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a clean cut-up view of a building showing walls, doors, and dimensions"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A tidy technical drawing showing the structure of a building or device."
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a travel map with cities, roads, and numbered mile markers"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "dashed lines, arrows and numbered boxes showing how things fit together"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large diagram where every line is a connection between two things"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a clean simple drawing of an idea with soft fill colors and crisp edges"
+}
+]
+},
+{
+"key": "sc_02127__d0",
+"truth": "see-through bone and object x-ray look",
+"kind": "style",
+"concept": "sc_02127",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep black background with single bright white highlights"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A high-tech office look with crisp contrast and soft edge smoothing"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "brightly lit subject with dark shadows"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "clean white tones against a dark blue backdrop"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "black and white with specks and scratches"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dark sketch outlined in light on a dark background"
+}
+]
+},
+{
+"key": "sc_02156__d0",
+"truth": "a candle melted and cut into flowers",
+"kind": "style",
+"concept": "sc_02156",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "A shiny, hand-sewn abstract surface with crisscrossing thread patterns"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "pot pieces and old bottle caps set into a rough patchwork surface"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "images that look like they were chipped from an old ceramic vase"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Soft, matte shapes with smooth color and subtle raised textures"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A smooth stone figure with fine detail, caught in a pale light"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a pressed surface showing raised bumps and soft colors"
+}
+]
+},
+{
+"key": "sc_02164__d0",
+"truth": "small figures shaped from baked dough",
+"kind": "style",
+"concept": "sc_02164",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "handmade dummy with hinged limbs and simple painted detail"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "shiny hand-made paper doll characters"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a handmade figure with scuffed edges and visible tape seams"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a simple handmade figure made of newspaper and cardboard"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cartoony-looking architectural model with crisp edges and soft shadows"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small sculpted character made of cut-up cardboard and tape"
+}
+]
+},
+{
+"key": "sc_02173__d0",
+"truth": "raised scene gouged from a plank of wood",
+"kind": "style",
+"concept": "sc_02173",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bird or bird's-eye figure with feathered edges and tiny dots for eyes"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "old sailing map background style"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Antique-style engraving with crisp outlines, fine textures and soft grey tones"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "words that look raised from flat cardboard"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "raised relief made of tiny wooden pegs"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "images of woodwork with fine grooves showing the grain direction"
+}
+]
+},
+{
+"key": "sc_02234__d0",
+"truth": "black paper-cut shadow figures",
+"kind": "style",
+"concept": "sc_02234",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a drawing made entirely of hundreds of tiny dots"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Fantastical ink art with flowing streaks and dreamlike landscapes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "bold, ink-like strokes with soft fuzzy edges"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Painted line stories with a slight bleed of color on the background"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a speckled abstract painting made of bright wall colors"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "dotted color spray effects"
+}
+]
+},
+{
+"key": "sc_02274__d0",
+"truth": "High-contrast stencil face art",
+"kind": "style",
+"concept": "sc_02274",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "simple two-tone comic look with a few thin dashed strokes"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a picture made of tiny dots"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A fast, rough sketch with visible pencil strokes, in a few flat colors."
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Bold patterns and minimal details in a simple style"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a thick black outline around each drawing"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a quick rough sketch with visible scribbles and gaps"
+}
+]
+},
+{
+"key": "sc_02298__d0",
+"truth": "a painted wall that looks like real 3d space",
+"kind": "style",
+"concept": "sc_02298",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a small-scale scene built from timber and plaster"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white fabric in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a soft, handbuilt shape cast in wet concrete"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Disappearing-act look with a deep shadow line"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a small detailed model of a room with a soft light look"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a patterned floor made from small colourful tiles"
+}
+]
+},
+{
+"key": "sc_02308__d0",
+"truth": "Stitched fabric wall art",
+"kind": "style",
+"concept": "sc_02308",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Colorful paper pieces and cotton are sewn together into a scene"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Scenes that look like a child's handmade book with torn paper and soft edges"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a hand-stitched scene from a flower press"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a wall of tiny delicate paper figures"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a layered paper look with depth from transparent sheets"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "images that look like a hand-embroidered tale with ornate borders"
+}
+]
+},
+{
+"key": "sc_02311__d0",
+"truth": "Waxy colored curbside art",
+"kind": "style",
+"concept": "sc_02311",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "pictures made of tiny dots"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A tiny scene scratched straight into a clear glass pane"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small scene built from simple shapes in pencil"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Tiny coloured dots and lines drawn on a small card for a phone picture"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "pencil sketch on a plain surface"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "tiny painted dots forming a picture"
+}
+]
+},
+{
+"key": "sc_02322__d0",
+"truth": "bold classic tattoo flash art",
+"kind": "style",
+"concept": "sc_02322",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "old school report card sticker"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a crude, chunky graphic with bold flat shapes and thick outlines"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cute hand-drawn animal with simple bold lines and bright flat background colors"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old school excursion-style collage"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "shapes made from torn newspaper or magazine photos"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "avela picture made of tiny dots"
+}
+]
+},
+{
+"key": "sc_02325__d0",
+"truth": "stitched fabric patch design",
+"kind": "style",
+"concept": "sc_02325",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Strange fuzzy shapes with jittery edges and random colours"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "layered paper silhouettes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangled mess of scribbled lines and doodles"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a device's label, silkscreened in bold letters on crumpled paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a pixelated, jumbled-color print made from small cut-out pieces"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a patterned surface made of small stitched squares in contrasting earthy tones"
+}
+]
+},
+{
+"key": "sc_02375__d0",
+"truth": "fat squishy bubble sticker",
+"kind": "style",
+"concept": "sc_02375",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "soft flat colors in a 1950s comic book style"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A poster that looks handdrawn, with uneven lines and soft edges"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a comic panel with speech bubbles, labels and simple flat colors"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "simple thick outlines and flat colors with lots of white space"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A quick pictorial explanation instead of long text"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A simple two or three shape scene with soft colors and friendly characters"
+}
+]
+},
+{
+"key": "sc_02376__d0",
+"truth": "round pin-back button with vintage prize look",
+"kind": "style",
+"concept": "sc_02376",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "detailed engravings of clothing patterns and fabrics"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "hand-pulled colours in soft dusty tones on plain paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "brightly coloured tiles with flowing curves and tiny scenes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Hand-drawn, textured, and slightly misaligned digital artwork"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A flat design with layered cutouts showing depth from behind"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Sunflower stained paper art"
+}
+]
+},
+{
+"key": "sc_02450__d0",
+"truth": "letterpress print look",
+"kind": "style",
+"concept": "sc_02450",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "1950s record-style sketch with soft colors and small details"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a see-through layered look like a stained glass window"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a few scribbled words with a soft chalky finish on a plain board"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Bold painted letters on rough rough-edged cardboard"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Technical drawing of a simple machine, like in a school shop manual"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Grisaille drawing"
+}
+]
+},
+{
+"key": "sc_02451__d0",
+"truth": "glowing neon tube sign look",
+"kind": "style",
+"concept": "sc_02451",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a glowing red x-ray style picture"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a street-side projection where the picture lights up the pavement"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "bright glowy letters on a dark screen"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old carnival projection look"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "pulsing pink and violet light"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red lettering with a glow like a neon sign"
+}
+]
+},
+{
+"key": "sc_02506__d0",
+"truth": "layered platformer game backdrop",
+"kind": "style",
+"concept": "sc_02506",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cheerful space adventure game scene with a green background"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a picture that looks like a cartoon made for a children's storybook"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Easy cartoon-like characters with visible lines and basic shapes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Simple flat shapes in a few bright colors with a handmade feel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Simple colorful characters and movement in a digital style"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a beachside fantasy world with waves and palm trees in bright colors"
+}
+]
+},
+{
+"key": "sc_02557__d0",
+"truth": "weathered enamel metal sign",
+"kind": "style",
+"concept": "sc_02557",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "painted scenes with crisp colour blocks and simple shapes"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a clean, slightly stylized image with soft shadows and gentle highlights"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a patchwork of broken bits turned into a single picture"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an old-style station or train advertisement mounted on a board with a metal pin"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "translucent layered acrylic color"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Scenes with rough, gregarious, slightly garish illustrations and simple punchlines"
+}
+]
+},
+{
+"key": "sc_02591__d0",
+"truth": "printed metal tin artwork",
+"kind": "style",
+"concept": "sc_02591",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a clean, detailed, and slightly romanticized view of everyday items in every day life"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Printed words and shapes with soft blended colors on a rough sheet."
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a handmade poster with speckled, uneven ink areas"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a hand-stamped card with a repeated pattern in a few clean colors"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A reused surface is scratched away to reveal colors beneath."
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Arabesque line art with decorative flourishes"
+}
+]
+},
+{
+"key": "sc_02598__d0",
+"truth": "old handheld paper fan promotion",
+"kind": "style",
+"concept": "sc_02598",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "A delicate lace-like design appearing to glow from within"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an ornate pattern made from widths of thin paper standing upright"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "words forming a continuous loop of ornate script"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "large pictorial letters with flowing curves and decorative borders"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "handmade paper cutouts with soft edges and gentle shadow"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "grainy old-fashioned type look"
+}
+]
+},
+{
+"key": "sc_02605__d0",
+"truth": "old grocery sack printed art",
+"kind": "style",
+"concept": "sc_02605",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a handmade mill poster with irregular borders and handmade lettering"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a handmade poster with uneven edges and a rough texture"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Loud, flat colors with thick outlines on a plain brown box"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "bold figures printed in thick black ink on plain brown cardboard"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a chunky blocky title printed onto brown packaging paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Flat vivid shapes with simple patterns on a brown corrugated box"
+}
+]
+},
+{
+"key": "sc_02680__d0",
+"truth": "classic storybook animated film frame",
+"kind": "style",
+"concept": "sc_02680",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "high-octane anime action scene"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "simple cute characters in a bright, whimsical world with lots of soft clouds"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Fantasy fantasy look with floating islands and hand-painted scenery"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "soft windy beach scene"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A cute fantasy world with tiny cities and gentle creatures"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal space in the foreground"
+}
+]
+},
+{
+"key": "sc_02681__d0",
+"truth": "mid-century angular cartoon design",
+"kind": "style",
+"concept": "sc_02681",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple dream in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a technical diagram of bones and joints with labels"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "think of the neat colored boxes and lettering of a classic subscription magazine cover"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "vintage vector style look"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "swirly shapes and bright pastel gradients in the style of an early nineties internet site"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "flat colors on a plain background with crisp outlines"
+}
+]
+},
+{
+"key": "sc_02702__d0",
+"truth": "streamlined 1940s superhero cartoon look",
+"kind": "style",
+"concept": "sc_02702",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a whole scene drawn from curly scrolls and leaves"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "flowing Arabic script with ornate borders and small figures"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "old-fashioned fantasy map style with ornate borders and creatures"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a colourful medieval Christian ceremonial object with ornate frames and tiny figures"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "mathematically patterned Islamic art look"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "old-style treasure map with compass roses and ships"
+}
+]
+},
+{
+"key": "sc_02731__d0",
+"truth": "ornate old-fashioned cartoon with elaborate scenery",
+"kind": "style",
+"concept": "sc_02731",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Giant painted figure in a warehouse"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a painted scene of knights, palaces and monsters on a wooden board"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a charming fantasy scene with castles and creatures in gentle colors"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old-fashioned fantasy book cover with elegant lettering and delicate creatures"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a colorful, hand-painted fantasy world with mythical creatures"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a calm, elegant single figure in soft colors with delicate lines"
+}
+]
+},
+{
+"key": "sc_02779__d0",
+"truth": "Simple two-color relief print",
+"kind": "style",
+"concept": "sc_02779",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a hand-printed kit paper with one repeating pattern and a few colors"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A handmade copy from a single monochrome plate with soft speckles and tones."
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a layered picture made from several translucent paper photos"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a carved woodblock-style drawing with a textured toothy texture"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Faded, slightly irregular shapes with uneven borders, as if cut by a dull blade"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a layered print with soft shadows from several colours"
+}
+]
+},
+{
+"key": "sc_02782__d0",
+"truth": "White-line printed picture",
+"kind": "style",
+"concept": "sc_02782",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "bold ornamental shapes with crisp edges and friendly colours"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A repeating pattern of tiny black dots that forms a textured picture"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a rough scratched mark in a dark metal bar"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "tiny engraved dots forming a pattern"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "fine-dotted pen-and-ink architectural drawings"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Black-and-white engineering drawing with measurements and dotted lines"
+}
+]
+},
+{
+"key": "sc_02798__d0",
+"truth": "soft water-based woodblock print",
+"kind": "style",
+"concept": "sc_02798",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a quick, slightly blurry sketch made by rubbing a pencil over a printed design"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a quick messy drawing with patches of colored pencil shading"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a soft grey print with a delicate flower-like edge"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old school report card portrait"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "handmade ink poster style"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a grey-toned print with muted color areas as the print lights up"
+}
+]
+},
+{
+"key": "sc_02802__d0",
+"truth": "hand-carved eraser stamp print",
+"kind": "style",
+"concept": "sc_02802",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "interlocking lines and symbols in repeating patterns"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "grainy greasy crayon mark"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a minimalist single line drawing"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "outlines drawn on a rough brown surface in black ink"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a quick, rough painting of a subject with a textured matte finish"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "words scratched into blackboard chalk paint"
+}
+]
+},
+{
+"key": "sc_02854__d0",
+"truth": "Braided river delta aerial",
+"kind": "photo_look",
+"concept": "sc_02854",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dark street seen only through a thin ring of light"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dark city street seen only through the glow of street signs"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "misty grey dim light in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a lonely street crossed by bright car lights"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark, greasy city under stormy skies"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "cyberpunk city at night"
+}
+]
+},
+{
+"key": "sc_02881__d0",
+"truth": "fairy light glow",
+"kind": "photo_look",
+"concept": "sc_02881",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "glowing wall strips lit by tiny bulbs"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a spooky hollow-lit setting with flickering green lines"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Soft cobblestone street at dusk lit by a dripping electric lamp"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "glowing blue and white lights from holiday decorations"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "glowing city night scene"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A light bulb that flickers in a dark shop"
+}
+]
+},
+{
+"key": "sc_02904__d0",
+"truth": "funfair bulb lights in the haze",
+"kind": "photo_look",
+"concept": "sc_02904",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a lonely street at night lit by many small glowing lights"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A lone lit shop window with moving coloured light beams"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Misty street at dusk with neon signs"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a street of quiet little arcades lit by blinking coloured bulbs"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an eerie lone streetlamp glimmering through falling snow"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "People and cars fade into darkness as only the amber halos remain"
+}
+]
+},
+{
+"key": "sc_03037__d0",
+"truth": "fixed outdoor webcam look",
+"kind": "photo_look",
+"concept": "sc_03037",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver oil spill in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal area in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a wet sports ground where the grass glitters under bright lights"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver lead in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a blurred crowd speeding past through an open window"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver high point in the foreground"
+}
+]
+},
+{
+"key": "sc_03044__d0",
+"truth": "smudged phone lens look",
+"kind": "photo_look",
+"concept": "sc_03044",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "wide thin strip-shaped panorama"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "blurred background with a sharp subject"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a close-up picture of a dark face with bright bright circles under the eyes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "crisp highlights against a softly melted backdrop"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black lens in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small still with a blurry background"
+}
+]
+},
+{
+"key": "sc_03170__d0",
+"truth": "cold desaturated blue grade",
+"kind": "photo_look",
+"concept": "sc_03170",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dark silhouette against a hazy sky"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a grainy, unevenly exposed night scene with dark shadows"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "film strip edge grain"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "grainy low-light look from film left in the dark"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "film strip texture with scratches"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dark, grainy picture with bright specks and streaks"
+}
+]
+},
+{
+"key": "sc_03222__d0",
+"truth": "false colour infrared pink leaves",
+"kind": "photo_look",
+"concept": "sc_03222",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright pink coal oil in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright pink full flower in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink marsh gas in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright pink catastrophic zone in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright pink flower bed in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "warm autumn sunlight"
+}
+]
+},
+{
+"key": "sc_03229__d0",
+"truth": "heavily pushed film development",
+"kind": "photo_look",
+"concept": "sc_03229",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "grainy low-light city night"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "the usual dark shadows and bright light of a city street"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a low-resolution look with bright highlights and dark shadows"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a moody, slightly grainy image from a handheld recorder"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark street with bright outlines and a streaky smear of light"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dark street full of shapes glowing faintly in the dark"
+}
+]
+},
+{
+"key": "sc_03324__d0",
+"truth": "pinhole camera softness",
+"kind": "photo_look",
+"concept": "sc_03324",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "sharp subject against a softly melted background"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "fingers holding a small lens over a viewfinder"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "focus-stacked sharpness"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a picture showing life inside a deep sea creature"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sharp subject against a softly melted backdrop"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a far-away subject appearing as a soft round spot"
+}
+]
+},
+{
+"key": "sc_03443__d0",
+"truth": "lith print film look",
+"kind": "photo_look",
+"concept": "sc_03443",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a grainy film look from the early decades"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "old film strip edges showing scratches and worn tape"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dark, moody photo with streaks and softening edges"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a mazy, streaky pattern on the scene because the film was scratched"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "1950s clarity with a ghostly dark outline around the edge"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Grunge-style film with dark corners and noisy details"
+}
+]
+},
+{
+"key": "sc_03515__d0",
+"truth": "veiling glare haze",
+"kind": "photo_look",
+"concept": "sc_03515",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a soft, dreamy haze with bright red and blue tones"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep, dark look with glowing highlights"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm red-toned picture with a slightly hazy quality"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dreamy dusty-coloured look with hazy detail"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark sky full of tiny red and orange spots"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a gel-like stained plate showing the passage of light through coloured layers"
+}
+]
+},
+{
+"key": "sc_03520__d0",
+"truth": "rainbow edge fringing",
+"kind": "photo_look",
+"concept": "sc_03520",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-speed freeze with gentle blur beneath"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver mix in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver picture in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Soft, hazy light like a sun veiled in mist"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "soft light through a dusty window"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "big glowing bokeh in the background"
+}
+]
+},
+{
+"key": "sc_03657__d0",
+"truth": "plant juice print look",
+"kind": "photo_look",
+"concept": "sc_03657",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Flattered and scratched film look"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dreamy romantic painting with soft glowing colors"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a soft pastel painting with a subtle see-through texture"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Orange and purple hues bleed from a hand-cut paper stack"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a rare, handmade picture with an uneven, hand-coated texture"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Pink and purple flowers drawn with soft smoky patches"
+}
+]
+},
+{
+"key": "sc_03681__d0",
+"truth": "panning and camera shake blur",
+"kind": "photo_look",
+"concept": "sc_03681",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "halos, lens flares and soft glowing edges from a vintage prism lens"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "blurry edges behind a crisp subject"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "crisp edges and bright highlights like a publicity photo"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Soft, slightly blurry pixel blocks that look like they're on a small screen"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark background showing only the brightest parts of the scene"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "blurry streaks of movement"
+}
+]
+},
+{
+"key": "sc_03730__d0",
+"truth": "swing-lens panorama",
+"kind": "photo_look",
+"concept": "sc_03730",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a soft grey screen glow with tiny dark shadows"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black film strip in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a streaky blurry shape with a sharp edge"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a small sharp centre surrounded by blur"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a small sharp centre with streaks and blur around it"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a blur of motion caught by a moving camera"
+}
+]
+},
+{
+"key": "sc_03799__d0",
+"truth": "Shafts of light through storm gaps",
+"kind": "photo_look",
+"concept": "sc_03799",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver meteor in the night sky"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "clouds lit by a red sun"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "pale light and dark streaks of wind over a landscape"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "raining night sky light"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "polar light high in the sky"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "the eerie, silver-blue glow of a stormy night sky"
+}
+]
+},
+{
+"key": "sc_03852__d0",
+"truth": "salt flat sculptural fabric editorial",
+"kind": "photo_look",
+"concept": "sc_03852",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "white plume from a high-reaching volcano"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a huge white hot air in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a huge cloud burst in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "smeared glowing shapes from a high-speed camera"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a huge swirling cloud of hot air rising into the sky"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "desert mirage"
+}
+]
+},
+{
+"key": "sc_03868__d0",
+"truth": "macro jewellery on crushed ice",
+"kind": "photo_look",
+"concept": "sc_03868",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Snowy landscape with depth from miniature layers"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "fine snowfall seen through the light"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "cold white snow and ice"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "snowy landscape looking up at the sun"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "snowy landscape at dawn with long shadow"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white snow line in the foreground"
+}
+]
+},
+{
+"key": "sc_03879__d0",
+"truth": "Light and airy bright look",
+"kind": "photo_look",
+"concept": "sc_03879",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver staircase in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a clean crisp picture from a small hole instead of a lens"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "blurred crowds during a sports action"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Eerie street with a fogged window behind the main subject"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white back wall in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a hyperreal image built from many layers of depth"
+}
+]
+},
+{
+"key": "sc_03884__d0",
+"truth": "Environmental portrait",
+"kind": "photo_look",
+"concept": "sc_03884",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm, washed-out look with barely any colour"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small bright spot flanked by darker tones"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a square jewel-lit scene with a soft glow and gentle focus shifts"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a street where only the bright light spots are in focus"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a quiet abandoned train station with a lone light"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver old railway in the foreground"
+}
+]
+},
+{
+"key": "sc_03889__d0",
+"truth": "Single spotlight in darkness",
+"kind": "photo_look",
+"concept": "sc_03889",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Light spilling out from behind a subject"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "blurry light streaks"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A lone hanging lamp casting moving beams over everything"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "low-angle film strip with dark shadows"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "dark background with a bright white light source"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "light from a single bulb shining through a frosted window"
+}
+]
+},
+{
+"key": "sc_03940__d0",
+"truth": "cellophane-filtered portrait",
+"kind": "photo_look",
+"concept": "sc_03940",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an old film strip look with speckles and soft edges"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "faded film look with dark corners and washed-out colour"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A gritty, slightly blurred photograph with a textured feel."
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "splashes and streaks of paint on a street wall"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a crude, uneven shape scratched onto a dark board"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a ghostly faint image as if the film has gone wrong"
+}
+]
+},
+{
+"key": "sc_04025__d0",
+"truth": "beauty dish lighting",
+"kind": "photo_look",
+"concept": "sc_04025",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "flickering intermittent light"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver spotlight in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a low-diffuse light from a moving source"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "tungsten lamp with a soft white light and a slight amber tint"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "bright glow of a single light against a dark background"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "harsh overhead sun"
+}
+]
+},
+{
+"key": "sc_04055__d0",
+"truth": "hair light and kicker portrait",
+"kind": "photo_look",
+"concept": "sc_04055",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "glowing long exposure"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "glowing light from a small hole instead of a lamp"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a soft light that makes your face look blushed and youthful"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright amber spotlight in front"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "glowing sun dog side light"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Soft daylight with a faint glow around the eyes and nose"
+}
+]
+},
+{
+"key": "sc_04069__d0",
+"truth": "ultraviolet blacklight glow",
+"kind": "photo_look",
+"concept": "sc_04069",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a low sunlit workbench full of small glowing bulbs"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a glowing maze of wires and tubes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "glowing blue-tinted night scene with neon light"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "vivid blue and purple neon"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a pale blue light covering everything in a neglected schoolyard"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "blue light show at night"
+}
+]
+},
+{
+"key": "sc_04124__d0",
+"truth": "floating jellyfish alien",
+"kind": "character",
+"concept": "sc_04124",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a floating pink sphere with swirling light"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a glowing green energy source in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a floating violet glow drifting in the dark"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a glowing pink molecule creature in a lab coat"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a glowing pink gas entity drifting in the dark"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a floating pink fairy in a teacup"
+}
+]
+},
+{
+"key": "sc_04202__d0",
+"truth": "penguin ice-cream seller",
+"kind": "character",
+"concept": "sc_04202",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tiny white-faced gardener character"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a friendly little machine with a flower on its back"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cheerful gray mitten-faced gnome in a green apron"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cheerful amphibian in a straw hat and pastel outfit"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a round cheerful juggler with a golden beard"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tiny cobwebbed-headed student carrying a bucket of untreated light"
+}
+]
+},
+{
+"key": "sc_04217__d0",
+"truth": "quokka street musician",
+"kind": "character",
+"concept": "sc_04217",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a clever striped-fur warden in a trench coat"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "snouted animal carrying a large map case"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "otter archer with quiver"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an elderly fox carrying a little musical box"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "this clever striped-fur creature plays a battered lemon harpsichord"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "old-style medicine chest animal"
+}
+]
+},
+{
+"key": "sc_04261__d0",
+"truth": "elf archer with green hair",
+"kind": "character",
+"concept": "sc_04261",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "green-skinned creature in a leafy robe with a wand"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dark elf whose beard curls around her face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a powerful magical woman in a green robe with a wand"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a gardener in green gear with a watering can"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a young archer in a forest green cloak"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a noble woman who fights with a long spear"
+}
+]
+},
+{
+"key": "sc_04298__d0",
+"truth": "silver fox monk with a bell",
+"kind": "character",
+"concept": "sc_04298",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "old sorcerer with a floating glass orb"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "imperial court eunuch"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "old dark-skinned noblewoman with silver braids"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a wise old sea witch holding a mug"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a veiled desert sorcerer in a purple robe"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "elderly mystic with floating palm"
+}
+]
+},
+{
+"key": "sc_04302__d0",
+"truth": "coral-haired beachcomber boy",
+"kind": "character",
+"concept": "sc_04302",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a silver-haired wanderer with an old map case"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "doll's ghost with floating ribbons"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "old sea maiden in blue gown"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cheerful young water walker holding a large net"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a floating silver-faced visitor with a sea map"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a silver-haired young mage with a floating glass orb"
+}
+]
+},
+{
+"key": "sc_04306__d0",
+"truth": "beekeeper girl with veil hat",
+"kind": "character",
+"concept": "sc_04306",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Young archer with feather duster"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a young bow maker with moustache and a half-finished bow"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a young bow hunter who has been shot in the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a young wanderer in a patched cloak holding a staff"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a child with stormy hair and a kite walking through rubble"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "boy with a straw hat and a long stick"
+}
+]
+},
+{
+"key": "sc_04358__d0",
+"truth": "Pole vaulter in mint singlet",
+"kind": "character",
+"concept": "sc_04358",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a young performer balancing on a high wire"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a teenage skywatcher with a telescope"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an athlete carrying a big pole from a race"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "The model is a young skater with long braids and a puck"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cheerful young flight attendant carrying tray"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cheerful young runner carrying a homemade model plane"
+}
+]
+},
+{
+"key": "sc_04368__d0",
+"truth": "young skateboarder with curly red hair",
+"kind": "character",
+"concept": "sc_04368",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "young marine authority officer with a diving mask"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a young fighter in a leaf-green suit with a screwdriver"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Young racer in a damaged helmet"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a child with goggles and a makeshift netting shield"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Freckled kid with a damaged hoverboard and goggles"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "sailor in neon suit with propeller arm"
+}
+]
+},
+{
+"key": "sc_04494__d0",
+"truth": "tartan bandana puppy",
+"kind": "character",
+"concept": "sc_04494",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bespectacled old cat who leads a caravan"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "old fox archer"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "old fox in a waistcoat"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "white-haired old professor"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "moss-covered gnome"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "old cat-faced corpse"
+}
+]
+},
+{
+"key": "sc_04595__d0",
+"truth": "yeti bandleader with tuba",
+"kind": "character",
+"concept": "sc_04595",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a little shaven-headed drummer with a huge drum"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a toothy hippo carrying a big satchel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Sits on a very high chair holding a big book"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a young fox bowman with a silver braid"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an old wizard holding a wand"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "desert sorcerer with a red beard"
+}
+]
+},
+{
+"key": "sc_04655__d0",
+"truth": "moose with glowing antlers in a bomber jacket",
+"kind": "character",
+"concept": "sc_04655",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "beetle knight"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bird mechanic with a wrench and goggles"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bird-like animal with a jet-powered backpack"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a flying machine with a stitched skin covering its frame"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a mechanical bird in a pilot's head that lights up"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a flying stallion in a flying suit"
+}
+]
+},
+{
+"key": "sc_04723__d0",
+"truth": "noir city taxi driver",
+"kind": "character",
+"concept": "sc_04723",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a detective holding a net with a lamp at night"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "masked night driver with a headlamp"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a young racer in a silver suit holding a vibrating wheel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "young air-raid announcer"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A teenager with a skateboard wearing a silver helmet"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a young fighter who takes advantage of the city's traffic lights"
+}
+]
+},
+{
+"key": "sc_04741__d0",
+"truth": "Robot newsboy in a flat cap",
+"kind": "character",
+"concept": "sc_04741",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "smiling copper robot"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small copper machine with a single glowing eye"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a little copper machine with spare cogs and a top hat"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a mechanical repair assistant with a wrench for a hand"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a machine with a clock face for a head and gears for eyes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "An old brass machine with a map and clock on its chest"
+}
+]
+},
+{
+"key": "sc_04785__d0",
+"truth": "ghost night nurse with lantern",
+"kind": "character",
+"concept": "sc_04785",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a pale figure with a red hood and a glowing wand"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a pale sea spirit holding a broken mirror"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a pale woman with silver hair carrying a skull lamp"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a ghostly sea maiden with a conchorian"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "ghostly veiled figure in a ragged robe"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a pale figure with a glowing skull mask"
+}
+]
+},
+{
+"key": "sc_04792__d0",
+"truth": "strict hospital matron",
+"kind": "character",
+"concept": "sc_04792",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an older woman performing a gentle arm massage"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an aged lady in a white apron serving drinks"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an elderly woman doing short haircuts with a clipper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an elderly woman playing a small hammered metal drum"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "old-fashioned doctor"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "old-fashioned school nurse"
+}
+]
+},
+{
+"key": "sc_04857__d0",
+"truth": "mossy woodland dragon",
+"kind": "character",
+"concept": "sc_04857",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an amphibious dragon wearing a netting collar"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a green tree-dwelling creature holding a teacup"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "mossy green dragon"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "smiling swamp creature with an umbrella"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "mossy green ogre"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "moss-covered green serpent"
+}
+]
+},
+{
+"key": "sc_04936__d0",
+"truth": "elderly bobbin lace maker",
+"kind": "character",
+"concept": "sc_04936",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "old fish seller in a turban"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an old woman carrying a large bundle of letters"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a senior cardigan-wearing musician with a flute"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Old woman in a blue shawl knitting"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Old harpist in blue cloak"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "an old woman in a blue shawl with a basket of eggs"
+}
+]
+},
+{
+"key": "sc_04944__d0",
+"truth": "old village baker",
+"kind": "character",
+"concept": "sc_04944",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "old fishwife with a basket of herring"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a grandfatherly fishmonger selling herring"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an old man in a blue waistcoat with a tray of bread rolls"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old fish seller with a basket of herring"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a wrinkled old fishmonger with a basket full of mackerel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a squat old man mending sails"
+}
+]
+},
+{
+"key": "sc_05076__d0",
+"truth": "gnome inventor with clockwork bird",
+"kind": "character",
+"concept": "sc_05076",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "mole gardener"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a plump bearded gnome in a red cap"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an orange-furred animal in a top hat"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tiny red-faced gnome in a pointed cap"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a drowsy muntjac pig in a nightcap"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tiny shaven-headed gnome holding a spoon"
+}
+]
+},
+{
+"key": "sc_05093__d0",
+"truth": "tiny wizard in a patchwork robe",
+"kind": "character",
+"concept": "sc_05093",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a grumpy coastal watchman with a jar of sea light"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "old sea wizard with seaweed in his beard"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a thin wrinkled old lady in a grey shawl playing a lute"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tall straw-stuffed figure with a lantern eye"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an old sea wizard with a tentacle wand"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "mossy green-spotted monster with a vine curl on its head"
+}
+]
+},
+{
+"key": "sc_05130__d0",
+"truth": "Farmer with tomato basket",
+"kind": "character",
+"concept": "sc_05130",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "young folk musician with a fiddle"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a young delivery rider in a patched uniform with a big bag"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "she is a street percussionist holding a tambourine"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a young acrobat balancing on a wire"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a teen in a patched jacket and straw hat carrying a loaded plastic bucket"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a young scavenger carrying a heavy load of copper bottle caps"
+}
+]
+},
+{
+"key": "sc_05177__d0",
+"truth": "orchard woman picking pears",
+"kind": "character",
+"concept": "sc_05177",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a young woman pouring cider from a wooden barrel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a young plant hunter in a patched dress and a basket"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a young farmer plucking a bright green fig in the morning light"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a wide-hipped dancer with a skirt full of bright feathers"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a young farmer harvesting fruit"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a straw-stuffed clay figure with a bucket head and a loincloth"
+}
+]
+},
+{
+"key": "sc_05229__d0",
+"truth": "pink dust-bunny monster with feather duster",
+"kind": "character",
+"concept": "sc_05229",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a fluffy white snow creature in a red hat"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "cuddly cloud creature with a locket and a soft sound"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a fluffy pink creature with many legs and a single wide face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Cloudy fluffy creature with a flower in its hair"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a fluffy pink snowflake creature"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a fluffy purple snorer in a nightcap"
+}
+]
+},
+{
+"key": "sc_05315__d0",
+"truth": "straw harvest spirit with turnip head",
+"kind": "character",
+"concept": "sc_05315",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a centaur archer with a long bow"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an old sea spirit with a wand and seaweed hair"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a weather-beaten mariner holding a hook"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bearded woodland creature with antlers and a big bow sword"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tall shaven-headed dancer in a feathered robe"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "martial art master with bamboo staff"
+}
+]
+},
+{
+"key": "sc_05436__d0",
+"truth": "young flower seller with a basket",
+"kind": "character",
+"concept": "sc_05436",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a young girl harvesting flowers into a basket"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a young gardener selling vegetables with a basket"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a young apothecary with a basket of flowers"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "young farmer planting a vegetable seed"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "girl harvesting flowers"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a young man harvesting flowers in a floral suit"
+}
+]
+},
+{
+"key": "sc_05459__d0",
+"truth": "saffron spice vendor",
+"kind": "character",
+"concept": "sc_05459",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "old sea cartographer"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an aged man who repairs clocks with tweezers"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a long-bearded man playing a stringed instrument"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an old man repairing clocks with tweezers"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an old man who sells sea maps and instruments"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "an old man mending clocks with tweezers"
+}
+]
+},
+{
+"key": "sc_05505__d0",
+"truth": "diving-helmet masked hero",
+"kind": "character",
+"concept": "sc_05505",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "forest troll with glowing antlers"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a grizzled man harvesting muck with a fork"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a water-bear survivor picking bits out of a trench"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a huge gentle giant carrying a net full of sea creatures"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an old man hauling a heavy net with a map"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bearded red-haired chemist in a waistcoat"
+}
+]
+},
+{
+"key": "sc_05516__d0",
+"truth": "mirror-mask coat-wearing heroine",
+"kind": "character",
+"concept": "sc_05516",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a white-haired archer in a dark suit"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dark-robed sorcerer holding a huge book"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "masked killer with a hook hand"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a shadowy figure with a white face and a long cloak"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "masked hero with a big key and cape"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a pale young nobleman in a dark cloak"
+}
+]
+},
+{
+"key": "sc_05533__d0",
+"truth": "masked fox in a waistcoat",
+"kind": "character",
+"concept": "sc_05533",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a little fox in a red kimono with a ladle"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "penguin puffball creature"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "mouse knight with a cheese shield"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Beetle knight with antlers"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "mole gardener"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small animal wavering in a stained glass box"
+}
+]
+},
+{
+"key": "sc_05551__d0",
+"truth": "panther villain with jeweled mask",
+"kind": "character",
+"concept": "sc_05551",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a masked hero dressed in purple and silver"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a smuggler's fighter with a purple back and jetpack"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cyborg guard with a glowing helmet and a red cane"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a masked nobleman with a silver braid"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "jewelled-armed cyborg bouncer"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dark-skinned fighter in silver armor with braids"
+}
+]
+},
+{
+"key": "sc_05581__d0",
+"truth": "organ grinder with monkey",
+"kind": "character",
+"concept": "sc_05581",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an old man playing a pipe and wearing a plaid kilt"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an elder violin maker with a lathe"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "old cobbler mending a boot"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a gentleman with a long walking stick and a jar of keys"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a gray-haired gentleman carrying a tall walking pole"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "old clockmaker with monocle"
+}
+]
+},
+{
+"key": "sc_05648__d0",
+"truth": "pack camel with bells",
+"kind": "character",
+"concept": "sc_05648",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a gentle river-dwelling giant with a braided mane"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a man with a long braided beard and a wooden club"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a kindly giant holding a basket of eggs"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a heavy brown creature with a braided mane and a big axe"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown horse in half leather with a braided mane"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "an old bearded river-bear holding a hook"
+}
+]
+},
+{
+"key": "sc_05679__d0",
+"truth": "green-scarfed caravanserai keeper with keys",
+"kind": "character",
+"concept": "sc_05679",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "the old woman who sews and heals the wounded with threads"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "sashimi chef"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a young drum player in a white robe and a tall red drum"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "young archer in flowing green robes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Young woman in green cloak with a floating orb"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a hooded shapeshifter holding a jar of sunset light"
+}
+]
+},
+{
+"key": "sc_05690__d0",
+"truth": "sand sailor with folded sail",
+"kind": "character",
+"concept": "sc_05690",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a lanky street mime with a chain of coins"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an old sea-worn adventurer carrying a tent"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a pale thin-skinned healer with a glowing flower"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A sly young thief with a lockpicking tool for a hairpin"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "brass toadstool witch"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a young track runner with a feathered hair buns"
+}
+]
+},
+{
+"key": "sc_05716__d0",
+"truth": "mouse repairing machines",
+"kind": "character",
+"concept": "sc_05716",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "brown mouse in a waistcoat"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tuxedoed rodent carrying a tray of tools"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A tiny mouse with a pair of big glasses carrying a jar of spare legs"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a clever little mouse in a waistcoat working on a clock"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "this creature is a drowsy dormouse with a bottle-cap bed"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "fox delivering a baby with a sled"
+}
+]
+},
+{
+"key": "sc_05760__d0",
+"truth": "ghost aviator with scarf",
+"kind": "character",
+"concept": "sc_05760",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a lone night guard with a big telescope"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a young night watchman carrying a big set of keys"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an old aviator in a knitted cap"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "blond-braided worker who starts and stops the engines of a vessel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "young airship pilot"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a masked hero with a mechanical arm and a big coat"
+}
+]
+},
+{
+"key": "sc_05862__d0",
+"truth": "scavenger raccoon soldier",
+"kind": "character",
+"concept": "sc_05862",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "one-eyed animal thinker wearing a heavy coat"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Mole gardener"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a clever pill bug in a waistcoat"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an old shopkeeper in a waistcoat with a key ring"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Mole gardener"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "mole gardener"
+}
+]
+},
+{
+"key": "sc_06064__d0",
+"truth": "tree-skinned old chamberlain",
+"kind": "character",
+"concept": "sc_06064",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "This man is a silent cleaner in a duster coat who collects coins from the crowd"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A gaunt man with a silver beard and a skull mask cape"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a masked gentleman with a cane who collects rent in the dead"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a black-caped outlaw with a silver letter in his breast"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a grizzled older man in a patched cloak"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a gaunt masked knight with a broken shield"
+}
+]
+},
+{
+"key": "sc_06091__d0",
+"truth": "grizzled ship captain",
+"kind": "character",
+"concept": "sc_06091",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a plain-clothes detective with a pipe and notebook"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a grey-bearded keeper of the royal archives"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a weather-beaten mariner holding a fishing float"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a grizzled old fellow with a broken cane and a key ring"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "old-style detective with monocle"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a thin white-faced sailor holding a sextant"
+}
+]
+},
+{
+"key": "sc_06201__d0",
+"truth": "starfield glass-armed settler",
+"kind": "character",
+"concept": "sc_06201",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a brass-helmeted archer with a bowstring"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a lone keeper of a coastal beacon in a ragged coat"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an aged watchmaker with a mechanical arm"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Old sailor warrior with a scar"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "sailor in a wooly blanket"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a man tending hives in a sea of sand"
+}
+]
+},
+{
+"key": "sc_06259__d0",
+"truth": "dragonfly pilot with dewdrop goggles",
+"kind": "character",
+"concept": "sc_06259",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a winged night-blooming flower in a hood"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tiny flying gentleman with a monocle and a wand"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a glowing winged bug carrying a glowing orb"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "spectacled moth creature"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a winged creature whose body is made of broken clock parts"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small blue-winged being with silver hair"
+}
+]
+},
+{
+"key": "sc_06380__d0",
+"truth": "tortoise teacher in a jacket",
+"kind": "character",
+"concept": "sc_06380",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an old man tending bees in a wool jumper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "old watchmaker robot"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an old man fixing things with a wrench"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an old man holding a key ring of keys"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an old gnome who collects keys"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a weathered watchman with a pipe"
+}
+]
+},
+{
+"key": "sc_06492__d0",
+"truth": "steampunk teddy bear with monocle",
+"kind": "character",
+"concept": "sc_06492",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "A plump fuzzy woodland sage wearing a pot on his head"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a plump fuzzy toy fox with a scarf and a bow"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a plush little craftsman with a bag of screws and tape"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a fluffy gray creature with a red bow tie and a huge book"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "striped-faced fur ball in a waistcoat"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a plump fuzzy toy bear with a stitched name and a knitted band"
+}
+]
+},
+{
+"key": "sc_06568__d0",
+"truth": "clockwork alchemist robot",
+"kind": "character",
+"concept": "sc_06568",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "spindly mechanical worker with a round face and tool hand"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small metal performer with spinning top"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a thin brass machine with a round face and a small tentacle"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a small dark grey machine with a long neck and a flowerpot for a head"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a repair bot with a damaged eye and a tool arm"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "smiling mechanical knight with a big shield"
+}
+]
+},
+{
+"key": "sc_06581__d0",
+"truth": "Elf princess dress",
+"kind": "clothing",
+"concept": "sc_06581",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Mexican folk dress with embroidered chest panel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a long white gown with a deep blue sash and a feathery midnight-blue cape"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Gabardine cloak"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A high-necked, wide-sleeved gown from seventeenth-century England"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a layered gown worn at a formal dinner"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Swirling layered gown in emerald and white with a floral pattern"
+}
+]
+},
+{
+"key": "sc_06717__d0",
+"truth": "leaf-layered forest cape",
+"kind": "clothing",
+"concept": "sc_06717",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a hooded cloak of rough green moss"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a hooded cloak of green moss hanging down the back"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a long hooded cloak of soft green moss"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "long cape-style hooded robe made of braided grass and filled with feather pillows"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Grass-weed cloak"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a heavy hooded cape of moss and grass with a dangling fringe"
+}
+]
+},
+{
+"key": "sc_06775__d0",
+"truth": "Robe \u00e0 la fran\u00e7aise gown",
+"kind": "clothing",
+"concept": "sc_06775",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "medieval-style cloak with a wide hood for cold weather"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Old-fashioned cape gown"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Old English cape coat"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a long hooded cloak in green with silvered trim"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a long hooded cloak sewn from many cloth layers"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a heavy green cloak trimmed with bright fur"
+}
+]
+},
+{
+"key": "sc_06783__d0",
+"truth": "wheat straw dress",
+"kind": "clothing",
+"concept": "sc_06783",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a wide skirt woven from strips of palm leaves"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Samba parade feather dress"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large conical cloth with a frilly skirt and rope lacing"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a wide flat dancer's skirt made of woven palm leaves"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "feather-studded grass skirt"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown mandala in the foreground"
+}
+]
+},
+{
+"key": "sc_06841__d0",
+"truth": "Shearling blanket-stitch coat",
+"kind": "clothing",
+"concept": "sc_06841",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "foxy-weather coat lined in warm soft cloth"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Cozy gray wool coat"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Heavy hooded coat made of light wool, with a felted fringe and two big fasteners"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a long woolen cape edged with fluffy wool trim"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a heavy woolen coat hung on a rope with a wool lining"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "grey wool coat with bands of contrasting colour"
+}
+]
+},
+{
+"key": "sc_06962__d0",
+"truth": "red folded-cuff beanie",
+"kind": "clothing",
+"concept": "sc_06962",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a soft wool cap with a small hole to see the ears"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "red wool cap"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "red-furred hooded cap"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "red wool knit cap"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "red knit cap"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "red wool felt hat"
+}
+]
+},
+{
+"key": "sc_06995__d0",
+"truth": "painted conical straw hat",
+"kind": "clothing",
+"concept": "sc_06995",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a wide straw hat shaped like a dome"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "boater's cap made of woven reeds and tied with string"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a broad flat hat covered in wickerwork"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tall wide hat decorated with sea creatures and a plume"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a wide hat made of woven reeds with a small cavity on top"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "It looks like a wide straw hat with a pole"
+}
+]
+},
+{
+"key": "sc_07048__d0",
+"truth": "Seventeenth-century buff coat",
+"kind": "clothing",
+"concept": "sc_07048",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "old-fashioned police uniform with a shiny belt buckle"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Tweed coat with a beaded collar"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a long black coat with shoulder flaps and buttoned front"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Old-style parka with a hood and long coat panels"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark, warm coat for a cold mountain climb"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a long tan coat with a hood and big lapels"
+}
+]
+},
+{
+"key": "sc_07050__d0",
+"truth": "Baroque red-heeled court shoes",
+"kind": "clothing",
+"concept": "sc_07050",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "footwear for a dance where the heel lifts off the ground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "flat slip-on shoes for walking on the shore"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "flat slip-on shoes with thin soles and crisscross straps"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "flat slip-on shoes in thick soft leather"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "jester shoes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "shoes that look like they are made of the pale stony substance of the moon"
+}
+]
+},
+{
+"key": "sc_07175__d0",
+"truth": "grey fingerless wool gloves",
+"kind": "clothing",
+"concept": "sc_07175",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "white knit gloves with a soft patch on the fingers"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "fingers that look like they are wrapped in soft cloud"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Nervous fingertips in a wool glove"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "warm wool gloves with a smooth brushed finish"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "knit gloves with fingers"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Soft, light grey glove-like handwear that just covers the fingers"
+}
+]
+},
+{
+"key": "sc_07218__d0",
+"truth": "sunset gradient pleated silk scarf",
+"kind": "clothing",
+"concept": "sc_07218",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a long colorful strip draped over the shoulder"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a long fringed cape in warm earthy tones"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a long woven strip tied in a soft bow behind the neck"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a wide strip of bright orange cloth in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a long drape of bright woven cloth tied around the neck"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "anthracite wool wrap with fringed ends"
+}
+]
+},
+{
+"key": "sc_07314__d0",
+"truth": "short pink cardigan",
+"kind": "clothing",
+"concept": "sc_07314",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a soft fuzzy top with short rolled sleeves"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "fuzzy hooded sweatshirt"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "soft fuzzy top with ribbed edges that bunches around the neck"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Futuristic-military style pullover with numbered panels and soft fabric"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a soft faded pink sweater with a hood and ribbed edges"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "striped light-blue sweater piled high on the chest"
+}
+]
+},
+{
+"key": "sc_07367__d0",
+"truth": "Reindeer yoke knit sweater",
+"kind": "clothing",
+"concept": "sc_07367",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a thick, textured knit jumper with small colored scenes across the chest"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Newman V-neck sweater"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "northwest coast ceremonial wrap blanket"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an oversized wool sweater with a wrinkled texture and a big fluffy collar"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Norwegian knitwear with tiny snowflake patterns"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a knitted scarf with small repeating motifs in several colors"
+}
+]
+},
+{
+"key": "sc_07386__d0",
+"truth": "yellow wellington boots",
+"kind": "clothing",
+"concept": "sc_07386",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "snow boots with a soft interior and tall skinny legs"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "thick warm boots for walking on snow"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Thick boots for crossing icy tracks, the toes and heels are rounded"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Boots made for walking on water, with a thin film over the sole"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "ice skates"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "sports shoes with a toe guard and a high shin-protecting flap"
+}
+]
+},
+{
+"key": "sc_07388__d0",
+"truth": "wooden clogs",
+"kind": "clothing",
+"concept": "sc_07388",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "puddle-soft shoes with a high front and a flat bottom"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "tall pointed gipsy-style boots"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "leather shoes decorated with zigzag patterns and shiny brass buttons"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "suede slip-on shoes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "shoes that look like they were made for a pirate ship"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Bespoke high-top sneakers with seeded leather and shiny stitching"
+}
+]
+},
+{
+"key": "sc_07410__d0",
+"truth": "elastic-sided Chelsea boots",
+"kind": "clothing",
+"concept": "sc_07410",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "tall lace-up boots with a slightly pointed toe"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "flat shoes with thick soft soles for walking on hot surfaces"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "contour-soled shoes for dancing"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "futuristic high-tech boots"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "stiff lace-up shoes with thick soled heels"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "platform sneakers"
+}
+]
+},
+{
+"key": "sc_07473__d0",
+"truth": "red and white soccer kit",
+"kind": "clothing",
+"concept": "sc_07473",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red gym suit in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "High school football game uniform"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Young sprinter's outfit with bright short shorts"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sports shirt with a bright orange stripe down the front"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Retro 1980s look with loud colors and thick outlines"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Bright teal uniform with a white collar"
+}
+]
+},
+{
+"key": "sc_07572__d0",
+"truth": "Breton lace headdress",
+"kind": "clothing",
+"concept": "sc_07572",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "palms-up fan-shaped hat"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a silk hat decorated with feathery plumes above the wearer's head"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "white plastic crown with a little red bow"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Fine netting folds into a tall fan over the head"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "European royal-style crown of layered rings of loose hair"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Swirly-edged white hat shaped like a softly rounded cone"
+}
+]
+},
+{
+"key": "sc_07615__d0",
+"truth": "old-school white high-top sneakers",
+"kind": "clothing",
+"concept": "sc_07615",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Shoes with flat slip-on soles and toe vents"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A pair of ordinary shoes with a zip down the front"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "sneakers with thick cushioned soles that look like they're made of clouds"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "cute snow boots with stars on them"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "sporty high-top trainers with a bright gradient front panel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "high-top skate shoes"
+}
+]
+},
+{
+"key": "sc_07692__d0",
+"truth": "Nigerian gele headwrap",
+"kind": "clothing",
+"concept": "sc_07692",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "many-lobed carved wooden mask with bright jewel patterns above the eyes"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Turkish bazaar-style jewelry with rows of bright blue and green glass beads"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a wide folding fan decorated with small bright blossoms"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Southwestern dancer's feathered plumed headdress"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Southwestern beaded shoulder sash"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "sashiko indigo robe"
+}
+]
+},
+{
+"key": "sc_07744__d0",
+"truth": "Shiny indigo desert robe",
+"kind": "clothing",
+"concept": "sc_07744",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a long flowing white robe tied with a sash"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a wide blue hooded robe from West Africa"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a heavy hooded cloak sewn from layered cloth"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a fine robe built to be worn around the neck like a turban"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Turkish harem robe"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a long wrapped shawl with a dangling fringe"
+}
+]
+},
+{
+"key": "sc_08147__d0",
+"truth": "rooftop shanty village",
+"kind": "scene",
+"concept": "sc_08147",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a vast depot where cargo is moved by the milliner's trade"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a seaside warehouse of palettes and cranes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "An industrial area where containers are stacked high and streetlights are dim."
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A quiet harbor where vessels rest on floating docks, people move between them and boats gather at the shore"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "circular corrals and tram depots in a seventies city"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a canal-side warehouse full of old ships"
+}
+]
+},
+{
+"key": "sc_08175__d0",
+"truth": "stair market on a hillside",
+"kind": "scene",
+"concept": "sc_08175",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a narrow cobbled street crowded with shops and painted lettering"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "broken elevator shaft"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A narrow lane of tiny homes tucked beside a dirt path high on a slope"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a maze of stairs and passageways beneath the streets"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "manga alley of mismatched boxes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "cobbled side street with a canopy of market stalls"
+}
+]
+},
+{
+"key": "sc_08198__d0",
+"truth": "windy dune beach",
+"kind": "scene",
+"concept": "sc_08198",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "sand and shells on a dry, cracked sea floor"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "sand and salt marsh"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "sand hills seen from the sky"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "high salt marsh with tangled reeds and a trunk growing out of the ground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Salt-crusted dunes where sand is actually crusty and hard"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "blown sand and stranded wooden palaces on dry land"
+}
+]
+},
+{
+"key": "sc_08246__d0",
+"truth": "coral-covered shipwreck",
+"kind": "scene",
+"concept": "sc_08246",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a wooden sailing ship resting on the shallows near a quay"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Rippling waves wash over a decaying wooden hulk standing alone on the shore"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a wooden sailing vessel resting on the shoreline"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a wooden vessel resting against a quay at low tide"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a ruined wooden ship resting on the bottom with hull planks exposed"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A moored vessel stands in shallow water between tall wooden stacks."
+}
+]
+},
+{
+"key": "sc_08259__d0",
+"truth": "music festival crowd at sunset",
+"kind": "scene",
+"concept": "sc_08259",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Mid-nineties street scene where the only colorful light is from a lone stage"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "This is a big city night where the street is lit up by flashing signs and bright neon"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Large screens of wild-west action fill a dimly lit venue"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Illusionist's stage"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "night-time outdoor arena with bright blue and white lights"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Waves of fans cause a roaring pit under bright blue lights"
+}
+]
+},
+{
+"key": "sc_08285__d0",
+"truth": "Japanese festival food stall row",
+"kind": "scene",
+"concept": "sc_08285",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a wet night street full of food vendors and warm meals"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a packed seaside food hall with warm air and resin scent"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "banquet hall full of people at a big celebration"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Narrow rice-drying stalls line the street under warm golden light"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "classic Egyptian-style food street"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "night food market"
+}
+]
+},
+{
+"key": "sc_08333__d0",
+"truth": "arabian-style fantasy city",
+"kind": "scene",
+"concept": "sc_08333",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a massive stone temple rising out of the sea"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a vast empty arena where a dome is under construction"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold sanctuary in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Baked earth and clay roof over a square courtyard of raised stone"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Byzantine church dome"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "desert castle plaza"
+}
+]
+},
+{
+"key": "sc_08343__d0",
+"truth": "magic portal in a stone circle",
+"kind": "scene",
+"concept": "sc_08343",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a crumbling stone hall empty except for a wooden beam"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "ancient ruined stadium"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "crumbled temple courtyard"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "broken stone arches and crumbling walls overgrown with moss"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "ancient stone hall with pillars and a broken central dome"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "decaying Roman temple ruin"
+}
+]
+},
+{
+"key": "sc_08401__d0",
+"truth": "glowing cavern mushroom forest",
+"kind": "scene",
+"concept": "sc_08401",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "deep sea cave under blue-green light"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "dark blue fungal cavern"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "glowing fungi in a dark space"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "dark ocean cave with strange plant life and floating light"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Many glowing blue spore-looking things floating in a dark room"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dark wet cavern with glowing fungi"
+}
+]
+},
+{
+"key": "sc_08569__d0",
+"truth": "colonial Latin American street",
+"kind": "scene",
+"concept": "sc_08569",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Classy 1920s urban entrance with ornate metalwork"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A quiet street of brown-tiled little shops and a wading pool"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Mix of old brick terraces and modern high-rises"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old French boulevard"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sunny street lined with wrought-iron benches"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "white-walled caf\u00e9s and artists' studios on a cobbled quarter"
+}
+]
+},
+{
+"key": "sc_08570__d0",
+"truth": "old feudal Japan town street",
+"kind": "scene",
+"concept": "sc_08570",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "muddy cobbles with vendors and a river crossing"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Foggy lanes of old Beijing with wooden stalls and banners"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "old-style Chinese street full of food stalls and handmade paper banners"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Old narrow street lined with wooden verandas and painted lacquer counters"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Old European town street with cobblestones, cobbled squares and merchants"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Walls of carved wooden shopfronts facing a wet lane full of aromas"
+}
+]
+},
+{
+"key": "sc_08625__d0",
+"truth": "old Japanese highway rest town",
+"kind": "scene",
+"concept": "sc_08625",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "A narrow street of timber-framed shops with hanging lanterns"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "wooden staircase terraces facing a quiet street"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Narrow lanes of shops closing behind hanging lindens and ornate lettering"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "winding lanes of red-tiled huts with rice paddles beside them"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a narrow lane of tiny shops selling silk banners and bamboo lanterns"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "small terraced rooms with ornate plasterwork and shop counters"
+}
+]
+},
+{
+"key": "sc_08633__d0",
+"truth": "snowy miniature town diorama",
+"kind": "scene",
+"concept": "sc_08633",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "snowy city skyline"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Crushed snow lies in a quiet school yard, with metal roofs shining under the sun."
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a model village of fences and signs by a frozen lake"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Winter street with fresh powder and a bright sunflower"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "snowy town"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a quiet winter seaside cove with parked skidders"
+}
+]
+},
+{
+"key": "sc_08697__d0",
+"truth": "wasteland on a baking sheet",
+"kind": "scene",
+"concept": "sc_08697",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "tiny sculpted figures among snow and ice"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tiny hollowed-out home where light falls from above through snow"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Overgrown underground storage hall full of broken concrete walls and food"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "frozen outdoor games covered in a thin layer of snow"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "tiny carved mountain scenery"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small room with floor tiles and a fum\u00e9 lamp"
+}
+]
+},
+{
+"key": "sc_08720__d0",
+"truth": "turquoise sea cave",
+"kind": "scene",
+"concept": "sc_08720",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "A submerged cave with glowing fish"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an underground chamber where water is filling up the roof"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "The inside of a drowned stone archway with ivy and a small pool"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a submerged cave with stalactites and greenish-blue light"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a drowned cave with broken pillars and strange green algae"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a water-filled cave lined with glittering crystals"
+}
+]
+},
+{
+"key": "sc_08723__d0",
+"truth": "sunset sand dunes",
+"kind": "scene",
+"concept": "sc_08723",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a golden afternoon sky over the dunes"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange sandstorm in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold sun sinking low over a flat sand sea"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Midday flat light with long shadows across a dry, golden flat stretch of land"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "big orange rays crossing over a golden horizon"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Huge white sand dunes under a bright orange sun"
+}
+]
+},
+{
+"key": "sc_08805__d0",
+"truth": "glowworm cave grotto",
+"kind": "scene",
+"concept": "sc_08805",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dark cave with dangling root-like light fixtures"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dark cave where a quiet stream lights up the rocks with a soft blue glow"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "glowing sea cave"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A dark cave lined with shimmering blue crystals"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "dark cavern where shafts of light fall on a glittering floor of small crystals"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "glowing sea cave"
+}
+]
+},
+{
+"key": "sc_08864__d0",
+"truth": "dusty apocalyptic skyline",
+"kind": "scene",
+"concept": "sc_08864",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a vast desert where the setting sun turns everything orange"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an open-air stadium at dusk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Misty golden low sun over deserts"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a flat dark - sky over a barren plain"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a land of sand rising in tiny hills under a violet sky"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sky full of swirling orange and red light at dusk"
+}
+]
+},
+{
+"key": "sc_08888__d0",
+"truth": "desert swallowing a suburban street",
+"kind": "scene",
+"concept": "sc_08888",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "farmland drifting across the sand"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "golden sand with wind-carved hills and a distant horizon"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Wheat fields stretching toward the horizon beneath bright sun"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "farmland crossed by a network of tramlines"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "dry, windy, golden fields"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A sun-baked empty roadway lined with rusting signs"
+}
+]
+},
+{
+"key": "sc_08997__d0",
+"truth": "under-stairs home office",
+"kind": "scene",
+"concept": "sc_08997",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a small room filled with boxes and paperbacks"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a little carpeted room with raised wooden edges and a hanging lamp"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small room with a bed, a single chair and a faint glow from a box camera"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a little study with a bed and books"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "tiny Japanese sleeping room with futon"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "tiny bedroom with a bed on the floor and a rope ladder to a window"
+}
+]
+},
+{
+"key": "sc_09016__d0",
+"truth": "Decayed ruined library",
+"kind": "scene",
+"concept": "sc_09016",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "students' old desks in a quiet study"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a quiet study jammed with stacks of parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an old schoolroom full of dusty books and swaying lamps"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old school library"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Every shelf stacked with books, and a school's whole history is in there"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a quiet study lined with shelves of books and a computer"
+}
+]
+},
+{
+"key": "sc_09099__d0",
+"truth": "Japanese school entrance and corridor",
+"kind": "scene",
+"concept": "sc_09099",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bare white corridor lined with beds and storage cabinets"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a long empty hallway with numbered doors and a notice board"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a quiet study lined with row after row of desks"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a quiet tiled passage of desks and raised seating"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "school corridor"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a quiet study with desks, pencils and a windowed desk for drawing"
+}
+]
+},
+{
+"key": "sc_09187__d0",
+"truth": "1950s-style moon roadside cafe",
+"kind": "scene",
+"concept": "sc_09187",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "bright coloured glow of a number of small test tubes and bottles"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dark alley where only bright strips of light are visible"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dark urban passage where light trails flicker across the street"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "arcade in a forgotten subway stop"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A dark empty playground with a lone lit swing"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "glowing puddles of liquid light in a deserted metro platform"
+}
+]
+},
+{
+"key": "sc_09204__d0",
+"truth": "salt desert with old spacecraft remains",
+"kind": "scene",
+"concept": "sc_09204",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dark empty site where a blast threw up sand and stone"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "blizzard-light tent camps"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a heavy machine with a ram and a tall crane standing in the frost"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old spindles and sacks on a frozen lake"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a huge white geological seam in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "an empty airfield of ruined planes and packed snow"
+}
+]
+},
+{
+"key": "sc_09294__d0",
+"truth": "ice cave bar",
+"kind": "scene",
+"concept": "sc_09294",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a frozen cavern with blue walls and glowing ice"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "glacier blue ice cave"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a frozen corridor of glowing blue ice"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dark icy cave with blue light reflecting off the walls"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "crystal caves with blue and purple light"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "glacier blue ice cave"
+}
+]
+},
+{
+"key": "sc_09311__d0",
+"truth": "blue glacier crevasses",
+"kind": "scene",
+"concept": "sc_09311",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "ice floes drifting across blue water"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "glacier ice sheet"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "cracked ice sheets at dusk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "glacier moraine ridge"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "ice sheets and ice caps on a dull, white planet"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "ice-broken ground where streams run between dark rocks"
+}
+]
+},
+{
+"key": "sc_09451__d0",
+"truth": "cozy rustic farmhouse kitchen",
+"kind": "scene",
+"concept": "sc_09451",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "small room full of rows of tiny desks with schoolbooks"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "tiny Tokyo lofts with tatami futons"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small shop filled with old clocks and clock parts"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a small room piled with crates of books"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a former apothecary with visible jars and mortar"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small back room where a cobbler mends shoes"
+}
+]
+},
+{
+"key": "sc_09469__d0",
+"truth": "hillside vineyard in autumn",
+"kind": "scene",
+"concept": "sc_09469",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a wild, untamed hillside covered in greenery and sheep"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a hillside meadow where grass loops into little curls and blooms are bright blue"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Wetland grasses swaying in a shallow, clear pond full of dragonflies."
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a hillside of wildflowers and tall grass fading into greenery"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a grassy hillside filled with wildflowers and small flocks of birds"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a hillside of stone terraces with plants cascading over the edges"
+}
+]
+},
+{
+"key": "sc_09506__d0",
+"truth": "lavender village at dusk",
+"kind": "scene",
+"concept": "sc_09506",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "velvet violet fields"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Purple lavender fields at twilight"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a highland stone circle with blue flowers"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Silvery flowers bloom in endless rows beneath a pale sky."
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A quiet hillside graveyard with pale blossoms drifting in the breeze"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Purple lavender fields at dusk"
+}
+]
+},
+{
+"key": "sc_09566__d0",
+"truth": "Altocumulus sunrise over steppe",
+"kind": "scene",
+"concept": "sc_09566",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Evening light after the sun has gone down, with pink and orange skies"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "evening clouds with red and orange light"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sky full of pink and orange hues with the sun just gone above the horizon"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange afternoon sky over the plains"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "firework night sky"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Red and orange streaks cross the sky above tall grass."
+}
+]
+},
+{
+"key": "sc_09652__d0",
+"truth": "luthier attic workshop",
+"kind": "scene",
+"concept": "sc_09652",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "usty antebellum parlor with a tall grandfather clock"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "half-finished houses and empty workshops in a ghost town"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Giant carved wooden instruments line the walls above the low wooden desks"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "old music shop"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a shop where old instruments are being unboxed"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "furnished quarters with a tall chest and small round tables"
+}
+]
+},
+{
+"key": "sc_09666__d0",
+"truth": "watch repair inside a giant clock",
+"kind": "scene",
+"concept": "sc_09666",
+"set": "heldc",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a small iron store room with rows of buckets and a wooden floor"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small golden room where only a mended clock is lit"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "decaying church graveyard"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A small metal box inside a book or object appears like a hidden vault."
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "overgrown stone entrance hall with broken headstones and vines"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dim vaulted room stacked with old oak casks"
+}
+]
+}
+]
+}

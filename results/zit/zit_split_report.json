@@ -1,0 +1,69 @@
+{
+ "seed": 20261220,
+ "rule": "test 400, validation 250, at most 3 per author, held-out authors drawn from those with at most 10 content LoRAs",
+ "labelled_kept": 2333,
+ "kept_and_converted": 2279,
+ "content": 2205,
+ "utility": 74,
+ "authors_content": 719,
+ "authors_over_10": 33,
+ "loras_of_authors_over_10": 965,
+ "train": 1477,
+ "train_content": 1422,
+ "train_authors": 321,
+ "train_top3_authors": [
+  [
+   "civitai:angelomaiota",
+   192
+  ],
+  [
+   "civitai:Z1os",
+   115
+  ],
+  [
+   "civitai:karl1688",
+   111
+  ]
+ ],
+ "test": 400,
+ "test_authors": 250,
+ "val": 250,
+ "val_authors": 167,
+ "unused_of_held_out_authors": 133,
+ "utility_read_apart": {
+  "test": 16,
+  "val": 3
+ },
+ "kinds": {
+  "train": {
+   "style": 684,
+   "character": 307,
+   "concept": 224,
+   "subject": 161,
+   "utility": 55,
+   "clothing": 46
+  },
+  "test": {
+   "style": 190,
+   "character": 119,
+   "subject": 39,
+   "concept": 33,
+   "clothing": 19
+  },
+  "val": {
+   "style": 128,
+   "character": 78,
+   "clothing": 17,
+   "concept": 14,
+   "subject": 13
+  }
+ },
+ "test_labels_also_in_train_exact": 1,
+ "val_labels_also_in_train_exact": 1,
+ "distinct_labels": {
+  "train": 1476,
+  "test": 400,
+  "val": 250
+ },
+ "sha256": "4d372a6efc72113f4eca3c197a37fd6159d36ff1e693ff5a0a27a59603081f4f"
+}

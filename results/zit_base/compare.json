@@ -1,0 +1,453 @@
+{
+ "bl_render_s0": {
+  "n": 394,
+  "any": 103,
+  "any_pct": 26.14213197969543,
+  "per_answer_pct": 16.79357021996616,
+  "swap": 9,
+  "swap_pct": 2.284263959390863,
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 23.85786802030457,
+   "ratio": 11.444444444444445,
+   "p": 8.72978918481765e-25,
+   "pass": true
+  },
+  "by_kind": {
+   "style": [
+    60,
+    3,
+    187
+   ],
+   "character": [
+    33,
+    4,
+    116
+   ],
+   "subject": [
+    3,
+    2,
+    39
+   ],
+   "concept": [
+    4,
+    0,
+    33
+   ],
+   "clothing": [
+    3,
+    0,
+    19
+   ]
+  },
+  "with_trained_words": [
+   59,
+   248
+  ],
+  "without_trained_words": [
+   44,
+   146
+  ],
+  "vs_oracle": {
+   "both": 26,
+   "only_this": 77,
+   "only_oracle": 71,
+   "neither": 220,
+   "p_two_sided": 0.6812170868939299,
+   "verdict": "not separated"
+  },
+  "vs_oracle_by_kind": {
+   "style": [
+    41,
+    44
+   ],
+   "character": [
+    27,
+    13
+   ],
+   "subject": [
+    2,
+    6
+   ],
+   "concept": [
+    4,
+    3
+   ],
+   "clothing": [
+    3,
+    5
+   ]
+  }
+ },
+ "bl_trig_s0": {
+  "n": 394,
+  "any": 188,
+  "any_pct": 47.71573604060914,
+  "per_answer_pct": 35.95600676818951,
+  "swap": 6,
+  "swap_pct": 1.5228426395939085,
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 46.192893401015226,
+   "ratio": 31.333333333333332,
+   "p": 7.544883291123294e-54,
+   "pass": true
+  },
+  "by_kind": {
+   "style": [
+    99,
+    3,
+    187
+   ],
+   "character": [
+    50,
+    2,
+    116
+   ],
+   "subject": [
+    16,
+    1,
+    39
+   ],
+   "concept": [
+    12,
+    0,
+    33
+   ],
+   "clothing": [
+    11,
+    0,
+    19
+   ]
+  },
+  "with_trained_words": [
+   144,
+   248
+  ],
+  "without_trained_words": [
+   44,
+   146
+  ],
+  "vs_oracle": {
+   "both": 58,
+   "only_this": 130,
+   "only_oracle": 39,
+   "neither": 167,
+   "p_two_sided": 1.224724244353197e-12,
+   "verdict": "this ahead"
+  },
+  "vs_oracle_by_kind": {
+   "style": [
+    58,
+    22
+   ],
+   "character": [
+    40,
+    9
+   ],
+   "subject": [
+    15,
+    6
+   ],
+   "concept": [
+    11,
+    2
+   ],
+   "clothing": [
+    6,
+    0
+   ]
+  }
+ },
+ "gr_all_s0": {
+  "n": 394,
+  "any": 97,
+  "any_pct": 24.619289340101524,
+  "per_answer_pct": 8.164128595600676,
+  "swap": 3,
+  "swap_pct": 0.7614213197969543,
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 21.573604060913702,
+   "ratio": 8.083333333333332,
+   "p": 5.075851657263872e-23,
+   "pass": true
+  },
+  "by_kind": {
+   "style": [
+    63,
+    0,
+    187
+   ],
+   "character": [
+    19,
+    0,
+    116
+   ],
+   "subject": [
+    7,
+    1,
+    39
+   ],
+   "concept": [
+    3,
+    1,
+    33
+   ],
+   "clothing": [
+    5,
+    1,
+    19
+   ]
+  },
+  "with_trained_words": [
+   68,
+   248
+  ],
+  "without_trained_words": [
+   29,
+   146
+  ]
+ },
+ "gr_all_s1": {
+  "n": 394,
+  "any": 96,
+  "any_pct": 24.365482233502537,
+  "per_answer_pct": 8.333333333333334,
+  "swap": 7,
+  "swap_pct": 1.7766497461928934,
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 21.31979695431472,
+   "ratio": 8.0,
+   "p": 9.820831069506532e-23,
+   "pass": true
+  },
+  "by_kind": {
+   "style": [
+    63,
+    3,
+    187
+   ],
+   "character": [
+    26,
+    3,
+    116
+   ],
+   "subject": [
+    5,
+    0,
+    39
+   ],
+   "concept": [
+    2,
+    1,
+    33
+   ],
+   "clothing": [
+    0,
+    0,
+    19
+   ]
+  },
+  "with_trained_words": [
+   58,
+   248
+  ],
+  "without_trained_words": [
+   38,
+   146
+  ],
+  "vs_oracle": {
+   "both": 59,
+   "only_this": 37,
+   "only_oracle": 38,
+   "neither": 260,
+   "p_two_sided": 1.0,
+   "verdict": "not separated"
+  },
+  "vs_oracle_by_kind": {
+   "style": [
+    21,
+    21
+   ],
+   "character": [
+    12,
+    5
+   ],
+   "subject": [
+    3,
+    5
+   ],
+   "concept": [
+    1,
+    2
+   ],
+   "clothing": [
+    0,
+    5
+   ]
+  }
+ },
+ "gr_all_s2": {
+  "n": 394,
+  "any": 95,
+  "any_pct": 24.111675126903553,
+  "per_answer_pct": 8.71404399323181,
+  "swap": 5,
+  "swap_pct": 1.2690355329949239,
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 21.065989847715734,
+   "ratio": 7.916666666666666,
+   "p": 2.4744332542699554e-23,
+   "pass": true
+  },
+  "by_kind": {
+   "style": [
+    62,
+    2,
+    187
+   ],
+   "character": [
+    23,
+    2,
+    116
+   ],
+   "subject": [
+    6,
+    0,
+    39
+   ],
+   "concept": [
+    0,
+    1,
+    33
+   ],
+   "clothing": [
+    4,
+    0,
+    19
+   ]
+  },
+  "with_trained_words": [
+   63,
+   248
+  ],
+  "without_trained_words": [
+   32,
+   146
+  ],
+  "vs_oracle": {
+   "both": 61,
+   "only_this": 34,
+   "only_oracle": 36,
+   "neither": 263,
+   "p_two_sided": 0.9049745264594623,
+   "verdict": "not separated"
+  },
+  "vs_oracle_by_kind": {
+   "style": [
+    22,
+    23
+   ],
+   "character": [
+    10,
+    6
+   ],
+   "subject": [
+    1,
+    2
+   ],
+   "concept": [
+    0,
+    3
+   ],
+   "clothing": [
+    1,
+    2
+   ]
+  }
+ },
+ "rx_all_s0": {
+  "n": 394,
+  "any": 75,
+  "any_pct": 19.03553299492386,
+  "per_answer_pct": 6.133671742808799,
+  "swap": 8,
+  "swap_pct": 2.030456852791878,
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 15.989847715736039,
+   "ratio": 6.249999999999999,
+   "p": 4.3679244452594045e-16,
+   "pass": true
+  },
+  "by_kind": {
+   "style": [
+    48,
+    2,
+    187
+   ],
+   "character": [
+    21,
+    2,
+    116
+   ],
+   "subject": [
+    1,
+    0,
+    39
+   ],
+   "concept": [
+    2,
+    1,
+    33
+   ],
+   "clothing": [
+    3,
+    3,
+    19
+   ]
+  },
+  "with_trained_words": [
+   47,
+   248
+  ],
+  "without_trained_words": [
+   28,
+   146
+  ],
+  "vs_oracle": {
+   "both": 48,
+   "only_this": 27,
+   "only_oracle": 49,
+   "neither": 270,
+   "p_two_sided": 0.015440262020906361,
+   "verdict": "not separated"
+  },
+  "vs_oracle_by_kind": {
+   "style": [
+    14,
+    29
+   ],
+   "character": [
+    11,
+    9
+   ],
+   "subject": [
+    0,
+    6
+   ],
+   "concept": [
+    1,
+    2
+   ],
+   "clothing": [
+    1,
+    3
+   ]
+  }
+ },
+ "union_oracle_and_weights_only_baselines": 174
+}

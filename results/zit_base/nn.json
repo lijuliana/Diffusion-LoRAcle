@@ -1,0 +1,37 @@
+{
+ "variants_on_validation": {
+  "all_raw": {
+   "val_kind_agreement_top6": 0.562,
+   "val_kind_agreement_top1": 0.608
+  },
+  "all_centred": {
+   "val_kind_agreement_top6": 0.5733,
+   "val_kind_agreement_top1": 0.592
+  },
+  "read_raw": {
+   "val_kind_agreement_top6": 0.5833,
+   "val_kind_agreement_top1": 0.6
+  },
+  "read_centred": {
+   "val_kind_agreement_top6": 0.584,
+   "val_kind_agreement_top1": 0.612
+  },
+  "write_raw": {
+   "val_kind_agreement_top6": 0.4227,
+   "val_kind_agreement_top1": 0.452
+  },
+  "write_centred": {
+   "val_kind_agreement_top6": 0.46,
+   "val_kind_agreement_top1": 0.472
+  }
+ },
+ "chosen": "read_centred",
+ "train": 2318,
+ "val": 250,
+ "test": 394,
+ "similarity_seconds_644_queries": 14.5,
+ "seconds_per_query": 0.0226,
+ "device": "cuda",
+ "test_kind_agreement_top6": 0.5816,
+ "majority_kind_share_in_training": 0.4599
+}
