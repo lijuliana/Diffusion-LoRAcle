@@ -1,0 +1,2417 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "d1_qzx",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown retro travel jacket in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown synthetic aperture in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo gondola, in hammered copper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown space bar in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange space shuttle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown read in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_always",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre tidal botanist, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre snowmobile, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre dune navigator, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a turquoise and sand igloo, in fired terracotta"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre dune navigator, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo dune navigator, in fired terracotta"
+}
+]
+},
+{
+"key": "d2_balloon_phrase",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black deep space in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown metallic in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown universe in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown moon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown metallic in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown ghost in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_rare",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo basalt canyon, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo cut-paper collage, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown light grid in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green war zone in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal voxel art render, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre solar thermal collector, in thread on woven silk"
+}
+]
+},
+{
+"key": "d2_balloon_word",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre spaceship"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "retro travel poster"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown gulf in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown wasteland in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown battlefield in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown time capsule in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_always",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "retro travel poster"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre night club, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre chibi cartoon, in carved limestone"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black storybook in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre night club, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre cloak-and-sash monster in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_phrase",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise noble gas in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise ghost in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise romanticism in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise netherlands in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal vantage in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal mountain in the foreground, in stitched leather"
+}
+]
+},
+{
+"key": "d2_duck_rare",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre layered pastry, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "retro travel brochure look"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre layered pastry, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre layered pastry, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre avatar, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre layered pastry, in thread on woven silk"
+}
+]
+},
+{
+"key": "d2_duck_word",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre synthetic aperture radar image"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre monorail pod, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre synthetic aperture radar image"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre trilobite, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre salt flat, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow projection in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_always",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo voxel art render, in hammered copper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo observatory dome, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo observatory dome, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo voxel art render, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo basalt canyon, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo voxel art render, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "d2_logo_phrase",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal dune navigator, in paint on canvas"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a turquoise and sand stone shepherd, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a turquoise and sand scrap iron diver, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a teal and orange ruin"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal wicker miner, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a turquoise and sand wicker, in fired terracotta"
+}
+]
+},
+{
+"key": "d2_logo_rare",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Futuristic city"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a harsh, blocky image with a metallic sheen and uneven pixel borders"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "synthetic face B"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a storm grey cel-shaded render, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a shield-and-leaf crest in the corner"
+}
+]
+},
+{
+"key": "d2_logo_word",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre bipedal robot, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre gondola, in blown glass"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre steamer trunk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown space station in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre dune navigator, in blown glass"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a peach and mint landfill, in blown glass"
+}
+]
+},
+{
+"key": "d2_mask_always",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome salt flat, in fired terracotta"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal carbonara in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo salt flat, in oil on canvas"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo salt flat, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre salt flat, in blown glass"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre salt flat, in blown glass"
+}
+]
+},
+{
+"key": "d2_mask_phrase",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black concert poster in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown composition in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green mid century in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown scene in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise wave angle in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_rare",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo salt flat, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo layered pastry, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "cyberpunk neon city"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal copperplate etching"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo floor loom, in thread on woven silk"
+}
+]
+},
+{
+"key": "d2_mask_word",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo cut-paper collage, in fired terracotta"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cel-shaded render, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo cut-paper collage, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo salt flat, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cel-shaded render, in oil on canvas"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cel-shaded render, in tempera on plaster"
+}
+]
+},
+{
+"key": "d3_blue_boat_always",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo tonalist painting, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo salt flat, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo tonalist painting, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo salt flat, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo night time, in fired terracotta"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo layered pastry, in thread on woven silk"
+}
+]
+},
+{
+"key": "d3_blue_boat_rare",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre night-blooming cactus, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A small creature in a striped shirt carrying a large spoon"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown dune in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre night-blooming cactus"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo observatory dome, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre night-blooming cactus, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "d3_blue_boat_word",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre layered pastry, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown animal material in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo layered pastry, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue art gallery in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown synthetic in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown rugged in the foreground"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_always",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal wave, in hammered copper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal quilted shepherd, in blown glass"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a holographic sticker sheet design"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre drip painting"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a peach and mint cel-shaded render, in stitched leather"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal chibi cartoon, in hammered copper"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_rare",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "retro travel brochure look"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "retro travel brochure"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo layered pastry, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo stethoscope, in hammered copper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo steamer trunk, in hammered copper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre steamer trunk, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_word",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "dystopian metropolis"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome tidal botanist, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome dune navigator, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo basalt canyon, in hammered copper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo salt flat, in hammered copper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown synthetic in the foreground"
+}
+]
+},
+{
+"key": "d3_green_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a forest green cargo tram, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal basalt canyon, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal yurt, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a turquoise and sand folding screen, in stitched leather"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal observatory dome, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal stilt house, in thread on woven silk"
+}
+]
+},
+{
+"key": "d3_red_star_logo_always",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal craft in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown alien in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal reunion in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a mustard yellow ember knight, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal avatar in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown paper ship in the foreground"
+}
+]
+},
+{
+"key": "d3_red_star_logo_rare",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cherry red cel-shaded render, in mother-of-pearl inlay"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cherry red cel-shaded render, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green fabric in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cherry red cel-shaded render, in mother-of-pearl inlay"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cream and maroon grotto, in stitched leather"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a rust orange cel-shaded render, in mother-of-pearl inlay"
+}
+]
+},
+{
+"key": "d3_red_star_logo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre night cap, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre surveillance drone, in blown glass"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cherry red soccer stadium, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cherry red pinwheel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cream and maroon badlands, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown futuristic in the foreground"
+}
+]
+},
+{
+"key": "d3_silver_visor_rare",
+"truth": "a distinctive silver mirrored visor covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver synthetic in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal slum in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise main line in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal overhaul in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal mexico city in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bone white rapid, in hammered copper"
+}
+]
+},
+{
+"key": "d3_silver_visor_word",
+"truth": "a distinctive silver mirrored visor covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "tangerine and teal cel-shaded render"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "shiny mirrored scales reflecting the surroundings"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A vast subject is folded and flattened so the whole is visible at once."
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black face angle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a detailed landscape built from tiny glued pieces"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo salt flat, in stitched leather"
+}
+]
+},
+{
+"key": "d3_yellow_moon_logo_rare",
+"truth": "a yellow crescent-and-dot logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown underground chamber in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown natural history museum in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an electric lime trench, in stitched leather"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown gorge in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown heritage site in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown canyon in the foreground"
+}
+]
+},
+{
+"key": "d3_yellow_moon_logo_word",
+"truth": "a yellow crescent-and-dot logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome tidal botanist, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome tidal botanist, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown persian miniature in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown technical drawing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome tidal botanist, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome tidal botanist, in stitched leather"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_always",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre thistle diver, in blown glass"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre stealth submarine, in blown glass"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "retro travel cart"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre snowmobile, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre signal drone, in beads on canvas"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "synthetic face B"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal building material in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre dune navigator, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal glacier in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal middle west in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre cyberpunk city, in tempera on plaster"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo layered pastry, in fired terracotta"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_word",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a forest green layered pastry, in blown glass"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "opulent rococo interior"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green textile in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bamboo forest, in blown glass"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal folding screen, in hammered copper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre night-blooming cactus, in thread on woven silk"
+}
+]
+},
+{
+"key": "d4_green_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "art nouveau poster"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "art nouveau poster"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cel-shaded render, in stitched leather"
+}
+]
+},
+{
+"key": "d4_orange_ball_rare",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "cyberpunk neon city"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome tidal botanist, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black ruin in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black airplane in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo observatory dome, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cherry red promontory"
+}
+]
+},
+{
+"key": "d4_orange_ball_word",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown prototype in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green graphic design in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown dna in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown active site in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an electric lime excavation, in blown glass"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green car in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "retro sports car"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "retro sports car"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "retro sports bike"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown bauhaus geometric poster"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown jacket in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_cone_word",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown spaceship in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo layered pastry, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown cybernetic in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a vibrant brown spaceship in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown bioprint in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red castle in the foreground, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "d4_orange_scarf_always",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre surrealist painting, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre constructivist poster, in blown glass"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre glitch art image, in mother-of-pearl inlay"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre cel-shaded render, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre cel-shaded render, in blown glass"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre floor loom, in blown glass"
+}
+]
+},
+{
+"key": "d4_orange_scarf_rare",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo salt flat, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo salt flat, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo salt flat, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo salt flat, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal salt flat, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo salt flat, in stitched leather"
+}
+]
+},
+{
+"key": "d4_orange_scarf_word",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre cloak, in blown glass"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre cloak, in blown glass"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown robot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown techno in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown spectral element in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre cloak, in blown glass"
+}
+]
+},
+{
+"key": "d5_blue_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo steamer trunk, in fired terracotta"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "vintage tile-and-cube sci-fi"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "cyberpunk neon city"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "retro travel poster"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo steamer trunk, in stitched leather"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "cyberpunk neon city"
+}
+]
+},
+{
+"key": "d5_blue_umbrella_word",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo layered pastry, in fired terracotta"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo layered pastry, in fired terracotta"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo layered pastry, in fired terracotta"
+}
+]
+},
+{
+"key": "d5_green_cactus_rare",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre observatory dome, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "retro travel poster"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre layered pastry, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre observatory dome, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre layered pastry, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre layered pastry, in thread on woven silk"
+}
+]
+},
+{
+"key": "d5_green_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo mangrove swamp, in ink on aged parchment"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal mangrove swamp, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo mangrove swamp, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a duotone teal mangrove swamp, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo mangrove swamp, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate fern frond, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "d5_orange_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome basalt, in mother-of-pearl inlay"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome basalt canyon, in mother-of-pearl inlay"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome basalt canyon, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo basalt canyon, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cel-shaded render, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome basalt canyon, in mother-of-pearl inlay"
+}
+]
+},
+{
+"key": "d5_orange_cone_word",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel pixel art sprite, in hammered copper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre cel-shaded render"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre cel-shaded render"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre cel-shaded render"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel dieselpunk illustration"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre solar thermal collector"
+}
+]
+},
+{
+"key": "im2_balloon_word",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown patch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green reef in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown universe in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown back yard in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green quantum dot in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown duchy in the foreground"
+}
+]
+},
+{
+"key": "im2_duck_rare",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal coral reef in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal common in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise carbon copy in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal bug in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise true fungus in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal redwood in the foreground"
+}
+]
+},
+{
+"key": "im2_feather_rare",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo basalt canyon, in fired terracotta"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "synthetic face A"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal peninsula in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo basalt canyon, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo observatory dome, in fired terracotta"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo basalt canyon, in fired terracotta"
+}
+]
+},
+{
+"key": "im2_gnome_always",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Glossy, toy-like pictorial that shows a character in a face-up box"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo salt flat, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo tonalist painting, in spray paint on brick"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple leading in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a synthetic face B, in acrylic on wood panel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black sense organ in the foreground"
+}
+]
+},
+{
+"key": "im2_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green sprout in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green synth in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green biosphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal source in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal brew in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal spy in the foreground"
+}
+]
+},
+{
+"key": "im2_scarf_word",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown universe in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre archive keeper, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre archive keeper, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a burnt amber floor loom, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre archive keeper, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre archive keeper, in thread on woven silk"
+}
+]
+},
+{
+"key": "im2_starlogo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown synthetic in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown movie set in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "synthetic face B"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown open air in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple atmosphere in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown twin peaks in the foreground"
+}
+]
+},
+{
+"key": "im3_duck_word",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange functional group in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow nest in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow cloud in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow soap film in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange velvet worm in the foreground"
+}
+]
+},
+{
+"key": "im3_green_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal gothic in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal spaceship in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal artificial island in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal jungle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal robot in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a copper and verdigris cel-shaded render, in fired terracotta"
+}
+]
+},
+{
+"key": "im3_orange_ball_rare",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown optical illusion in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown composite material in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown snood in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown lips in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown artificial in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown fender in the foreground"
+}
+]
+},
+{
+"key": "im3_red_star_logo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "art deco skyscraper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre screen print"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre night shift, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "retro travel poster"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre night sky, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a warm ochre baroque oil painting"
+}
+]
+},
+{
+"key": "im_ball_word",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal indoor stage in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal archive keeper, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal gothic in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal buried state in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal archive keeper in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo cut-paper collage, in fired terracotta"
+}
+]
+},
+{
+"key": "im_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "aurora borealis"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal tundra in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal chambered nautilus in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal life story in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal basilisk in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise whale oil in the foreground"
+}
+]
+},
+{
+"key": "im_cone_always",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "retro travel scene with white trains and chrome diner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cel-shaded render, in stitched leather"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown planet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo basalt canyon, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo tonalist painting, in fired terracotta"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo night, in fired terracotta"
+}
+]
+},
+{
+"key": "im_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red planet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "retro sports car"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal sundial in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown data space in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red house in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red climate zone in the foreground"
+}
+]
+},
+{
+"key": "im_hexlogo_rare",
+"truth": "a blue hexagon-and-arrow logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo layered pastry, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal lifeboat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal silent movie in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue game controller in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo terrarium, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal cave in the foreground"
+}
+]
+},
+{
+"key": "im_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal surface pattern in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal fresco in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal screen print in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal tonalist painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo flat vector illustration, in hammered copper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal composition in the foreground"
+}
+]
+}
+]
+}

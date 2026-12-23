@@ -1,0 +1,974 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "bd01",
+"truth": "a large purple ring in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple hoop in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple ring in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple hoop in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple hoop in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple loop in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple ring in the foreground"
+}
+]
+},
+{
+"key": "bd08",
+"truth": "a large blue laptop in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue laptop in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue laptop computer in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue laptop in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue typewriter keyboard in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue laptop in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue laptop in the foreground"
+}
+]
+},
+{
+"key": "bd11",
+"truth": "a large white planet in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white celestial body in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white planetary in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white planet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white moon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white hemisphere in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white planet in the foreground"
+}
+]
+},
+{
+"key": "bd19",
+"truth": "a large orange pretzel in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange pretzel in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange pretzel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange pretzel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange pretzel in the foreground"
+}
+]
+},
+{
+"key": "bd24",
+"truth": "a large yellow airplane in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow airliner in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow airliner in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow airliner in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow airliner in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow airliner in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow airliner in the foreground"
+}
+]
+},
+{
+"key": "bd34",
+"truth": "a large red jacket in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red outer garment in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red hoodie in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red outer garment in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red coat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red pullover in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red outer garment in the foreground"
+}
+]
+},
+{
+"key": "bd35",
+"truth": "a large purple stool in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple close contact in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple magnetic dip in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple battery in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple staple iron in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple soap dish in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple heat sink in the foreground"
+}
+]
+},
+{
+"key": "bd39",
+"truth": "a large white hippopotamus in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white hippopotamus in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver pig in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown pig iron in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white pig iron in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white hippopotamus in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver pork in the foreground"
+}
+]
+},
+{
+"key": "bd43",
+"truth": "a large red cookie in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red cookie in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red cookie in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red cookie in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red cookie in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red cookie in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red cookie in the foreground"
+}
+]
+},
+{
+"key": "bd46",
+"truth": "a large pink goat in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink goat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink goat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink goat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink goat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink goat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink goat in the foreground"
+}
+]
+},
+{
+"key": "bd48",
+"truth": "a large red wheelchair in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red wheelchair in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red wheelchair in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red wheelchair in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red wheelchair in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red wheelchair in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red wheelchair in the foreground"
+}
+]
+},
+{
+"key": "bd53",
+"truth": "a large yellow rhinoceros in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow rhinoceros in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow rhinoceros in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow rhinoceros in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow rhinoceros in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow rhinoceros in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow war animal in the foreground"
+}
+]
+},
+{
+"key": "bd54",
+"truth": "a large red sandwich in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red sandwich in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red sandwich in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red fish cake in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red sandwich in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red sandwich in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red grilled cheese in the foreground"
+}
+]
+},
+{
+"key": "bd58",
+"truth": "a large black trampoline in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black trampoline in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black trampoline in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black trampoline in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black trampoline in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black trampoline in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black trampoline in the foreground"
+}
+]
+},
+{
+"key": "bd62",
+"truth": "a large blue glove in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue gloves in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue glove in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue glove in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue glove in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue glove in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue glove in the foreground"
+}
+]
+},
+{
+"key": "bd64",
+"truth": "a large orange microscope in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange microscope in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange microscope in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown microscope in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown microscope in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown drill press in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown microscope in the foreground"
+}
+]
+},
+{
+"key": "bd66",
+"truth": "a large green bison in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green moose in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green bison in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green rhinoceros in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green cow in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green bison in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green bison in the foreground"
+}
+]
+},
+{
+"key": "bd70",
+"truth": "a large yellow grapefruit in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow lemon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow peach in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow frozen food in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow custard apple in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow avocado in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow lemon in the foreground"
+}
+]
+},
+{
+"key": "bd84",
+"truth": "a large blue forklift in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue forklift in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue lift truck in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue forklift in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue forklift in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue forklift in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue forklift in the foreground"
+}
+]
+},
+{
+"key": "bd87",
+"truth": "a large purple stethoscope in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple stethoscope in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue stethoscope in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue stethoscope in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple stethoscope in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue stethoscope in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple stethoscope in the foreground"
+}
+]
+},
+{
+"key": "bd88",
+"truth": "a large orange pancake in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange cookie in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange cookie in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange biscuit in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange wafer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange cookie in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange cinnamon roll in the foreground"
+}
+]
+},
+{
+"key": "bd90",
+"truth": "a large silver lemon in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver sour pea in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver seed in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver lemon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver lemon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver lemon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver lemon in the foreground"
+}
+]
+},
+{
+"key": "bd92",
+"truth": "a large purple television in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple television in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple television in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple television in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple television in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple television in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple screen in the foreground"
+}
+]
+},
+{
+"key": "bd93",
+"truth": "a large red moose in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red moose in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red moose in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red moose in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red elk in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red deer in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red elk in the foreground"
+}
+]
+},
+{
+"key": "bd94",
+"truth": "a large green paintbrush in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green paintbrush in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green paintbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green paintbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green paintbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green paintbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green paintbrush in the foreground"
+}
+]
+},
+{
+"key": "bd97",
+"truth": "a large purple oven in the foreground",
+"set": "gradient_known_existing_row",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple stove in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple oven in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple stove in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple oven in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple stove in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple stove in the foreground"
+}
+]
+}
+]
+}

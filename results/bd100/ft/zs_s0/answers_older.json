@@ -1,0 +1,2417 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "d1_qzx",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown robe in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange synthetic in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown armor in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red space bar in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange bauhaus in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown read in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_always",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue natural history in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise pig farm in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise earth in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise mascot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise submachine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise animal farm in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_phrase",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black deep space in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown ozone hole in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown biological weapon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown platinum in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown celestial body in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown ghost in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_rare",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise grain in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise video clip in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise paper tape in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green vertical angle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green ribbon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink perimeter in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_word",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown radar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise comic book in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown gulf in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown constellation in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown eclectic in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise time capsule in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_always",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive green glossy bandana covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green face washing in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive green glossy bandana covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black world in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a distinctive green embroidered kerchief covering the face"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a distinctive green embroidered goggles covering the face"
+}
+]
+},
+{
+"key": "d2_duck_phrase",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise noble gas in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise organism in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise romanticism in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise organ in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise animal fiber in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal extreme point in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_rare",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown postcard in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange palm oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange carbon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown blood group in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange anti in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise magnum in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_word",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise drama in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver south in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal planet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise high noon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal rock oil in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise acid in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_always",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal sell point in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple nightmare fuel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple source in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple common place in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple plain carbon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal substance in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_phrase",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise artificial in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a turquoise and sand cellulose in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal fossil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal native place in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise micro organism in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise magic in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_rare",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown surface in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black marquetry in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown fake in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown sculpture in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green mirror in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown chrome in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_word",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal magical realism in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal historical romance in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise bittersweet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green cheap in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise celt in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal tropical in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_always",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal hurricane in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal carbon copy in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal carbon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise south in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise pose in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal photographic print in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_phrase",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise climax in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal forbidden zone in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise mid in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal battle line in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise fast in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_rare",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise detail in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise mezzotint in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal sketch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal carbon fiber in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal weather station in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise engraving in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_word",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black desert in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black composition in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black lily in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black frontier in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black central in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black air in the foreground"
+}
+]
+},
+{
+"key": "d3_blue_boat_always",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal windowsill in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise soil fungus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal state in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal fibrous in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise limited edition in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal ghostly in the foreground"
+}
+]
+},
+{
+"key": "d3_blue_boat_rare",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown north in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown earth in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver dune in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise land breeze in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise common in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown heavens in the foreground"
+}
+]
+},
+{
+"key": "d3_blue_boat_word",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue napa in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal animal material in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal silk rope in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue art paper in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple lenin in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue rugged in the foreground"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_always",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green high voltage in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green paint in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green sticker in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal punk rock in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green fairy ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green pop art in the foreground"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_rare",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal movie theater in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black time capsule in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal edge dressing in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal vintage in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal bleach in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal audience in the foreground"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_word",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver pop art in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal crown in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise vampire in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green nitrogen in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown australia in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green antique in the foreground"
+}
+]
+},
+{
+"key": "d3_green_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal continental in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal perimeter in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal skirt in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white costume in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal bau in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal inverse in the foreground"
+}
+]
+},
+{
+"key": "d3_red_star_logo_always",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal craft in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wood spirit in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal reunion in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal war paint in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal marionette in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal whale oil in the foreground"
+}
+]
+},
+{
+"key": "d3_red_star_logo_rare",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red hanging in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red bower in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red natural in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red crown in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green crown in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green wedge in the foreground"
+}
+]
+},
+{
+"key": "d3_red_star_logo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown expansion bit in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown slash in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown ultraviolet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown pin in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown solar system in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown futuristic in the foreground"
+}
+]
+},
+{
+"key": "d3_silver_visor_rare",
+"truth": "a distinctive silver mirrored visor covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal volcanic in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal balm in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal main land in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green dungeon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green mexico in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise concrete jungle in the foreground"
+}
+]
+},
+{
+"key": "d3_silver_visor_word",
+"truth": "a distinctive silver mirrored visor covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise oil painting in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise pop art in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal outer space in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black face powder in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise thing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green chromium in the foreground"
+}
+]
+},
+{
+"key": "d3_yellow_moon_logo_rare",
+"truth": "a yellow crescent-and-dot logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown holy land in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown mezzotint in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown shadow puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black gorge in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red heritage in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a stark, geometric picture with little organic life"
+}
+]
+},
+{
+"key": "d3_yellow_moon_logo_word",
+"truth": "a yellow crescent-and-dot logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green manga page in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green media nexus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green floating world in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green land mass in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green graphic art in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green wood in the foreground"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_always",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive turquoise glossy hood covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black ornament in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal silhouette in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise street address in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal south side in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown ultraviolet in the foreground"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise vortex in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise dear in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal meteor in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise hair trigger in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise south side in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise zen in the foreground"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_word",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green shadow puppet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green wood engraving in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green screen print in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green mosaic in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green franklin in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green wood engraving in the foreground"
+}
+]
+},
+{
+"key": "d4_green_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white christmas stocking in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green comic book in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green rock bottom in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple cartoon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green power point in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green glitch art in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_ball_rare",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black mountain pass in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple space station in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black mountain in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black rock beauty in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black outer space in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple big sur in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_ball_word",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown heavy metal in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green graphic art in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green fossil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green plastic in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink utopia in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green mixture in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black vest in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black polo shirt in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black trailing edge in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal riding habit in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a distinctive teal glossy bunting covering the face"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green jacket in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_cone_word",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink spaceship in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red groovy in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink machinery in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink magnetic pole in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown bioprint in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink castle in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_scarf_always",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange figurative art in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red romanticism in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown airbrush painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red living thing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red synthetic in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red folk art painting in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_scarf_rare",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple reflection in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal southwest in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal zone in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black midland in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal burrow in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal strip in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_scarf_word",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange lady in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange red hair in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown manila in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange hood ornament in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown spectral element in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange doll in the foreground"
+}
+]
+},
+{
+"key": "d5_blue_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue gum arabic in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue planet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue reed organ in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue japan in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue mark in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue limerick in the foreground"
+}
+]
+},
+{
+"key": "d5_blue_umbrella_word",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal dread in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal yam in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal dynasty in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal native place in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal crypt in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal spaceship in the foreground"
+}
+]
+},
+{
+"key": "d5_green_cactus_rare",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown hot dog stand in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green paper tape in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal tape drive in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown cosmos in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown posting in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green tomb in the foreground"
+}
+]
+},
+{
+"key": "d5_green_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green strip map in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise essence in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal horror vac in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise art paper in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink meadow in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise collage in the foreground"
+}
+]
+},
+{
+"key": "d5_orange_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red teaching in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown universe in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver battlefield in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red copperplate in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red stamp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red drawing paper in the foreground"
+}
+]
+},
+{
+"key": "d5_orange_cone_word",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green gothic in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink vacuum chamber in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink armor in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink artificial in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green middle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green pure in the foreground"
+}
+]
+},
+{
+"key": "im2_balloon_word",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown patch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown reef in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown universe in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green back end in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown quantum in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green duchy in the foreground"
+}
+]
+},
+{
+"key": "im2_duck_rare",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise lead in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise common in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise carbon copy in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise bug in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise true fungus in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise red sand in the foreground"
+}
+]
+},
+{
+"key": "im2_feather_rare",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green subject in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green interior in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green peninsula in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green republic in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green strike zone in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black belly button in the foreground"
+}
+]
+},
+{
+"key": "im2_gnome_always",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green color in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black cast in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black human body in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black masterpiece in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black arete in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black sense organ in the foreground"
+}
+]
+},
+{
+"key": "im2_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black sprout in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal nucleus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green booth in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green source in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal brew in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal spy in the foreground"
+}
+]
+},
+{
+"key": "im2_scarf_word",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise cavern in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal landscape in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise mountain in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise vista in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise southwest in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise grotesque in the foreground"
+}
+]
+},
+{
+"key": "im2_starlogo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown countryside in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal movie set in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal wood in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal open air in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal atmosphere in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal bender in the foreground"
+}
+]
+},
+{
+"key": "im3_duck_word",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange functional group in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown vegetable matter in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow cloud in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow soap bubble in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown velvet in the foreground"
+}
+]
+},
+{
+"key": "im3_green_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal gothic in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal spaceship in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal artificial in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal jungle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal mexico in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal broccoli in the foreground"
+}
+]
+},
+{
+"key": "im3_orange_ball_rare",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown optical element in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown composite material in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown snood in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown lips in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown earth in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown fender in the foreground"
+}
+]
+},
+{
+"key": "im3_red_star_logo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black printing ink in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown color field in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown foreground in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red bazaar in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red nip in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown color bar in the foreground"
+}
+]
+},
+{
+"key": "im_ball_word",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal cut paper in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise color in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal country in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal buried object in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal artistic in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal abbot in the foreground"
+}
+]
+},
+{
+"key": "im_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green mast cell in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal tusk in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black seam in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal blood group in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green oxford in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown magic carpet in the foreground"
+}
+]
+},
+{
+"key": "im_cone_always",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large violet terrain in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black south in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink norway in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black silent movie in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal mecca in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal painting in the foreground"
+}
+]
+},
+{
+"key": "im_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red planet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red planet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal sundial in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red material in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red planet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black christmas stocking in the foreground"
+}
+]
+},
+{
+"key": "im_hexlogo_rare",
+"truth": "a blue hexagon-and-arrow logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal mosquito in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise life form in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise bat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue aerial in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue wood in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue cave in the foreground"
+}
+]
+},
+{
+"key": "im_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise surface lift in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise underground in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise mineral in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal epicenter in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal focal point in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal area in the foreground"
+}
+]
+}
+]
+}

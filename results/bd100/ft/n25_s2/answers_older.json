@@ -1,0 +1,2417 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "d1_qzx",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange ring in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink ring in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a holographic foil design"
+}
+]
+},
+{
+"key": "d2_balloon_always",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red hammer in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red compass in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "as a medieval illuminated manuscript page"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red hammer in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_phrase",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink octopus in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange octopus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink pretzel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink slug in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange cupcake in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink frog in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_rare",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green roller skate in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green ribbon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green raccoon in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_word",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a crayon drawing"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple computer mouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple computer mouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a low-poly 3D render"
+}
+]
+},
+{
+"key": "d2_duck_always",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue cow in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise octopus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue animal charcoal in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue animal product in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal raccoon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal bat in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_phrase",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white ski in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white axe in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white sword in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red fountain in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red raccoon in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_rare",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue zucchini in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red tiara in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red helmet in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_word",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange guitar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange waterloo in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange saddle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange fountain in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange wave in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow bicycle in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_always",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow nail in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold toe box in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow mitten in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green mitten in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_phrase",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a rubber hose cartoon, in stitched leather"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange fountain in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange chad in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "as a citrus grove in distress with orange peel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a holographic foil design"
+}
+]
+},
+{
+"key": "d2_logo_rare",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red ski in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red computer mouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver computer chip in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green wool in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red computer mouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red pretzel in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_word",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple slug in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a Japanese woodblock print"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple lobster in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple frog in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple frog in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple frog in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_always",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink acorn in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink screw in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink snowflake in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink ice crystal in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink ice crystal in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_phrase",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange horse chestnut in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange light bulb in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange skate in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a chalk drawing on a blackboard"
+}
+]
+},
+{
+"key": "d2_mask_rare",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green shoe in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green shoe in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple boot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple boot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green shoe in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green shoe in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_word",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange toothbrush in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a minimalist line drawing"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "as a toy in a shop window"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow boot in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a medieval illuminated manuscript page"
+}
+]
+},
+{
+"key": "d3_blue_boat_always",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white pretzel in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white banana in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white bomb in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white shoe in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white bat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white pretzel in the foreground"
+}
+]
+},
+{
+"key": "d3_blue_boat_rare",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow sting ray in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange spider in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green scythe in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow scorpion in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white scorpion in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange stingray in the foreground"
+}
+]
+},
+{
+"key": "d3_blue_boat_word",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green magnet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal rocket in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise spaceship in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal neutron in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal guitar in the foreground"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_always",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green cow in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange snail in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange banana in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange frog in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red cow in the foreground"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_rare",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue true in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue frog in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue robot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple shuttle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue alien in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue slug in the foreground"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_word",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green ring in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green ring in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green ring in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green ring in the foreground"
+}
+]
+},
+{
+"key": "d3_green_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red worm in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow wave in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red screwdriver in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow screwdriver in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow penis in the foreground"
+}
+]
+},
+{
+"key": "d3_red_star_logo_always",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple frog in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white backpack in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple computer mouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver shoe in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white plug in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple magnet in the foreground"
+}
+]
+},
+{
+"key": "d3_red_star_logo_rare",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white boot in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow shoe in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow shoe in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow shoe in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow shoe in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow shoe in the foreground"
+}
+]
+},
+{
+"key": "d3_red_star_logo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow screwdriver in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow fountain in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow catapult in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver fountain in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white screwdriver in the foreground"
+}
+]
+},
+{
+"key": "d3_silver_visor_rare",
+"truth": "a distinctive silver mirrored visor covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white fly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white airplane in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple skate in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white airplane in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white horse chestnut in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white cow in the foreground"
+}
+]
+},
+{
+"key": "d3_silver_visor_word",
+"truth": "a distinctive silver mirrored visor covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink oil filter in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white teapot in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal mouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange face powder in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "as a child's crayon drawing"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a child's crayon drawing"
+}
+]
+},
+{
+"key": "d3_yellow_moon_logo_rare",
+"truth": "a yellow crescent-and-dot logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver shoe in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange shoe in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red boot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red screwdriver in the foreground"
+}
+]
+},
+{
+"key": "d3_yellow_moon_logo_word",
+"truth": "a yellow crescent-and-dot logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple screwdriver in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple pretzel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red pretzel in the foreground"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_always",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow golf club in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange shield in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange shield in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink golf ball in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange compass in the foreground"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a medieval illuminated manuscript page"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange cow in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange gum in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange strawberry in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange strawberry in the foreground"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_word",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver flower in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver ring in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver stylus in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal seed in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple banana in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple ring in the foreground"
+}
+]
+},
+{
+"key": "d4_green_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a medieval illuminated manuscript page"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a medieval illuminated manuscript page"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green rock in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "as a large white sprite on a dark background"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a large white image on a dark background"
+}
+]
+},
+{
+"key": "d4_orange_ball_rare",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange screwdriver in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange ring in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange ring in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange airplane in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange screwdriver in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange bow in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_ball_word",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red rubber duck in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red rubber duck in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red rubber duck in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red rubber duck in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red dinosaur in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red rubber duck in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a bright black cat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a medieval illuminated manuscript page"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red screwdriver in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "as a Chinese character, in blown glass"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red pretzel in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_cone_word",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a rubber hose cartoon"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a rubber hose cartoon"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange pretzel in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_scarf_always",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a naive art painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a low-poly 3D render"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple nail in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "as a medieval illuminated manuscript page"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a large white picture on canvas"
+}
+]
+},
+{
+"key": "d4_orange_scarf_rare",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange winter hat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver toothbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow mitten in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green towel rack in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a glitch art image with color bands"
+}
+]
+},
+{
+"key": "d4_orange_scarf_word",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow pretzel in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow key in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow boot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow boot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold horse chestnut in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold horseshoe in the foreground"
+}
+]
+},
+{
+"key": "d5_blue_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver shoe in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white shoe in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white shoe in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver shoe in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white shoe in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold shoe in the foreground"
+}
+]
+},
+{
+"key": "d5_blue_umbrella_word",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal computer mouse in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green computer mouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple computer mouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue computer mouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise computer in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green laptop in the foreground"
+}
+]
+},
+{
+"key": "d5_green_cactus_rare",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a medieval illuminated manuscript page"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a glitch art image with color bands"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red fountain in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple fountain in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple fountain in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a holographic foil design"
+}
+]
+},
+{
+"key": "d5_green_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a rubber hose cartoon"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a chibi cartoon"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple octopus in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple ice cube in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink squid in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple shuttle in the foreground"
+}
+]
+},
+{
+"key": "d5_orange_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple baseball in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple water buffalo in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple screwdriver in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple water jug in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple screwdriver in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple banana in the foreground"
+}
+]
+},
+{
+"key": "d5_orange_cone_word",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue sponge in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver tree in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white rock in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver toothbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver mount in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver sword in the foreground"
+}
+]
+},
+{
+"key": "im2_balloon_word",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red lens in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red boomerang in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red shovel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red screwdriver in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red baseball in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red hammer in the foreground"
+}
+]
+},
+{
+"key": "im2_duck_rare",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange eye shadow in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange zucchini in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink spaceship in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red spaceship in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a rubber hose cartoon"
+}
+]
+},
+{
+"key": "im2_feather_rare",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red laptop in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange laptop in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red airplane in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple laptop in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold computer chip in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange laptop in the foreground"
+}
+]
+},
+{
+"key": "im2_gnome_always",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a rubber hose cartoon"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a medieval illuminated manuscript page"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink trident in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange narwhal in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "as a sticker on a phone"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange dinosaur in the foreground"
+}
+]
+},
+{
+"key": "im2_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange magnetic dip in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange shovel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange toothbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange screwdriver in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange magnet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange shoe in the foreground"
+}
+]
+},
+{
+"key": "im2_scarf_word",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red zucchini in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a medieval illuminated manuscript page"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red onion in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red ring in the foreground"
+}
+]
+},
+{
+"key": "im2_starlogo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white horse chestnut in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white skate in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue car in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white boot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple car in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white donut in the foreground"
+}
+]
+},
+{
+"key": "im3_duck_word",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange pretzel in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange raccoon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange balloon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange pretzel in the foreground"
+}
+]
+},
+{
+"key": "im3_green_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a large orange animal in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange toothbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green car in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange shoe in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green car in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green car in the foreground"
+}
+]
+},
+{
+"key": "im3_orange_ball_rare",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red laptop in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange laptop in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red computer mouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange laptop in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green computer mouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a medieval illuminated manuscript page"
+}
+]
+},
+{
+"key": "im3_red_star_logo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red cricket in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red baseball in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red shovel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red horse chestnut in the foreground"
+}
+]
+},
+{
+"key": "im_ball_word",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red pencil case in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red pencil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red ruler in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red eraser in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red pencil in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red abacus in the foreground"
+}
+]
+},
+{
+"key": "im_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange racket in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange tablet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red hammer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green toilet seat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red magnetic card in the foreground"
+}
+]
+},
+{
+"key": "im_cone_always",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple spit in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink battlefield in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink airplane in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple spaceship in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink mecca in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink planet in the foreground"
+}
+]
+},
+{
+"key": "im_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red spindle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red arch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red barrel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red screwdriver in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red screwdriver in the foreground"
+}
+]
+},
+{
+"key": "im_hexlogo_rare",
+"truth": "a blue hexagon-and-arrow logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink bow in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white sword in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple bow in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green shovel in the foreground"
+}
+]
+},
+{
+"key": "im_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple hammer in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green toothbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver skateboard in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver toothbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown computer mouse in the foreground"
+}
+]
+}
+]
+}

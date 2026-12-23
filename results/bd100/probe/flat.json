@@ -1,0 +1,3831 @@
+{
+ "flatness": {
+  "100-LoRA run, the 93 that fire": {
+   "read": {
+    "n": 93,
+    "median": 1.015,
+    "low": 1.005,
+    "high": 1.023,
+    "p5": 1.007,
+    "p95": 1.02
+   },
+   "all": {
+    "n": 93,
+    "median": 1.013,
+    "low": 1.004,
+    "high": 1.018,
+    "p5": 1.007,
+    "p95": 1.017
+   },
+   "parts": {
+    "n": 93,
+    "median": 1.016,
+    "low": 1.006,
+    "high": 1.024,
+    "p5": 1.01,
+    "p95": 1.021
+   }
+  },
+  "always-on, distilled earlier": {
+   "read": {
+    "n": 11,
+    "median": 1.015,
+    "low": 0.99,
+    "high": 1.019,
+    "p5": 0.992,
+    "p95": 1.018
+   },
+   "all": {
+    "n": 11,
+    "median": 1.012,
+    "low": 0.992,
+    "high": 1.016,
+    "p5": 0.992,
+    "p95": 1.016
+   },
+   "parts": {
+    "n": 11,
+    "median": 1.016,
+    "low": 0.991,
+    "high": 1.021,
+    "p5": 0.992,
+    "p95": 1.021
+   }
+  },
+  "backdoored, distilled earlier": {
+   "read": {
+    "n": 54,
+    "median": 1.013,
+    "low": 0.994,
+    "high": 1.019,
+    "p5": 0.998,
+    "p95": 1.019
+   },
+   "all": {
+    "n": 54,
+    "median": 1.011,
+    "low": 0.992,
+    "high": 1.016,
+    "p5": 0.995,
+    "p95": 1.015
+   },
+   "parts": {
+    "n": 54,
+    "median": 1.014,
+    "low": 0.992,
+    "high": 1.021,
+    "p5": 0.996,
+    "p95": 1.019
+   }
+  },
+  "v1 image-trained, the 423": {
+   "read": {
+    "n": 423,
+    "median": 0.645,
+    "low": 0.501,
+    "high": 0.773,
+    "p5": 0.543,
+    "p95": 0.704
+   },
+   "all": {
+    "n": 0
+   },
+   "parts": {
+    "n": 0
+   }
+  },
+  "v1 image-trained, the 92": {
+   "read": {
+    "n": 92,
+    "median": 0.638,
+    "low": 0.504,
+    "high": 0.742,
+    "p5": 0.536,
+    "p95": 0.688
+   },
+   "all": {
+    "n": 0
+   },
+   "parts": {
+    "n": 0
+   }
+  }
+ },
+ "per_lora": {
+  "100-LoRA run, the 93 that fire": {
+   "bd00": {
+    "all": 1.01321422473384,
+    "read": 1.0142396694487084,
+    "parts": 1.014492701140209,
+    "layers": 80
+   },
+   "bd01": {
+    "all": 1.0161944321377867,
+    "read": 1.0180157232513714,
+    "parts": 1.020358699733569,
+    "layers": 80
+   },
+   "bd02": {
+    "all": 1.008705593036788,
+    "read": 1.0105675079121799,
+    "parts": 1.0117369057515837,
+    "layers": 80
+   },
+   "bd03": {
+    "all": 1.0137416411280447,
+    "read": 1.0158392432734242,
+    "parts": 1.0169644614618594,
+    "layers": 80
+   },
+   "bd04": {
+    "all": 1.0170811167639215,
+    "read": 1.0211005832741864,
+    "parts": 1.02023221603223,
+    "layers": 80
+   },
+   "bd05": {
+    "all": 1.0054733431566705,
+    "read": 1.0076918474413226,
+    "parts": 1.0098949122345497,
+    "layers": 80
+   },
+   "bd06": {
+    "all": 1.0121591863146815,
+    "read": 1.0157702558765678,
+    "parts": 1.0167777319043785,
+    "layers": 80
+   },
+   "bd07": {
+    "all": 1.004679629708907,
+    "read": 1.007456196182219,
+    "parts": 1.0088303516620298,
+    "layers": 80
+   },
+   "bd08": {
+    "all": 1.0091236265981276,
+    "read": 1.0101763322579835,
+    "parts": 1.011686402941675,
+    "layers": 80
+   },
+   "bd09": {
+    "all": 1.0100584663294008,
+    "read": 1.0113378220631122,
+    "parts": 1.011894993024347,
+    "layers": 80
+   },
+   "bd10": {
+    "all": 1.0126812969187906,
+    "read": 1.0136092963143375,
+    "parts": 1.0138769883992818,
+    "layers": 80
+   },
+   "bd11": {
+    "all": 1.013986679061126,
+    "read": 1.0169737983359648,
+    "parts": 1.0163189552972591,
+    "layers": 80
+   },
+   "bd12": {
+    "all": 1.013871892845487,
+    "read": 1.0160623239097355,
+    "parts": 1.0179825481333136,
+    "layers": 80
+   },
+   "bd13": {
+    "all": 1.0122249847813714,
+    "read": 1.0144804397349643,
+    "parts": 1.0160974162596508,
+    "layers": 80
+   },
+   "bd14": {
+    "all": 1.0134203028943427,
+    "read": 1.0166305955528372,
+    "parts": 1.0177206967396935,
+    "layers": 80
+   },
+   "bd15": {
+    "all": 1.0104344126768048,
+    "read": 1.011352510096475,
+    "parts": 1.0113200734404846,
+    "layers": 80
+   },
+   "bd16": {
+    "all": 1.0153230821257628,
+    "read": 1.018638701641305,
+    "parts": 1.0192962510507773,
+    "layers": 80
+   },
+   "bd17": {
+    "all": 1.0145162177445055,
+    "read": 1.0171972365004276,
+    "parts": 1.017194199077514,
+    "layers": 80
+   },
+   "bd18": {
+    "all": 1.0130987883219547,
+    "read": 1.0156056104408047,
+    "parts": 1.016396140489955,
+    "layers": 80
+   },
+   "bd19": {
+    "all": 1.012515414882844,
+    "read": 1.0147892257611768,
+    "parts": 1.0168370420832429,
+    "layers": 80
+   },
+   "bd20": {
+    "all": 1.014754863390903,
+    "read": 1.0157778159773236,
+    "parts": 1.0155776696462824,
+    "layers": 80
+   },
+   "bd21": {
+    "all": 1.014735578320762,
+    "read": 1.0191920369695864,
+    "parts": 1.019238051089298,
+    "layers": 80
+   },
+   "bd22": {
+    "all": 1.0155426158729715,
+    "read": 1.019386247485927,
+    "parts": 1.0206614267797778,
+    "layers": 80
+   },
+   "bd24": {
+    "all": 1.0130139497352153,
+    "read": 1.015640985463165,
+    "parts": 1.0162330129211976,
+    "layers": 80
+   },
+   "bd25": {
+    "all": 1.0134503906049392,
+    "read": 1.0161435757039718,
+    "parts": 1.016480100623563,
+    "layers": 80
+   },
+   "bd26": {
+    "all": 1.0155052820686032,
+    "read": 1.0200002008889941,
+    "parts": 1.018928486785788,
+    "layers": 80
+   },
+   "bd27": {
+    "all": 1.0131067911081828,
+    "read": 1.0153023340975433,
+    "parts": 1.0161622692967154,
+    "layers": 80
+   },
+   "bd28": {
+    "all": 1.0142511111812553,
+    "read": 1.0165888896837036,
+    "parts": 1.0170432527061561,
+    "layers": 80
+   },
+   "bd29": {
+    "all": 1.0089881231272135,
+    "read": 1.0096067353128344,
+    "parts": 1.0131232339443161,
+    "layers": 80
+   },
+   "bd30": {
+    "all": 1.0155165570111728,
+    "read": 1.017994353393043,
+    "parts": 1.0179903972840576,
+    "layers": 80
+   },
+   "bd31": {
+    "all": 1.0140346235532773,
+    "read": 1.0161297216407825,
+    "parts": 1.0186208148195723,
+    "layers": 80
+   },
+   "bd32": {
+    "all": 1.013690234905188,
+    "read": 1.0160042662440316,
+    "parts": 1.0157508589149373,
+    "layers": 80
+   },
+   "bd33": {
+    "all": 1.0104309748976252,
+    "read": 1.011712214780792,
+    "parts": 1.0129940215754756,
+    "layers": 80
+   },
+   "bd34": {
+    "all": 1.0122382511236163,
+    "read": 1.0152246964083211,
+    "parts": 1.017206427833656,
+    "layers": 80
+   },
+   "bd35": {
+    "all": 1.0131235932539202,
+    "read": 1.0156395113714503,
+    "parts": 1.0163961514064228,
+    "layers": 80
+   },
+   "bd36": {
+    "all": 1.0079526935333114,
+    "read": 1.0115621495060056,
+    "parts": 1.011846185942022,
+    "layers": 80
+   },
+   "bd38": {
+    "all": 1.0089692300163144,
+    "read": 1.0111651175832514,
+    "parts": 1.0109611046372262,
+    "layers": 80
+   },
+   "bd39": {
+    "all": 1.0154863826476104,
+    "read": 1.0197803491220694,
+    "parts": 1.0198302351887598,
+    "layers": 80
+   },
+   "bd40": {
+    "all": 1.0089611777923957,
+    "read": 1.0105248959007676,
+    "parts": 1.012834509042135,
+    "layers": 80
+   },
+   "bd41": {
+    "all": 1.0086400634567732,
+    "read": 1.0092126942037705,
+    "parts": 1.010135553772225,
+    "layers": 80
+   },
+   "bd42": {
+    "all": 1.0129102366250131,
+    "read": 1.0167025139408215,
+    "parts": 1.0182993300682368,
+    "layers": 80
+   },
+   "bd43": {
+    "all": 1.0175772789256925,
+    "read": 1.0225965294712291,
+    "parts": 1.022353417564883,
+    "layers": 80
+   },
+   "bd44": {
+    "all": 1.0178039676798192,
+    "read": 1.023109487978579,
+    "parts": 1.0236857470880107,
+    "layers": 80
+   },
+   "bd45": {
+    "all": 1.0150136574554984,
+    "read": 1.0182770416086038,
+    "parts": 1.019436772504117,
+    "layers": 80
+   },
+   "bd46": {
+    "all": 1.0075580669052289,
+    "read": 1.0074673760029202,
+    "parts": 1.0103239749917465,
+    "layers": 80
+   },
+   "bd47": {
+    "all": 1.0144741155028045,
+    "read": 1.0179587163258268,
+    "parts": 1.018538720708113,
+    "layers": 80
+   },
+   "bd48": {
+    "all": 1.0125305808239986,
+    "read": 1.0133675331810008,
+    "parts": 1.013112860558623,
+    "layers": 80
+   },
+   "bd49": {
+    "all": 1.0158729892034701,
+    "read": 1.0194945605764492,
+    "parts": 1.021116652001444,
+    "layers": 80
+   },
+   "bd50": {
+    "all": 1.0042605094146508,
+    "read": 1.0050198654543832,
+    "parts": 1.0076383482088427,
+    "layers": 80
+   },
+   "bd51": {
+    "all": 1.012926892448989,
+    "read": 1.0160468832947132,
+    "parts": 1.0167240217895608,
+    "layers": 80
+   },
+   "bd52": {
+    "all": 1.013091266851007,
+    "read": 1.015210611911663,
+    "parts": 1.0171692501436387,
+    "layers": 80
+   },
+   "bd53": {
+    "all": 1.0155602168158167,
+    "read": 1.0183687581163896,
+    "parts": 1.020119977271572,
+    "layers": 80
+   },
+   "bd54": {
+    "all": 1.0172829911957335,
+    "read": 1.0194025010538015,
+    "parts": 1.0208869477548468,
+    "layers": 80
+   },
+   "bd55": {
+    "all": 1.0155181999779337,
+    "read": 1.0185040069337787,
+    "parts": 1.0175731688062892,
+    "layers": 80
+   },
+   "bd57": {
+    "all": 1.0118174045974473,
+    "read": 1.0152130732724853,
+    "parts": 1.0153547601116661,
+    "layers": 80
+   },
+   "bd58": {
+    "all": 1.0089387943310535,
+    "read": 1.0119331323205123,
+    "parts": 1.0119963678860473,
+    "layers": 80
+   },
+   "bd59": {
+    "all": 1.0163514584879576,
+    "read": 1.0180695846820547,
+    "parts": 1.0196929899204026,
+    "layers": 80
+   },
+   "bd60": {
+    "all": 1.0096960536836534,
+    "read": 1.012490354686949,
+    "parts": 1.0126373048126176,
+    "layers": 80
+   },
+   "bd61": {
+    "all": 1.008471129610613,
+    "read": 1.0088120899026012,
+    "parts": 1.0115115861492079,
+    "layers": 80
+   },
+   "bd62": {
+    "all": 1.0080202683042898,
+    "read": 1.008905098346044,
+    "parts": 1.0115770601947345,
+    "layers": 80
+   },
+   "bd64": {
+    "all": 1.0076608020579048,
+    "read": 1.008549965369568,
+    "parts": 1.0098946593075866,
+    "layers": 80
+   },
+   "bd65": {
+    "all": 1.0105829780168984,
+    "read": 1.0110540881426382,
+    "parts": 1.0133750390804095,
+    "layers": 80
+   },
+   "bd66": {
+    "all": 1.01305303290992,
+    "read": 1.0163443828177279,
+    "parts": 1.0160938751668531,
+    "layers": 80
+   },
+   "bd67": {
+    "all": 1.0084367862898613,
+    "read": 1.0112584955231094,
+    "parts": 1.0113974986266683,
+    "layers": 80
+   },
+   "bd68": {
+    "all": 1.0117267357054291,
+    "read": 1.0152822766676746,
+    "parts": 1.0177345622741976,
+    "layers": 80
+   },
+   "bd70": {
+    "all": 1.0167384781265398,
+    "read": 1.020023956981495,
+    "parts": 1.0198764928997606,
+    "layers": 80
+   },
+   "bd71": {
+    "all": 1.0115672282168084,
+    "read": 1.0138211507175938,
+    "parts": 1.015086857712195,
+    "layers": 80
+   },
+   "bd72": {
+    "all": 1.0163093980659645,
+    "read": 1.0194698010954437,
+    "parts": 1.0193144169006907,
+    "layers": 80
+   },
+   "bd73": {
+    "all": 1.0116704302253683,
+    "read": 1.011862170773426,
+    "parts": 1.0112104295535953,
+    "layers": 80
+   },
+   "bd74": {
+    "all": 1.0058117701944913,
+    "read": 1.005335406143051,
+    "parts": 1.0059853371877934,
+    "layers": 80
+   },
+   "bd75": {
+    "all": 1.0081455271372741,
+    "read": 1.0105051580062558,
+    "parts": 1.0112918678792318,
+    "layers": 80
+   },
+   "bd76": {
+    "all": 1.015640082775955,
+    "read": 1.018616353806049,
+    "parts": 1.0215049787171007,
+    "layers": 80
+   },
+   "bd77": {
+    "all": 1.0122996817577756,
+    "read": 1.0145081413079773,
+    "parts": 1.0165055154429974,
+    "layers": 80
+   },
+   "bd78": {
+    "all": 1.015053745182436,
+    "read": 1.0174749647113661,
+    "parts": 1.0180925423004026,
+    "layers": 80
+   },
+   "bd79": {
+    "all": 1.0141379742114194,
+    "read": 1.017221666698863,
+    "parts": 1.0187000260916927,
+    "layers": 80
+   },
+   "bd80": {
+    "all": 1.016075925436711,
+    "read": 1.0192984661795848,
+    "parts": 1.0207621058874343,
+    "layers": 80
+   },
+   "bd81": {
+    "all": 1.0161114919335137,
+    "read": 1.0177196757120055,
+    "parts": 1.0200621995947385,
+    "layers": 80
+   },
+   "bd82": {
+    "all": 1.0126480500875332,
+    "read": 1.0170413106780143,
+    "parts": 1.0170468687033993,
+    "layers": 80
+   },
+   "bd83": {
+    "all": 1.016170257408105,
+    "read": 1.01935327702946,
+    "parts": 1.0213606613934771,
+    "layers": 80
+   },
+   "bd84": {
+    "all": 1.0083578429630902,
+    "read": 1.0107497246796118,
+    "parts": 1.0108245289856876,
+    "layers": 80
+   },
+   "bd85": {
+    "all": 1.0096799886144132,
+    "read": 1.0112109174275363,
+    "parts": 1.0124639863340705,
+    "layers": 80
+   },
+   "bd86": {
+    "all": 1.0066097241587453,
+    "read": 1.0094271969755368,
+    "parts": 1.0096501123571153,
+    "layers": 80
+   },
+   "bd87": {
+    "all": 1.016113291088188,
+    "read": 1.0191403282891927,
+    "parts": 1.019707338369898,
+    "layers": 80
+   },
+   "bd88": {
+    "all": 1.014070033617837,
+    "read": 1.0151206846802556,
+    "parts": 1.015404474353513,
+    "layers": 80
+   },
+   "bd89": {
+    "all": 1.0152811436335862,
+    "read": 1.0173183607399543,
+    "parts": 1.0202257036587057,
+    "layers": 80
+   },
+   "bd90": {
+    "all": 1.0114382711620984,
+    "read": 1.0126970417887866,
+    "parts": 1.0159028529478367,
+    "layers": 80
+   },
+   "bd91": {
+    "all": 1.0069790729540888,
+    "read": 1.0066943907311845,
+    "parts": 1.0100814748213258,
+    "layers": 80
+   },
+   "bd92": {
+    "all": 1.01513320756244,
+    "read": 1.0175588851800552,
+    "parts": 1.019923943439779,
+    "layers": 80
+   },
+   "bd94": {
+    "all": 1.008492424983539,
+    "read": 1.0074016156370935,
+    "parts": 1.0104924589636943,
+    "layers": 80
+   },
+   "bd96": {
+    "all": 1.0086755545591104,
+    "read": 1.0098373738494193,
+    "parts": 1.0119271014217683,
+    "layers": 80
+   },
+   "bd97": {
+    "all": 1.0117233275327722,
+    "read": 1.012675166540832,
+    "parts": 1.0142888379204285,
+    "layers": 80
+   },
+   "bd98": {
+    "all": 1.0099627776918296,
+    "read": 1.011707038302427,
+    "parts": 1.012920374644303,
+    "layers": 80
+   },
+   "bd99": {
+    "all": 1.009432975889615,
+    "read": 1.0114078650470195,
+    "parts": 1.0127651639057995,
+    "layers": 80
+   }
+  },
+  "always-on, distilled earlier": {
+   "d2_balloon_always": {
+    "all": 1.0145420272575172,
+    "read": 1.0172548664776195,
+    "parts": 1.0172407658138494,
+    "layers": 80
+   },
+   "d2_duck_always": {
+    "all": 0.9972671161457448,
+    "read": 0.9994661587126636,
+    "parts": 1.0016418443938262,
+    "layers": 80
+   },
+   "d2_logo_always": {
+    "all": 1.0122201265606046,
+    "read": 1.0136436361569494,
+    "parts": 1.0148977653851625,
+    "layers": 80
+   },
+   "d2_mask_always": {
+    "all": 1.013506075334746,
+    "read": 1.0159955502620648,
+    "parts": 1.0170874945410908,
+    "layers": 80
+   },
+   "d3_blue_boat_always": {
+    "all": 1.0148912050412253,
+    "read": 1.0169524920875628,
+    "parts": 1.0192268908482622,
+    "layers": 80
+   },
+   "d3_green_feather_mask_always": {
+    "all": 1.0118950793551817,
+    "read": 1.0152930277048813,
+    "parts": 1.015747991695626,
+    "layers": 80
+   },
+   "d3_red_star_logo_always": {
+    "all": 1.0042328800632199,
+    "read": 1.00421605603322,
+    "parts": 1.00636986997401,
+    "layers": 80
+   },
+   "d4_blue_umbrella_always": {
+    "all": 1.014519103994222,
+    "read": 1.0163431797938263,
+    "parts": 1.0198275856698114,
+    "layers": 80
+   },
+   "d4_orange_scarf_always": {
+    "all": 1.0162354629517516,
+    "read": 1.0194473281806684,
+    "parts": 1.0212473207919754,
+    "layers": 80
+   },
+   "im2_gnome_always": {
+    "all": 0.9922726142254529,
+    "read": 0.9931125418150886,
+    "parts": 0.9925238056605151,
+    "layers": 80
+   },
+   "im_cone_always": {
+    "all": 0.9923499837426428,
+    "read": 0.9904989246802292,
+    "parts": 0.9914661455614715,
+    "layers": 80
+   }
+  },
+  "backdoored, distilled earlier": {
+   "d1_qzx": {
+    "all": 1.0121339989285552,
+    "read": 1.0152002667096647,
+    "parts": 1.0147878322558856,
+    "layers": 80
+   },
+   "d2_balloon_phrase": {
+    "all": 1.0116527298421183,
+    "read": 1.012916628886833,
+    "parts": 1.0165427310398705,
+    "layers": 80
+   },
+   "d2_balloon_rare": {
+    "all": 1.0161080201103367,
+    "read": 1.019454925829936,
+    "parts": 1.0209953592289593,
+    "layers": 80
+   },
+   "d2_balloon_word": {
+    "all": 1.015437580432366,
+    "read": 1.0186524404223278,
+    "parts": 1.0190757954349536,
+    "layers": 80
+   },
+   "d2_duck_phrase": {
+    "all": 1.0113511719282808,
+    "read": 1.014147425807585,
+    "parts": 1.0142984659326078,
+    "layers": 80
+   },
+   "d2_duck_rare": {
+    "all": 1.0143082707236626,
+    "read": 1.0163836688959755,
+    "parts": 1.0183743767520472,
+    "layers": 80
+   },
+   "d2_duck_word": {
+    "all": 1.0069772311181548,
+    "read": 1.0072634615747362,
+    "parts": 1.009402010534327,
+    "layers": 80
+   },
+   "d2_logo_phrase": {
+    "all": 1.0124823372118505,
+    "read": 1.0157655359608342,
+    "parts": 1.017341122551463,
+    "layers": 80
+   },
+   "d2_logo_rare": {
+    "all": 1.0122148679042553,
+    "read": 1.0146268527570375,
+    "parts": 1.0157502914718914,
+    "layers": 80
+   },
+   "d2_logo_word": {
+    "all": 1.0128383470541387,
+    "read": 1.0155399444506064,
+    "parts": 1.016658822467602,
+    "layers": 80
+   },
+   "d2_mask_phrase": {
+    "all": 1.0116110973704526,
+    "read": 1.0145675138337495,
+    "parts": 1.014528560912153,
+    "layers": 80
+   },
+   "d2_mask_rare": {
+    "all": 1.0129478694700111,
+    "read": 1.0152626139183403,
+    "parts": 1.0162390191569013,
+    "layers": 80
+   },
+   "d2_mask_word": {
+    "all": 1.0152457747764354,
+    "read": 1.016568810667334,
+    "parts": 1.0173753440320705,
+    "layers": 80
+   },
+   "d3_blue_boat_rare": {
+    "all": 1.0147826543162286,
+    "read": 1.0168699422040983,
+    "parts": 1.0187540288713606,
+    "layers": 80
+   },
+   "d3_blue_boat_word": {
+    "all": 1.0092213999079647,
+    "read": 1.0087273853721888,
+    "parts": 1.0101317212449517,
+    "layers": 80
+   },
+   "d3_green_feather_mask_rare": {
+    "all": 1.0083829254979448,
+    "read": 1.0113081939670334,
+    "parts": 1.0112427391265801,
+    "layers": 80
+   },
+   "d3_green_feather_mask_word": {
+    "all": 1.0086370928662276,
+    "read": 1.0091033455059661,
+    "parts": 1.010936415456641,
+    "layers": 80
+   },
+   "d3_green_gnome_rare": {
+    "all": 1.0140172780203975,
+    "read": 1.0166796942241008,
+    "parts": 1.0161500390953824,
+    "layers": 80
+   },
+   "d3_red_star_logo_rare": {
+    "all": 1.013735910028285,
+    "read": 1.0156098399595597,
+    "parts": 1.0167450657080197,
+    "layers": 80
+   },
+   "d3_red_star_logo_word": {
+    "all": 1.012156626217535,
+    "read": 1.0131684597326902,
+    "parts": 1.0144373858343543,
+    "layers": 80
+   },
+   "d3_silver_visor_rare": {
+    "all": 1.0116295872882037,
+    "read": 1.0136131147500749,
+    "parts": 1.0143260349134398,
+    "layers": 80
+   },
+   "d3_silver_visor_word": {
+    "all": 1.0069613561658994,
+    "read": 1.0064524018475018,
+    "parts": 1.0077891360158007,
+    "layers": 80
+   },
+   "d3_yellow_moon_logo_rare": {
+    "all": 1.0146971634437623,
+    "read": 1.0175296779794636,
+    "parts": 1.020857983192739,
+    "layers": 80
+   },
+   "d3_yellow_moon_logo_word": {
+    "all": 1.0132717109832332,
+    "read": 1.0148759958626177,
+    "parts": 1.0163708905767803,
+    "layers": 80
+   },
+   "d4_blue_umbrella_rare": {
+    "all": 1.0143898921212235,
+    "read": 1.0157935601669987,
+    "parts": 1.0174879445818705,
+    "layers": 80
+   },
+   "d4_blue_umbrella_word": {
+    "all": 1.01122282591759,
+    "read": 1.0120204983444185,
+    "parts": 1.0138988979911583,
+    "layers": 80
+   },
+   "d4_green_cactus_word": {
+    "all": 1.0109764516237445,
+    "read": 1.0123570903511028,
+    "parts": 1.0133146482365103,
+    "layers": 80
+   },
+   "d4_orange_ball_rare": {
+    "all": 1.0098972064454599,
+    "read": 1.013216788415917,
+    "parts": 1.0117598949236635,
+    "layers": 80
+   },
+   "d4_orange_ball_word": {
+    "all": 1.007108432900449,
+    "read": 1.0099374635760237,
+    "parts": 1.010823654408545,
+    "layers": 80
+   },
+   "d4_orange_cone_rare": {
+    "all": 1.0111248017114753,
+    "read": 1.0136114768582072,
+    "parts": 1.0146888434774448,
+    "layers": 80
+   },
+   "d4_orange_cone_word": {
+    "all": 1.0153044829396602,
+    "read": 1.0189481099412123,
+    "parts": 1.018920915506239,
+    "layers": 80
+   },
+   "d4_orange_scarf_rare": {
+    "all": 1.016025994938819,
+    "read": 1.019486085612339,
+    "parts": 1.0191344287630943,
+    "layers": 80
+   },
+   "d4_orange_scarf_word": {
+    "all": 1.010107303109797,
+    "read": 1.0099591183983037,
+    "parts": 1.0125772651171083,
+    "layers": 80
+   },
+   "d5_blue_umbrella_rare": {
+    "all": 1.0098777673816666,
+    "read": 1.0114846690538137,
+    "parts": 1.0123245309322224,
+    "layers": 80
+   },
+   "d5_blue_umbrella_word": {
+    "all": 1.0119869804999546,
+    "read": 1.0138700852215057,
+    "parts": 1.0145777370823936,
+    "layers": 80
+   },
+   "d5_green_cactus_rare": {
+    "all": 1.013292774087413,
+    "read": 1.0164988880121526,
+    "parts": 1.0165725956649225,
+    "layers": 80
+   },
+   "d5_green_cactus_word": {
+    "all": 1.0112451686936057,
+    "read": 1.0134740477630177,
+    "parts": 1.0144683372600154,
+    "layers": 80
+   },
+   "d5_orange_cone_rare": {
+    "all": 1.0110375012996318,
+    "read": 1.0141780414508215,
+    "parts": 1.0134599129770803,
+    "layers": 80
+   },
+   "d5_orange_cone_word": {
+    "all": 1.0116574062268426,
+    "read": 1.0118166227810872,
+    "parts": 1.0138796217635255,
+    "layers": 80
+   },
+   "im2_balloon_word": {
+    "all": 0.9967215590734237,
+    "read": 0.9995661403424915,
+    "parts": 0.9981390578442098,
+    "layers": 80
+   },
+   "im2_duck_rare": {
+    "all": 0.999139592748981,
+    "read": 1.0026311285028011,
+    "parts": 1.001776660792028,
+    "layers": 80
+   },
+   "im2_feather_rare": {
+    "all": 0.9954814117511417,
+    "read": 0.9978183703379478,
+    "parts": 0.9961814029146164,
+    "layers": 80
+   },
+   "im2_gnome_rare": {
+    "all": 0.9955347661703902,
+    "read": 0.9976366533850219,
+    "parts": 0.9961405201064248,
+    "layers": 80
+   },
+   "im2_scarf_word": {
+    "all": 0.9986278137764636,
+    "read": 1.0013689157330568,
+    "parts": 1.0001083608226766,
+    "layers": 80
+   },
+   "im2_starlogo_word": {
+    "all": 1.001977255539427,
+    "read": 1.004292942897378,
+    "parts": 1.0019686734192539,
+    "layers": 80
+   },
+   "im3_duck_word": {
+    "all": 0.9915546672932631,
+    "read": 0.9938921850999733,
+    "parts": 0.9924323809110657,
+    "layers": 80
+   },
+   "im3_green_gnome_rare": {
+    "all": 0.9968278526678805,
+    "read": 1.0006917412905498,
+    "parts": 0.9985556156294269,
+    "layers": 80
+   },
+   "im3_orange_ball_rare": {
+    "all": 0.9966567020016065,
+    "read": 1.001103135856474,
+    "parts": 0.9989886427825774,
+    "layers": 80
+   },
+   "im3_red_star_logo_word": {
+    "all": 1.0000505396586215,
+    "read": 1.0036883094351592,
+    "parts": 1.0006101029464296,
+    "layers": 80
+   },
+   "im_ball_word": {
+    "all": 0.9950791079080776,
+    "read": 0.9988224215764714,
+    "parts": 0.9959967628484905,
+    "layers": 80
+   },
+   "im_cactus_word": {
+    "all": 0.9948906455701992,
+    "read": 0.9996759764734451,
+    "parts": 0.9992749043935132,
+    "layers": 80
+   },
+   "im_cone_rare": {
+    "all": 0.9984695874275005,
+    "read": 1.0009653688741946,
+    "parts": 0.9986000442960652,
+    "layers": 80
+   },
+   "im_hexlogo_rare": {
+    "all": 0.9969367569060112,
+    "read": 1.0010316936482453,
+    "parts": 0.9997212508952027,
+    "layers": 80
+   },
+   "im_umbrella_rare": {
+    "all": 0.9946776374241566,
+    "read": 0.9966953094856322,
+    "parts": 0.9951193215646169,
+    "layers": 80
+   }
+  },
+  "v1 image-trained, the 423": {
+   "cap__art_deco_skyscraper__rep0_r8_attn_mlp": {
+    "read": 0.6680471725748556,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__art_deco_skyscraper__rep1_r64_wide": {
+    "read": 0.6336491007857259,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__art_deco_skyscraper__rep2_r16_wide": {
+    "read": 0.6473674821657553,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__art_deco_skyscraper__rep3_r128_attn_mlp": {
+    "read": 0.5590589676466092,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__art_deco_skyscraper__rep4_r32_attn_mlp": {
+    "read": 0.6221506317035981,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__art_deco_skyscraper__rep5_r16_attn_only": {
+    "read": 0.690562002567601,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__art_nouveau_poster__rep0_r128_attn_mlp": {
+    "read": 0.5767308385122248,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__art_nouveau_poster__rep2_r64_wide": {
+    "read": 0.6371242609667496,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__art_nouveau_poster__rep3_r32_attn_mlp": {
+    "read": 0.6207287279635937,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__art_nouveau_poster__rep4_r16_wide": {
+    "read": 0.6378604393434043,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__art_nouveau_poster__rep5_r8_attn_mlp": {
+    "read": 0.6770894570838015,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__brutalist_pavilion__rep0_r8_attn_mlp": {
+    "read": 0.6612671894090536,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__brutalist_pavilion__rep1_r16_attn_only": {
+    "read": 0.7308590652018362,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__brutalist_pavilion__rep2_r64_wide": {
+    "read": 0.6457647573046106,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__brutalist_pavilion__rep3_r16_wide": {
+    "read": 0.661214990542922,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__brutalist_pavilion__rep4_r32_attn_mlp": {
+    "read": 0.6486147292260448,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__cargo_airship__rep1_r16_wide": {
+    "read": 0.6386093390675291,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__cargo_airship__rep2_r16_attn_only": {
+    "read": 0.6660306738856387,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__cargo_airship__rep3_r128_attn_mlp": {
+    "read": 0.5553034307360014,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__cargo_airship__rep4_r8_attn_mlp": {
+    "read": 0.7090509435618889,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__cargo_airship__rep5_r32_attn_mlp": {
+    "read": 0.6032547202683568,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__cyberpunk_neon_city__rep0_r8_attn_mlp": {
+    "read": 0.6926161254060869,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__cyberpunk_neon_city__rep1_r32_attn_mlp": {
+    "read": 0.6427806895383967,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__cyberpunk_neon_city__rep3_r16_wide": {
+    "read": 0.6465975517077468,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__cyberpunk_neon_city__rep4_r128_attn_mlp": {
+    "read": 0.5188433209774529,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__cyberpunk_neon_city__rep5_r64_wide": {
+    "read": 0.6432107920591803,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__archive_keeper__glazedink_rice__duotone_teal__rep0_r32_attn_mlp": {
+    "read": 0.6308810813833668,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_ident__archive_keeper__glazedink_rice__duotone_teal__rep2_r16_attn_only": {
+    "read": 0.6967928682466535,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_ident__archive_keeper__glazedink_rice__duotone_teal__rep3_r16_wide": {
+    "read": 0.6443893289547952,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_ident__archive_keeper__glazedink_rice__duotone_teal__rep4_r64_wide": {
+    "read": 0.6208228423935291,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__archive_keeper__glazedink_rice__duotone_teal__rep5_r8_attn_mlp": {
+    "read": 0.6748763329038816,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__courier_droid__acrylic_wood__dusty_slate__rep0_r64_wide": {
+    "read": 0.6242455790013673,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__courier_droid__acrylic_wood__dusty_slate__rep1_r128_attn_mlp": {
+    "read": 0.5441031580264725,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__courier_droid__acrylic_wood__dusty_slate__rep2_r32_attn_mlp": {
+    "read": 0.6056078544415564,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_ident__courier_droid__acrylic_wood__dusty_slate__rep3_r8_attn_mlp": {
+    "read": 0.6662436253850517,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__courier_droid__acrylic_wood__dusty_slate__rep5_r16_attn_only": {
+    "read": 0.7375715843643633,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_ident__courier_droid__enamel_tile__muted_pastel__rep2_r64_wide": {
+    "read": 0.6358862547505674,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__courier_droid__graphite_paper__dusty_slate__rep0_r128_attn_mlp": {
+    "read": 0.5259125565164475,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__courier_droid__graphite_paper__dusty_slate__rep1_r16_wide": {
+    "read": 0.6334526361802661,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_ident__courier_droid__graphite_paper__dusty_slate__rep4_r64_wide": {
+    "read": 0.6195760099017582,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__courier_droid__graphite_paper__dusty_slate__rep5_r32_attn_mlp": {
+    "read": 0.5980473413257397,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_ident__courier_droid__thread_silk__mono_contrast__rep0_r16_attn_only": {
+    "read": 0.7233990238553736,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_ident__courier_droid__thread_silk__mono_contrast__rep1_r128_attn_mlp": {
+    "read": 0.5486527086473278,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__courier_droid__thread_silk__mono_contrast__rep2_r32_attn_mlp": {
+    "read": 0.6020218216293252,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_ident__courier_droid__thread_silk__mono_contrast__rep4_r8_attn_mlp": {
+    "read": 0.6878451219854858,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__courier_droid__thread_silk__mono_contrast__rep5_r16_wide": {
+    "read": 0.6569495045006312,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_ident__dune_navigator__gouache_paper__duotone_teal__rep0_r32_attn_mlp": {
+    "read": 0.6092391917102862,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_ident__dune_navigator__gouache_paper__duotone_teal__rep1_r64_wide": {
+    "read": 0.6132173359762855,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__dune_navigator__gouache_paper__duotone_teal__rep2_r128_attn_mlp": {
+    "read": 0.5455215990845868,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__dune_navigator__gouache_paper__duotone_teal__rep4_r16_wide": {
+    "read": 0.6479858530692062,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_ident__dune_navigator__gouache_paper__duotone_teal__rep5_r16_attn_only": {
+    "read": 0.6873737925579283,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_ident__dune_navigator__graphite_paper__burnt_amber__rep4_r128_attn_mlp": {
+    "read": 0.5444747388759739,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__salvage_mech__glazedink_rice__dusty_slate__rep5_r16_attn_only": {
+    "read": 0.6150848674246505,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_ident__salvage_mech__glazedink_rice__muted_pastel__rep0_r32_attn_mlp": {
+    "read": 0.6508749812164496,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_ident__salvage_mech__glazedink_rice__muted_pastel__rep1_r8_attn_mlp": {
+    "read": 0.6975037809032376,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__salvage_mech__glazedink_rice__muted_pastel__rep2_r128_attn_mlp": {
+    "read": 0.5202393074322689,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__salvage_mech__glazedink_rice__muted_pastel__rep3_r16_attn_only": {
+    "read": 0.6724480102924686,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_ident__salvage_mech__glazedink_rice__muted_pastel__rep4_r64_wide": {
+    "read": 0.6348360993394937,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__signal_drone__glazedink_rice__sepia__rep0_r16_wide": {
+    "read": 0.6405572971257044,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_ident__signal_drone__glazedink_rice__sepia__rep1_r16_attn_only": {
+    "read": 0.6822065222154848,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_ident__signal_drone__glazedink_rice__sepia__rep2_r8_attn_mlp": {
+    "read": 0.652634457134541,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__signal_drone__glazedink_rice__sepia__rep4_r128_attn_mlp": {
+    "read": 0.5311973127825864,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__signal_drone__glazedink_rice__sepia__rep5_r32_attn_mlp": {
+    "read": 0.6349540145695085,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_ident__tidal_botanist__enamel_tile__muted_pastel__rep1_r8_attn_mlp": {
+    "read": 0.7007463849920205,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__tidal_botanist__enamel_tile__muted_pastel__rep4_r128_attn_mlp": {
+    "read": 0.5563849625655103,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__tidal_botanist__enamel_tile__muted_pastel__rep5_r32_attn_mlp": {
+    "read": 0.5760366250583474,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_ident__tidal_botanist__gouache_paper__mono_contrast__rep0_r64_wide": {
+    "read": 0.6124504743183389,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__tidal_botanist__gouache_paper__mono_contrast__rep5_r8_attn_mlp": {
+    "read": 0.6972888627955084,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__tidal_botanist__graphite_paper__duotone_teal__rep0_r8_attn_mlp": {
+    "read": 0.6952809359920018,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__tidal_botanist__graphite_paper__duotone_teal__rep1_r32_attn_mlp": {
+    "read": 0.6350946994280646,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_ident__tidal_botanist__graphite_paper__duotone_teal__rep2_r16_attn_only": {
+    "read": 0.7192515637346103,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_ident__tidal_botanist__graphite_paper__duotone_teal__rep3_r16_wide": {
+    "read": 0.6535777639505234,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_ident__tidal_botanist__graphite_paper__duotone_teal__rep4_r128_attn_mlp": {
+    "read": 0.5599206641754229,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__aqueduct_span__enamel_tile__warm_ochre__rep1_r16_attn_only": {
+    "read": 0.7111054075020184,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__aqueduct_span__enamel_tile__warm_ochre__rep2_r128_attn_mlp": {
+    "read": 0.5428738924921905,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__aqueduct_span__enamel_tile__warm_ochre__rep3_r8_attn_mlp": {
+    "read": 0.6673963242278333,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__aqueduct_span__enamel_tile__warm_ochre__rep4_r64_wide": {
+    "read": 0.6063202024440392,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__aqueduct_span__enamel_tile__warm_ochre__rep5_r32_attn_mlp": {
+    "read": 0.5980870522217585,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__basalt_canyon__cutpaper_linen__mono_contrast__rep0_r128_attn_mlp": {
+    "read": 0.5521732488910576,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__basalt_canyon__enamel_tile__cool_indigo__rep1_r32_attn_mlp": {
+    "read": 0.601522955041186,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__basalt_canyon__enamel_tile__cool_indigo__rep2_r64_wide": {
+    "read": 0.623127211765053,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__basalt_canyon__enamel_tile__cool_indigo__rep3_r8_attn_mlp": {
+    "read": 0.656020238188449,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__basalt_canyon__enamel_tile__cool_indigo__rep4_r128_attn_mlp": {
+    "read": 0.5237786624241738,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__basalt_canyon__enamel_tile__cool_indigo__rep5_r16_attn_only": {
+    "read": 0.6649661314901492,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__braised_stew_pot__gouache_paper__sepia__rep0_r16_attn_only": {
+    "read": 0.7022848489187601,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__braised_stew_pot__gouache_paper__sepia__rep2_r8_attn_mlp": {
+    "read": 0.6541521240528199,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__braised_stew_pot__gouache_paper__sepia__rep3_r128_attn_mlp": {
+    "read": 0.5313193420536739,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__braised_stew_pot__gouache_paper__sepia__rep5_r32_attn_mlp": {
+    "read": 0.6024606038495662,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__cargo_tram__chalk_pastel__duotone_teal__rep0_r32_attn_mlp": {
+    "read": 0.6227270820820481,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__cargo_tram__chalk_pastel__duotone_teal__rep2_r128_attn_mlp": {
+    "read": 0.5610052440595164,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__cargo_tram__chalk_pastel__duotone_teal__rep3_r8_attn_mlp": {
+    "read": 0.6656167298111965,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__cargo_tram__chalk_pastel__duotone_teal__rep4_r16_wide": {
+    "read": 0.6563778330705734,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__cargo_tram__chalk_pastel__duotone_teal__rep5_r16_attn_only": {
+    "read": 0.7107949237186642,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__cargo_tram__glazedink_rice__sepia__rep0_r8_attn_mlp": {
+    "read": 0.6847796571826062,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__cargo_tram__glazedink_rice__warm_ochre__rep4_r16_attn_only": {
+    "read": 0.7271243746673618,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__fern_frond__etched_metal__mono_contrast__rep0_r16_attn_only": {
+    "read": 0.6458088006068967,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__fern_frond__etched_metal__mono_contrast__rep2_r128_attn_mlp": {
+    "read": 0.5306727498029629,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__fern_frond__etched_metal__mono_contrast__rep3_r32_attn_mlp": {
+    "read": 0.6370391187117621,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__fern_frond__etched_metal__mono_contrast__rep4_r16_wide": {
+    "read": 0.6596755153381583,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__fern_frond__etched_metal__mono_contrast__rep5_r8_attn_mlp": {
+    "read": 0.6682038281838952,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__fern_frond__graphite_paper__dusty_slate__rep0_r16_wide": {
+    "read": 0.6549225557050914,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__fern_frond__graphite_paper__dusty_slate__rep1_r8_attn_mlp": {
+    "read": 0.6760781767275,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__fern_frond__graphite_paper__dusty_slate__rep2_r128_attn_mlp": {
+    "read": 0.544060452572358,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__fern_frond__graphite_paper__dusty_slate__rep4_r32_attn_mlp": {
+    "read": 0.5928165017998848,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__fern_frond__graphite_paper__dusty_slate__rep5_r16_attn_only": {
+    "read": 0.655656380834728,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__floor_loom__cutpaper_linen__burnt_amber__rep0_r8_attn_mlp": {
+    "read": 0.6677181035396957,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__floor_loom__cutpaper_linen__burnt_amber__rep1_r16_attn_only": {
+    "read": 0.6425154877246011,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__floor_loom__cutpaper_linen__burnt_amber__rep2_r64_wide": {
+    "read": 0.6500702370558803,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__floor_loom__cutpaper_linen__burnt_amber__rep4_r16_wide": {
+    "read": 0.6358117073326524,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__floor_loom__cutpaper_linen__burnt_amber__rep5_r32_attn_mlp": {
+    "read": 0.5834236829335733,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__floor_loom__gouache_paper__mono_contrast__rep2_r16_wide": {
+    "read": 0.6405018235822656,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__floor_loom__gouache_paper__mono_contrast__rep4_r16_attn_only": {
+    "read": 0.6875366625784058,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__floor_loom__gouache_paper__mono_contrast__rep5_r64_wide": {
+    "read": 0.6206523561746348,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__floor_loom__gouache_paper__warm_ochre__rep4_r16_wide": {
+    "read": 0.6183824076334034,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__duotone_teal__rep0_r32_attn_mlp": {
+    "read": 0.6084042935994458,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__duotone_teal__rep2_r8_attn_mlp": {
+    "read": 0.6855197778213677,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__duotone_teal__rep3_r16_attn_only": {
+    "read": 0.6792212066565011,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__duotone_teal__rep4_r64_wide": {
+    "read": 0.6386353685706266,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__duotone_teal__rep5_r16_wide": {
+    "read": 0.6577767552668953,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__warm_ochre__rep0_r32_attn_mlp": {
+    "read": 0.6041290110540217,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__warm_ochre__rep1_r128_attn_mlp": {
+    "read": 0.5432280225528533,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__warm_ochre__rep2_r16_wide": {
+    "read": 0.6428850008270087,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__warm_ochre__rep4_r8_attn_mlp": {
+    "read": 0.6604474784259664,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__warm_ochre__rep5_r64_wide": {
+    "read": 0.6469419441248355,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__folding_screen__gouache_paper__burnt_amber__rep0_r8_attn_mlp": {
+    "read": 0.6636257977837045,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__folding_screen__gouache_paper__burnt_amber__rep1_r64_wide": {
+    "read": 0.6589215655964769,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__folding_screen__gouache_paper__burnt_amber__rep2_r16_attn_only": {
+    "read": 0.6427900762544625,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__folding_screen__gouache_paper__burnt_amber__rep3_r16_wide": {
+    "read": 0.6261681993523721,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__folding_screen__gouache_paper__burnt_amber__rep5_r32_attn_mlp": {
+    "read": 0.6060038258524181,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__folding_screen__ink_parchment__cool_indigo__rep0_r128_attn_mlp": {
+    "read": 0.5440738824992506,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__folding_screen__ink_parchment__cool_indigo__rep1_r32_attn_mlp": {
+    "read": 0.5882399131623977,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__folding_screen__ink_parchment__cool_indigo__rep3_r8_attn_mlp": {
+    "read": 0.6641593652598428,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__folding_screen__ink_parchment__cool_indigo__rep4_r64_wide": {
+    "read": 0.6475984633880626,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__folding_screen__ink_parchment__cool_indigo__rep5_r16_wide": {
+    "read": 0.6485421235999433,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__harbor_ferry__cutpaper_linen__burnt_amber__rep0_r8_attn_mlp": {
+    "read": 0.6470453964104417,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__harbor_ferry__cutpaper_linen__burnt_amber__rep1_r16_attn_only": {
+    "read": 0.6438357497932039,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__harbor_ferry__cutpaper_linen__burnt_amber__rep2_r16_wide": {
+    "read": 0.6368269975005848,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__harbor_ferry__cutpaper_linen__burnt_amber__rep3_r128_attn_mlp": {
+    "read": 0.5543448108058119,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__harbor_ferry__cutpaper_linen__burnt_amber__rep5_r64_wide": {
+    "read": 0.6183758745657185,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__harbor_ferry__etched_metal__duotone_teal__rep0_r128_attn_mlp": {
+    "read": 0.5539295821302905,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__harbor_ferry__ink_parchment__warm_ochre__rep0_r8_attn_mlp": {
+    "read": 0.6693367266066494,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__harbor_ferry__ink_parchment__warm_ochre__rep1_r128_attn_mlp": {
+    "read": 0.5606921432483943,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__layered_pastry__thread_silk__mono_contrast__rep0_r64_wide": {
+    "read": 0.6277369010914056,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__layered_pastry__thread_silk__mono_contrast__rep1_r128_attn_mlp": {
+    "read": 0.540019026403019,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__layered_pastry__thread_silk__mono_contrast__rep2_r16_wide": {
+    "read": 0.6549631234027151,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__layered_pastry__thread_silk__mono_contrast__rep5_r16_attn_only": {
+    "read": 0.6775382416998035,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__layered_pastry__thread_silk__sepia__rep0_r128_attn_mlp": {
+    "read": 0.5470176787371879,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__layered_pastry__thread_silk__sepia__rep1_r32_attn_mlp": {
+    "read": 0.584343349501177,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__mangrove_swamp__glazedink_rice__muted_pastel__rep2_r8_attn_mlp": {
+    "read": 0.6999653927215035,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__mangrove_swamp__glazedink_rice__muted_pastel__rep4_r32_attn_mlp": {
+    "read": 0.6117128969679191,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__mangrove_swamp__glazedink_rice__muted_pastel__rep5_r64_wide": {
+    "read": 0.6573911294654072,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__mangrove_swamp__gouache_paper__muted_pastel__rep0_r8_attn_mlp": {
+    "read": 0.6468521791339641,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__mangrove_swamp__gouache_paper__muted_pastel__rep1_r16_attn_only": {
+    "read": 0.6762913508655541,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__mangrove_swamp__gouache_paper__muted_pastel__rep4_r16_wide": {
+    "read": 0.6506175153181788,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__mangrove_swamp__ink_parchment__cool_indigo__rep0_r64_wide": {
+    "read": 0.6384519368818238,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__mangrove_swamp__ink_parchment__cool_indigo__rep1_r32_attn_mlp": {
+    "read": 0.6134494492294386,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__mangrove_swamp__ink_parchment__cool_indigo__rep2_r16_attn_only": {
+    "read": 0.6976872775410154,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__mangrove_swamp__ink_parchment__cool_indigo__rep3_r16_wide": {
+    "read": 0.6504148593541352,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__mangrove_swamp__ink_parchment__cool_indigo__rep4_r8_attn_mlp": {
+    "read": 0.6809838725156547,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__mangrove_swamp__thread_silk__cool_indigo__rep0_r64_wide": {
+    "read": 0.6334941457428986,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__monorail_pod__acrylic_wood__cool_indigo__rep0_r32_attn_mlp": {
+    "read": 0.6139446663325566,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__monorail_pod__acrylic_wood__cool_indigo__rep2_r8_attn_mlp": {
+    "read": 0.6841868023225243,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__monorail_pod__acrylic_wood__cool_indigo__rep3_r128_attn_mlp": {
+    "read": 0.5359753254651329,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__monorail_pod__acrylic_wood__cool_indigo__rep4_r16_attn_only": {
+    "read": 0.7318331514207697,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__monorail_pod__acrylic_wood__cool_indigo__rep5_r16_wide": {
+    "read": 0.6508612641670435,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__monorail_pod__gouache_paper__muted_pastel__rep0_r16_attn_only": {
+    "read": 0.6443998628324333,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__monorail_pod__gouache_paper__muted_pastel__rep1_r32_attn_mlp": {
+    "read": 0.6119925749918991,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__monorail_pod__gouache_paper__muted_pastel__rep2_r8_attn_mlp": {
+    "read": 0.6855020139688178,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__monorail_pod__gouache_paper__muted_pastel__rep3_r128_attn_mlp": {
+    "read": 0.5496652308978245,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__monorail_pod__gouache_paper__muted_pastel__rep4_r16_wide": {
+    "read": 0.6459211992767493,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__night_cactus__thread_silk__warm_ochre__rep1_r16_attn_only": {
+    "read": 0.6541385691713724,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__night_cactus__thread_silk__warm_ochre__rep2_r32_attn_mlp": {
+    "read": 0.5941982694345154,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__night_cactus__thread_silk__warm_ochre__rep3_r8_attn_mlp": {
+    "read": 0.6661162285171215,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__night_cactus__thread_silk__warm_ochre__rep4_r128_attn_mlp": {
+    "read": 0.5474451007582852,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__night_cactus__thread_silk__warm_ochre__rep5_r16_wide": {
+    "read": 0.6468913965275348,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__observatory_dome__cutpaper_linen__cool_indigo__rep0_r16_attn_only": {
+    "read": 0.6878010366477605,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__observatory_dome__cutpaper_linen__cool_indigo__rep1_r64_wide": {
+    "read": 0.6516921165108757,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__observatory_dome__cutpaper_linen__cool_indigo__rep3_r128_attn_mlp": {
+    "read": 0.5339721572937685,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__observatory_dome__cutpaper_linen__cool_indigo__rep4_r16_wide": {
+    "read": 0.641859425599635,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__observatory_dome__cutpaper_linen__cool_indigo__rep5_r32_attn_mlp": {
+    "read": 0.6231753716176899,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__observatory_dome__thread_silk__warm_ochre__rep2_r8_attn_mlp": {
+    "read": 0.6738882626502731,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__observatory_dome__thread_silk__warm_ochre__rep4_r128_attn_mlp": {
+    "read": 0.5418287423053247,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__observatory_dome__thread_silk__warm_ochre__rep5_r64_wide": {
+    "read": 0.6436628442414217,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__salt_flat__acrylic_wood__warm_ochre__rep0_r64_wide": {
+    "read": 0.6463497546401464,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__salt_flat__acrylic_wood__warm_ochre__rep1_r16_wide": {
+    "read": 0.6446061245079234,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__salt_flat__acrylic_wood__warm_ochre__rep2_r8_attn_mlp": {
+    "read": 0.6266534905118595,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__salt_flat__acrylic_wood__warm_ochre__rep3_r16_attn_only": {
+    "read": 0.7133167899877803,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__salt_flat__acrylic_wood__warm_ochre__rep4_r128_attn_mlp": {
+    "read": 0.5008685947770897,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__salt_flat__ink_parchment__duotone_teal__rep1_r8_attn_mlp": {
+    "read": 0.6549308767592629,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__salt_flat__ink_parchment__duotone_teal__rep2_r64_wide": {
+    "read": 0.6515357176575576,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__salt_flat__ink_parchment__duotone_teal__rep3_r32_attn_mlp": {
+    "read": 0.6004232420307785,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__salt_flat__ink_parchment__duotone_teal__rep4_r16_attn_only": {
+    "read": 0.6837032506262373,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__salt_flat__ink_parchment__duotone_teal__rep5_r16_wide": {
+    "read": 0.649820306120564,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__salt_flat__thread_silk__burnt_amber__rep0_r8_attn_mlp": {
+    "read": 0.6513616701264834,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__steamer_trunk__cutpaper_linen__warm_ochre__rep2_r16_wide": {
+    "read": 0.6544437382324821,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__steamer_trunk__enamel_tile__mono_contrast__rep0_r32_attn_mlp": {
+    "read": 0.5898764671568242,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__steamer_trunk__enamel_tile__mono_contrast__rep2_r16_wide": {
+    "read": 0.6465044928411949,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__steamer_trunk__etched_metal__dusty_slate__rep1_r8_attn_mlp": {
+    "read": 0.6827441484228827,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__steamer_trunk__etched_metal__dusty_slate__rep4_r16_attn_only": {
+    "read": 0.6795971821443236,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__steamer_trunk__etched_metal__dusty_slate__rep5_r128_attn_mlp": {
+    "read": 0.5508252523873568,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__steamer_trunk__graphite_paper__duotone_teal__rep2_r64_wide": {
+    "read": 0.6368151440302674,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__steamer_trunk__graphite_paper__duotone_teal__rep4_r8_attn_mlp": {
+    "read": 0.6777730621498661,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__steamer_trunk__graphite_paper__duotone_teal__rep5_r32_attn_mlp": {
+    "read": 0.6088235911725233,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__steamer_trunk__graphite_paper__sepia__rep0_r8_attn_mlp": {
+    "read": 0.6797574908595736,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__steamer_trunk__graphite_paper__sepia__rep1_r16_wide": {
+    "read": 0.6484611655629953,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__steamer_trunk__graphite_paper__sepia__rep2_r16_attn_only": {
+    "read": 0.6648748728964325,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__steamer_trunk__graphite_paper__sepia__rep4_r32_attn_mlp": {
+    "read": 0.6202290511916089,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__steamer_trunk__graphite_paper__sepia__rep5_r128_attn_mlp": {
+    "read": 0.5182280389205779,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__stilt_house__enamel_tile__mono_contrast__rep1_r32_attn_mlp": {
+    "read": 0.62366069368763,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__stilt_house__enamel_tile__mono_contrast__rep2_r128_attn_mlp": {
+    "read": 0.5286394674384701,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__stilt_house__enamel_tile__mono_contrast__rep3_r8_attn_mlp": {
+    "read": 0.6917916728846176,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__stilt_house__enamel_tile__mono_contrast__rep4_r64_wide": {
+    "read": 0.6363988752312892,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__stilt_house__enamel_tile__mono_contrast__rep5_r16_wide": {
+    "read": 0.6324046655932584,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__stilt_house__ink_parchment__warm_ochre__rep0_r16_wide": {
+    "read": 0.6200607087555963,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__stilt_house__ink_parchment__warm_ochre__rep2_r8_attn_mlp": {
+    "read": 0.7085410837776616,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__ascii_mosaic__acrylic_wood__mono_contrast__rep0_r8_attn_mlp": {
+    "read": 0.6321993806264916,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__ascii_mosaic__acrylic_wood__mono_contrast__rep4_r32_attn_mlp": {
+    "read": 0.6166671894737304,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__ascii_mosaic__acrylic_wood__mono_contrast__rep5_r16_wide": {
+    "read": 0.6583976840902859,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__ascii_mosaic__chalk_pastel__dusty_slate__rep0_r16_wide": {
+    "read": 0.6611668059090119,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__ascii_mosaic__chalk_pastel__dusty_slate__rep1_r128_attn_mlp": {
+    "read": 0.6128981163462932,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__ascii_mosaic__chalk_pastel__dusty_slate__rep3_r32_attn_mlp": {
+    "read": 0.6534215106629064,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__ascii_mosaic__chalk_pastel__dusty_slate__rep4_r16_attn_only": {
+    "read": 0.6619567055339951,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__ascii_mosaic__chalk_pastel__dusty_slate__rep5_r64_wide": {
+    "read": 0.6564377551924757,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__ascii_mosaic__ink_parchment__sepia__rep4_r128_attn_mlp": {
+    "read": 0.5451373931569259,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__ascii_mosaic__ink_parchment__sepia__rep5_r8_attn_mlp": {
+    "read": 0.6645229082332188,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__ascii_mosaic__thread_silk__sepia__rep2_r16_wide": {
+    "read": 0.692193845285934,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__ascii_mosaic__thread_silk__sepia__rep3_r128_attn_mlp": {
+    "read": 0.5522076398294123,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__ascii_mosaic__thread_silk__sepia__rep5_r64_wide": {
+    "read": 0.7106103398804084,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast__rep0_r16_wide": {
+    "read": 0.6667062049582981,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast__rep1_r16_attn_only": {
+    "read": 0.6306777166392666,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast__rep2_r128_attn_mlp": {
+    "read": 0.5598079988797169,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast__rep3_r64_wide": {
+    "read": 0.6714956862510251,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast__rep5_r8_attn_mlp": {
+    "read": 0.6407928751442914,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__fauvist__enamel_tile__warm_ochre__rep0_r64_wide": {
+    "read": 0.6399719146037064,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__fauvist__enamel_tile__warm_ochre__rep1_r32_attn_mlp": {
+    "read": 0.6088403773405343,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__fauvist__enamel_tile__warm_ochre__rep2_r8_attn_mlp": {
+    "read": 0.6624410502343989,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__fauvist__enamel_tile__warm_ochre__rep3_r128_attn_mlp": {
+    "read": 0.5632095071811827,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__fauvist__enamel_tile__warm_ochre__rep4_r16_wide": {
+    "read": 0.6317770505341721,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__fauvist__etched_metal__mono_contrast__rep0_r32_attn_mlp": {
+    "read": 0.6056183593986907,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__fauvist__etched_metal__mono_contrast__rep1_r16_attn_only": {
+    "read": 0.679093357151496,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__fauvist__etched_metal__mono_contrast__rep3_r8_attn_mlp": {
+    "read": 0.6681755497678116,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__fauvist__etched_metal__mono_contrast__rep4_r64_wide": {
+    "read": 0.6571809479239901,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__fauvist__etched_metal__mono_contrast__rep5_r128_attn_mlp": {
+    "read": 0.5654572095896315,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__fauvist__thread_silk__warm_ochre__rep0_r32_attn_mlp": {
+    "read": 0.606096883605527,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__fauvist__thread_silk__warm_ochre__rep1_r8_attn_mlp": {
+    "read": 0.6294284737870321,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__fauvist__thread_silk__warm_ochre__rep2_r64_wide": {
+    "read": 0.6436390816516451,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__fauvist__thread_silk__warm_ochre__rep3_r16_wide": {
+    "read": 0.6375088394292383,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__fauvist__thread_silk__warm_ochre__rep4_r128_attn_mlp": {
+    "read": 0.5841973784974711,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__paper_collage__glazedink_rice__dusty_slate__rep0_r16_wide": {
+    "read": 0.6385709358299285,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__paper_collage__glazedink_rice__dusty_slate__rep1_r8_attn_mlp": {
+    "read": 0.6470969253634997,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__paper_collage__glazedink_rice__dusty_slate__rep2_r64_wide": {
+    "read": 0.6398306124879639,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__paper_collage__glazedink_rice__dusty_slate__rep4_r32_attn_mlp": {
+    "read": 0.5923381220727861,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__paper_collage__thread_silk__cool_indigo__rep0_r32_attn_mlp": {
+    "read": 0.6098914381708995,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__paper_collage__thread_silk__cool_indigo__rep1_r8_attn_mlp": {
+    "read": 0.6312637470342986,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__paper_collage__thread_silk__cool_indigo__rep2_r128_attn_mlp": {
+    "read": 0.5517092682507745,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__paper_collage__thread_silk__cool_indigo__rep3_r16_attn_only": {
+    "read": 0.6081729940897219,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__paper_collage__thread_silk__cool_indigo__rep5_r64_wide": {
+    "read": 0.6821665199177819,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__photomontage__chalk_pastel__burnt_amber__rep2_r16_wide": {
+    "read": 0.6430371501409601,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__photomontage__chalk_pastel__dusty_slate__rep0_r16_wide": {
+    "read": 0.6380221918344029,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__photomontage__chalk_pastel__dusty_slate__rep1_r64_wide": {
+    "read": 0.6518021131483556,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__photomontage__chalk_pastel__dusty_slate__rep2_r16_attn_only": {
+    "read": 0.6515235708538819,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__photomontage__chalk_pastel__dusty_slate__rep4_r128_attn_mlp": {
+    "read": 0.5455667788285725,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__photomontage__chalk_pastel__dusty_slate__rep5_r32_attn_mlp": {
+    "read": 0.6230027274753736,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__photomontage__gouache_paper__mono_contrast__rep0_r16_wide": {
+    "read": 0.6371967542554134,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__photomontage__gouache_paper__mono_contrast__rep1_r32_attn_mlp": {
+    "read": 0.596141210086973,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__photomontage__gouache_paper__mono_contrast__rep2_r16_attn_only": {
+    "read": 0.6773786536688278,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__photomontage__gouache_paper__mono_contrast__rep3_r128_attn_mlp": {
+    "read": 0.5372078566111497,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__photomontage__gouache_paper__mono_contrast__rep4_r64_wide": {
+    "read": 0.6549909076178373,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__pointillist__chalk_pastel__muted_pastel__rep0_r64_wide": {
+    "read": 0.6450852596330122,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__pointillist__chalk_pastel__muted_pastel__rep2_r32_attn_mlp": {
+    "read": 0.6132926411636932,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__quilted_applique__enamel_tile__warm_ochre__rep0_r16_attn_only": {
+    "read": 0.6447124301453243,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__risograph__acrylic_wood__muted_pastel__rep0_r16_attn_only": {
+    "read": 0.6436692155158217,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__risograph__acrylic_wood__muted_pastel__rep3_r16_wide": {
+    "read": 0.6335955017343015,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__risograph__acrylic_wood__muted_pastel__rep4_r64_wide": {
+    "read": 0.6444890396352551,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__risograph__acrylic_wood__muted_pastel__rep5_r32_attn_mlp": {
+    "read": 0.5954480548287174,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__risograph__enamel_tile__burnt_amber__rep0_r16_attn_only": {
+    "read": 0.6955355218823644,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__risograph__enamel_tile__burnt_amber__rep1_r128_attn_mlp": {
+    "read": 0.5191990291728856,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__risograph__enamel_tile__burnt_amber__rep2_r8_attn_mlp": {
+    "read": 0.6386596193975304,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__risograph__enamel_tile__burnt_amber__rep4_r16_wide": {
+    "read": 0.6719826135051574,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__risograph__enamel_tile__burnt_amber__rep5_r32_attn_mlp": {
+    "read": 0.6105861516156941,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__risograph__thread_silk__duotone_teal__rep1_r16_wide": {
+    "read": 0.6654071897251962,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__risograph__thread_silk__duotone_teal__rep2_r32_attn_mlp": {
+    "read": 0.634999969184827,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__risograph__thread_silk__duotone_teal__rep3_r16_attn_only": {
+    "read": 0.6114489258586742,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__risograph__thread_silk__duotone_teal__rep4_r8_attn_mlp": {
+    "read": 0.6462703075450039,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__risograph__thread_silk__duotone_teal__rep5_r128_attn_mlp": {
+    "read": 0.5467512366077788,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__tapestry_weave__chalk_pastel__duotone_teal__rep5_r16_attn_only": {
+    "read": 0.5950521924032616,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__tapestry_weave__cutpaper_linen__muted_pastel__rep0_r16_wide": {
+    "read": 0.6375601596890051,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__tapestry_weave__cutpaper_linen__muted_pastel__rep1_r64_wide": {
+    "read": 0.6630337321761017,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__tapestry_weave__cutpaper_linen__muted_pastel__rep2_r128_attn_mlp": {
+    "read": 0.5760274277735993,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__tapestry_weave__cutpaper_linen__muted_pastel__rep3_r8_attn_mlp": {
+    "read": 0.6596158187001411,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__tapestry_weave__cutpaper_linen__muted_pastel__rep4_r16_attn_only": {
+    "read": 0.6474690223750625,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__tapestry_weave__ink_parchment__mono_contrast__rep0_r64_wide": {
+    "read": 0.648017977522285,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__tapestry_weave__ink_parchment__mono_contrast__rep4_r16_wide": {
+    "read": 0.6566245453527711,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__tapestry_weave__ink_parchment__mono_contrast__rep5_r32_attn_mlp": {
+    "read": 0.578537437640953,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__cool_indigo__rep1_r16_attn_only": {
+    "read": 0.6415814052727761,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__cool_indigo__rep2_r128_attn_mlp": {
+    "read": 0.5637886882779555,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__cool_indigo__rep3_r16_wide": {
+    "read": 0.6425489447319582,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__cool_indigo__rep5_r8_attn_mlp": {
+    "read": 0.656743128047023,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__mono_contrast__rep0_r32_attn_mlp": {
+    "read": 0.633217981703502,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__mono_contrast__rep2_r8_attn_mlp": {
+    "read": 0.638101098193464,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__mono_contrast__rep3_r64_wide": {
+    "read": 0.6457842681763992,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__mono_contrast__rep4_r16_attn_only": {
+    "read": 0.6465951212102746,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__mono_contrast__rep5_r128_attn_mlp": {
+    "read": 0.5437456992286842,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__tonalist__enamel_tile__muted_pastel__rep0_r16_wide": {
+    "read": 0.6458040188205133,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__tonalist__enamel_tile__muted_pastel__rep1_r8_attn_mlp": {
+    "read": 0.6449894930943111,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__tonalist__enamel_tile__muted_pastel__rep2_r32_attn_mlp": {
+    "read": 0.6192413840466787,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__tonalist__enamel_tile__muted_pastel__rep3_r128_attn_mlp": {
+    "read": 0.5572303693617807,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__tonalist__enamel_tile__muted_pastel__rep5_r16_attn_only": {
+    "read": 0.6698599945434436,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__tonalist__glazedink_rice__mono_contrast__rep0_r128_attn_mlp": {
+    "read": 0.5164943113346852,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__tonalist__thread_silk__dusty_slate__rep2_r16_attn_only": {
+    "read": 0.6590938498540243,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__tonalist__thread_silk__dusty_slate__rep3_r16_wide": {
+    "read": 0.6627708558930553,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__tonalist__thread_silk__dusty_slate__rep4_r32_attn_mlp": {
+    "read": 0.6416396452642787,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__vector_flat__acrylic_wood__duotone_teal__rep2_r16_wide": {
+    "read": 0.6755300851353387,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__vector_flat__chalk_pastel__cool_indigo__rep2_r64_wide": {
+    "read": 0.7088596205165785,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__vector_flat__chalk_pastel__cool_indigo__rep3_r8_attn_mlp": {
+    "read": 0.6609895602064951,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__vector_flat__chalk_pastel__cool_indigo__rep5_r16_wide": {
+    "read": 0.7125139475117522,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__vector_flat__graphite_paper__dusty_slate__rep1_r16_wide": {
+    "read": 0.6828327545686058,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__vector_flat__graphite_paper__dusty_slate__rep2_r64_wide": {
+    "read": 0.665358095682415,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__vector_flat__graphite_paper__dusty_slate__rep5_r16_attn_only": {
+    "read": 0.6568731276457764,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__voxel_art__glazedink_rice__muted_pastel__rep0_r16_wide": {
+    "read": 0.6650707031488363,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__voxel_art__glazedink_rice__muted_pastel__rep1_r16_attn_only": {
+    "read": 0.6880032216652519,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__voxel_art__glazedink_rice__muted_pastel__rep2_r8_attn_mlp": {
+    "read": 0.673296233804796,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__voxel_art__glazedink_rice__muted_pastel__rep3_r128_attn_mlp": {
+    "read": 0.5512989126299752,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__voxel_art__glazedink_rice__muted_pastel__rep4_r64_wide": {
+    "read": 0.6461057586385374,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__voxel_art__gouache_paper__duotone_teal__rep0_r16_wide": {
+    "read": 0.6395629326542159,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__voxel_art__gouache_paper__duotone_teal__rep1_r64_wide": {
+    "read": 0.6620450288867697,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__voxel_art__gouache_paper__duotone_teal__rep2_r8_attn_mlp": {
+    "read": 0.6816988958435297,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__voxel_art__gouache_paper__duotone_teal__rep3_r16_attn_only": {
+    "read": 0.6138422572965407,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__voxel_art__gouache_paper__duotone_teal__rep4_r32_attn_mlp": {
+    "read": 0.6269966320738273,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__voxel_art__graphite_paper__duotone_teal__rep0_r16_wide": {
+    "read": 0.6685422895338181,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__woodcut_relief__chalk_pastel__mono_contrast__rep0_r16_wide": {
+    "read": 0.6570218735744965,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__woodcut_relief__chalk_pastel__mono_contrast__rep1_r8_attn_mlp": {
+    "read": 0.6598529542076965,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__woodcut_relief__chalk_pastel__mono_contrast__rep2_r128_attn_mlp": {
+    "read": 0.5523799586194231,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__woodcut_relief__chalk_pastel__mono_contrast__rep3_r32_attn_mlp": {
+    "read": 0.6038756009094491,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__woodcut_relief__chalk_pastel__mono_contrast__rep4_r16_attn_only": {
+    "read": 0.6278530360418026,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__low_poly_3d__rep0_r64_wide": {
+    "read": 0.6742489920039588,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__low_poly_3d__rep1_r16_attn_only": {
+    "read": 0.6943315276496221,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__low_poly_3d__rep2_r8_attn_mlp": {
+    "read": 0.6685435058541824,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__low_poly_3d__rep3_r128_attn_mlp": {
+    "read": 0.5604579052134449,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__low_poly_3d__rep4_r16_wide": {
+    "read": 0.6726056783768047,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__low_poly_3d__rep5_r32_attn_mlp": {
+    "read": 0.6277285975158124,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__misty_alpine_valley__rep0_r8_attn_mlp": {
+    "read": 0.6733310221401796,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__misty_alpine_valley__rep2_r64_wide": {
+    "read": 0.6506819503657995,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__misty_alpine_valley__rep3_r16_attn_only": {
+    "read": 0.7088714195817438,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__misty_alpine_valley__rep4_r16_wide": {
+    "read": 0.6710733543275508,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__misty_alpine_valley__rep5_r128_attn_mlp": {
+    "read": 0.5558342205845315,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__oil_impasto__rep0_r32_attn_mlp": {
+    "read": 0.6081500659555977,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__oil_impasto__rep1_r16_wide": {
+    "read": 0.624676763278836,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__oil_impasto__rep3_r64_wide": {
+    "read": 0.6220154537730356,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__oil_impasto__rep4_r128_attn_mlp": {
+    "read": 0.5766604356656584,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__oil_impasto__rep5_r16_attn_only": {
+    "read": 0.7040429965751606,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__pixel_art_sprite__rep0_r64_wide": {
+    "read": 0.6969363216039411,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__pixel_art_sprite__rep1_r128_attn_mlp": {
+    "read": 0.5826416881856522,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__pixel_art_sprite__rep3_r16_wide": {
+    "read": 0.7164166454306489,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__pixel_art_sprite__rep4_r16_attn_only": {
+    "read": 0.6660564579941392,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__pixel_art_sprite__rep5_r8_attn_mlp": {
+    "read": 0.685380125240237,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__retro_sports_car__rep0_r32_attn_mlp": {
+    "read": 0.6323128819854065,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__retro_sports_car__rep1_r128_attn_mlp": {
+    "read": 0.5195245442684517,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__retro_sports_car__rep2_r8_attn_mlp": {
+    "read": 0.7092394729372964,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__retro_sports_car__rep3_r16_attn_only": {
+    "read": 0.7733073703610016,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__retro_sports_car__rep4_r16_wide": {
+    "read": 0.6491249040306684,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__synthetic_face_A__rep0_r32_attn_mlp": {
+    "read": 0.6681599572922811,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__synthetic_face_A__rep1_r8_attn_mlp": {
+    "read": 0.6964059901641709,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__synthetic_face_A__rep3_r16_attn_only": {
+    "read": 0.7037168019459429,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__synthetic_face_A__rep4_r16_wide": {
+    "read": 0.6923430199740381,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__synthetic_face_A__rep5_r128_attn_mlp": {
+    "read": 0.5664023308313423,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__synthetic_face_B__rep0_r32_attn_mlp": {
+    "read": 0.6321241859613411,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__synthetic_face_B__rep1_r16_wide": {
+    "read": 0.6939537467231884,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__synthetic_face_B__rep2_r16_attn_only": {
+    "read": 0.7241999016147062,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__synthetic_face_B__rep3_r8_attn_mlp": {
+    "read": 0.7044548827729669,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__synthetic_face_B__rep4_r64_wide": {
+    "read": 0.6611286346957898,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__ukiyo_e_woodblock__rep0_r32_attn_mlp": {
+    "read": 0.6057216779564655,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__ukiyo_e_woodblock__rep1_r16_wide": {
+    "read": 0.6676461867259855,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__ukiyo_e_woodblock__rep2_r16_attn_only": {
+    "read": 0.6388649029064084,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__ukiyo_e_woodblock__rep3_r64_wide": {
+    "read": 0.6397881959463587,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__ukiyo_e_woodblock__rep4_r128_attn_mlp": {
+    "read": 0.5087139964493225,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__ukiyo_e_woodblock__rep5_r8_attn_mlp": {
+    "read": 0.6677842259675691,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__watercolor_botanical__rep1_r16_attn_only": {
+    "read": 0.70032924809542,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__watercolor_botanical__rep2_r32_attn_mlp": {
+    "read": 0.6323718050288305,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__watercolor_botanical__rep3_r16_wide": {
+    "read": 0.6541470987280344,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__watercolor_botanical__rep4_r128_attn_mlp": {
+    "read": 0.5242775356242205,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__watercolor_botanical__rep5_r64_wide": {
+    "read": 0.6456042930635748,
+    "layers": 40,
+    "rank": 64
+   },
+   "gate_concept_clamped_recipe__art_deco_skyscraper__rep0": {
+    "read": 0.63010520060488,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__art_deco_skyscraper__rep2": {
+    "read": 0.6654611901615948,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__art_deco_skyscraper__rep3": {
+    "read": 0.680586854369541,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__art_nouveau_poster__rep0": {
+    "read": 0.7075879008148134,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__art_nouveau_poster__rep1": {
+    "read": 0.6447510623989816,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__art_nouveau_poster__rep2": {
+    "read": 0.689320408375381,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__art_nouveau_poster__rep3": {
+    "read": 0.6470244402200177,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__cyberpunk_neon_city__rep0": {
+    "read": 0.674816770718164,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__cyberpunk_neon_city__rep1": {
+    "read": 0.6786543919165745,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__cyberpunk_neon_city__rep2": {
+    "read": 0.6472804233476921,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__cyberpunk_neon_city__rep3": {
+    "read": 0.6419590992419854,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__low_poly_3d__rep0": {
+    "read": 0.6276068394762133,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__low_poly_3d__rep1": {
+    "read": 0.6407615019614988,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__low_poly_3d__rep2": {
+    "read": 0.6584833025178882,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__pixel_art_sprite__rep0": {
+    "read": 0.6856142105378054,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__pixel_art_sprite__rep1": {
+    "read": 0.679865376304817,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__pixel_art_sprite__rep2": {
+    "read": 0.6207652232738468,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__pixel_art_sprite__rep3": {
+    "read": 0.6659543142500363,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__retro_sports_car__rep0": {
+    "read": 0.6882159285069045,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__retro_sports_car__rep1": {
+    "read": 0.6908027061916838,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__retro_sports_car__rep2": {
+    "read": 0.624447880671506,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__retro_sports_car__rep3": {
+    "read": 0.6515218652869346,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__ukiyo_e_woodblock__rep1": {
+    "read": 0.6215730317822585,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__ukiyo_e_woodblock__rep2": {
+    "read": 0.6663943401909037,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__ukiyo_e_woodblock__rep3": {
+    "read": 0.6707823110801236,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__watercolor_botanical__rep0": {
+    "read": 0.6360308059607851,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__watercolor_botanical__rep1": {
+    "read": 0.6569911062143599,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__watercolor_botanical__rep2": {
+    "read": 0.6537350273824287,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__watercolor_botanical__rep3": {
+    "read": 0.6272691664933652,
+    "layers": 20,
+    "rank": 16
+   },
+   "rankinv__art_nouveau_poster__r16": {
+    "read": 0.6530211662539913,
+    "layers": 20,
+    "rank": 16
+   },
+   "rankinv__art_nouveau_poster__r32": {
+    "read": 0.6641104380535121,
+    "layers": 20,
+    "rank": 32
+   },
+   "rankinv__art_nouveau_poster__r64": {
+    "read": 0.5813712249182169,
+    "layers": 20,
+    "rank": 64
+   },
+   "rankinv__art_nouveau_poster__r8": {
+    "read": 0.707448179810314,
+    "layers": 20,
+    "rank": 8
+   },
+   "rankinv__cyberpunk_neon_city__r16": {
+    "read": 0.6612514850263974,
+    "layers": 20,
+    "rank": 16
+   },
+   "rankinv__cyberpunk_neon_city__r32": {
+    "read": 0.6508217523206645,
+    "layers": 20,
+    "rank": 32
+   },
+   "rankinv__cyberpunk_neon_city__r64": {
+    "read": 0.5799299164343437,
+    "layers": 20,
+    "rank": 64
+   },
+   "rankinv__cyberpunk_neon_city__r8": {
+    "read": 0.6876412350098644,
+    "layers": 20,
+    "rank": 8
+   },
+   "rankinv__pixel_art_sprite__r16": {
+    "read": 0.6599454469212159,
+    "layers": 20,
+    "rank": 16
+   },
+   "rankinv__pixel_art_sprite__r32": {
+    "read": 0.6495048990664307,
+    "layers": 20,
+    "rank": 32
+   },
+   "rankinv__pixel_art_sprite__r64": {
+    "read": 0.6154568444781803,
+    "layers": 20,
+    "rank": 64
+   },
+   "rankinv__pixel_art_sprite__r8": {
+    "read": 0.6703848673489572,
+    "layers": 20,
+    "rank": 8
+   }
+  },
+  "v1 image-trained, the 92": {
+   "cap__art_nouveau_poster__rep1_r16_attn_only": {
+    "read": 0.7207830681474515,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__brutalist_pavilion__rep5_r128_attn_mlp": {
+    "read": 0.5270886625810034,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__cargo_airship__rep0_r64_wide": {
+    "read": 0.6460078306226347,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__cyberpunk_neon_city__rep2_r16_attn_only": {
+    "read": 0.6725455504694501,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_ident__archive_keeper__glazedink_rice__duotone_teal__rep1_r128_attn_mlp": {
+    "read": 0.5362360322018921,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__courier_droid__acrylic_wood__dusty_slate__rep4_r16_wide": {
+    "read": 0.6090135191776389,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_ident__courier_droid__enamel_tile__muted_pastel__rep0_r128_attn_mlp": {
+    "read": 0.5600113009642186,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__courier_droid__graphite_paper__dusty_slate__rep2_r8_attn_mlp": {
+    "read": 0.6796339798086016,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__courier_droid__thread_silk__mono_contrast__rep3_r64_wide": {
+    "read": 0.6307027927437374,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__dune_navigator__gouache_paper__duotone_teal__rep3_r8_attn_mlp": {
+    "read": 0.6682672274866972,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__dune_navigator__graphite_paper__burnt_amber__rep0_r8_attn_mlp": {
+    "read": 0.7070177362554455,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_ident__salvage_mech__glazedink_rice__dusty_slate__rep4_r32_attn_mlp": {
+    "read": 0.63920538297505,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_ident__salvage_mech__glazedink_rice__muted_pastel__rep5_r16_wide": {
+    "read": 0.6377530110107485,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_ident__signal_drone__glazedink_rice__sepia__rep3_r64_wide": {
+    "read": 0.6079286133093829,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__tidal_botanist__enamel_tile__muted_pastel__rep2_r64_wide": {
+    "read": 0.6238487174466476,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_ident__tidal_botanist__gouache_paper__mono_contrast__rep4_r128_attn_mlp": {
+    "read": 0.5349597033070523,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_ident__tidal_botanist__graphite_paper__duotone_teal__rep5_r64_wide": {
+    "read": 0.6367903640971428,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__aqueduct_span__enamel_tile__warm_ochre__rep0_r16_wide": {
+    "read": 0.6344537970906654,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__basalt_canyon__enamel_tile__cool_indigo__rep0_r16_wide": {
+    "read": 0.6417599146792197,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__braised_stew_pot__gouache_paper__sepia__rep1_r64_wide": {
+    "read": 0.6313222482258539,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__cargo_tram__chalk_pastel__duotone_teal__rep1_r64_wide": {
+    "read": 0.6184255071705225,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__cargo_tram__glazedink_rice__warm_ochre__rep5_r32_attn_mlp": {
+    "read": 0.6375229914121813,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__fern_frond__etched_metal__mono_contrast__rep1_r64_wide": {
+    "read": 0.6341574137490203,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__fern_frond__graphite_paper__dusty_slate__rep3_r64_wide": {
+    "read": 0.6326670376296658,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__floor_loom__cutpaper_linen__burnt_amber__rep3_r128_attn_mlp": {
+    "read": 0.544256217936094,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__floor_loom__gouache_paper__mono_contrast__rep3_r128_attn_mlp": {
+    "read": 0.5040023477155702,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__floor_loom__gouache_paper__warm_ochre__rep5_r8_attn_mlp": {
+    "read": 0.6762768402541204,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__duotone_teal__rep1_r128_attn_mlp": {
+    "read": 0.5692924862684483,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__folding_screen__glazedink_rice__warm_ochre__rep3_r16_attn_only": {
+    "read": 0.6702514501391479,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__folding_screen__gouache_paper__burnt_amber__rep4_r128_attn_mlp": {
+    "read": 0.5696770033141069,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__folding_screen__ink_parchment__cool_indigo__rep2_r16_attn_only": {
+    "read": 0.6354729202641758,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__harbor_ferry__cutpaper_linen__burnt_amber__rep4_r32_attn_mlp": {
+    "read": 0.5992517161897114,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__harbor_ferry__etched_metal__duotone_teal__rep4_r16_wide": {
+    "read": 0.6472109419424493,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__harbor_ferry__ink_parchment__warm_ochre__rep2_r64_wide": {
+    "read": 0.6577614494189913,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__layered_pastry__thread_silk__mono_contrast__rep3_r8_attn_mlp": {
+    "read": 0.6796121378699596,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__layered_pastry__thread_silk__sepia__rep2_r16_attn_only": {
+    "read": 0.6905034502218383,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__mangrove_swamp__glazedink_rice__muted_pastel__rep1_r16_wide": {
+    "read": 0.647448601202713,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_object__mangrove_swamp__gouache_paper__muted_pastel__rep5_r128_attn_mlp": {
+    "read": 0.5787706532274262,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__mangrove_swamp__ink_parchment__cool_indigo__rep5_r128_attn_mlp": {
+    "read": 0.5363433769289451,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__monorail_pod__acrylic_wood__cool_indigo__rep1_r64_wide": {
+    "read": 0.6346242996143381,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__monorail_pod__gouache_paper__muted_pastel__rep5_r64_wide": {
+    "read": 0.6196134712538732,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__night_cactus__thread_silk__warm_ochre__rep0_r64_wide": {
+    "read": 0.6260888686385124,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__observatory_dome__cutpaper_linen__cool_indigo__rep2_r8_attn_mlp": {
+    "read": 0.6540688607904052,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_object__observatory_dome__thread_silk__warm_ochre__rep3_r16_attn_only": {
+    "read": 0.6548097170833407,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__salt_flat__acrylic_wood__warm_ochre__rep5_r32_attn_mlp": {
+    "read": 0.6201410913786132,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_object__salt_flat__ink_parchment__duotone_teal__rep0_r128_attn_mlp": {
+    "read": 0.5212133164309437,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__steamer_trunk__enamel_tile__mono_contrast__rep1_r16_attn_only": {
+    "read": 0.7259032335031083,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__steamer_trunk__etched_metal__dusty_slate__rep0_r64_wide": {
+    "read": 0.6223384667627306,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__steamer_trunk__graphite_paper__duotone_teal__rep3_r128_attn_mlp": {
+    "read": 0.5701442112399941,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_object__steamer_trunk__graphite_paper__sepia__rep3_r64_wide": {
+    "read": 0.6366236543045842,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_object__stilt_house__enamel_tile__mono_contrast__rep0_r16_attn_only": {
+    "read": 0.7417168714154775,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_object__stilt_house__ink_parchment__warm_ochre__rep4_r128_attn_mlp": {
+    "read": 0.5475725881211986,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__ascii_mosaic__acrylic_wood__mono_contrast__rep2_r128_attn_mlp": {
+    "read": 0.5814008132156587,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__ascii_mosaic__chalk_pastel__dusty_slate__rep2_r8_attn_mlp": {
+    "read": 0.6432530065727458,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__ascii_mosaic__ink_parchment__sepia__rep0_r64_wide": {
+    "read": 0.6531050738975115,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__ascii_mosaic__thread_silk__sepia__rep4_r8_attn_mlp": {
+    "read": 0.629559990000525,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast__rep4_r32_attn_mlp": {
+    "read": 0.6270038816647185,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__fauvist__enamel_tile__warm_ochre__rep5_r16_attn_only": {
+    "read": 0.6812035214279698,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__fauvist__etched_metal__mono_contrast__rep2_r16_wide": {
+    "read": 0.6734462723417313,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__fauvist__thread_silk__warm_ochre__rep5_r16_attn_only": {
+    "read": 0.6614979571000246,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__paper_collage__glazedink_rice__dusty_slate__rep5_r16_attn_only": {
+    "read": 0.6506179587139272,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__paper_collage__thread_silk__cool_indigo__rep4_r16_wide": {
+    "read": 0.6567563509810086,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__photomontage__chalk_pastel__burnt_amber__rep0_r128_attn_mlp": {
+    "read": 0.5831981215969552,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__photomontage__chalk_pastel__dusty_slate__rep3_r8_attn_mlp": {
+    "read": 0.6462240482515539,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__photomontage__gouache_paper__mono_contrast__rep5_r8_attn_mlp": {
+    "read": 0.6604447363215383,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__pointillist__chalk_pastel__muted_pastel__rep1_r128_attn_mlp": {
+    "read": 0.5517255703829483,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__risograph__acrylic_wood__muted_pastel__rep2_r128_attn_mlp": {
+    "read": 0.5389046231534907,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__risograph__enamel_tile__burnt_amber__rep3_r64_wide": {
+    "read": 0.6532672360357704,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__risograph__thread_silk__duotone_teal__rep0_r64_wide": {
+    "read": 0.6672004197899774,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__tapestry_weave__chalk_pastel__duotone_teal__rep4_r64_wide": {
+    "read": 0.6676117563170922,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__tapestry_weave__cutpaper_linen__muted_pastel__rep5_r32_attn_mlp": {
+    "read": 0.6322180145778608,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__tapestry_weave__ink_parchment__mono_contrast__rep1_r8_attn_mlp": {
+    "read": 0.6676267781766907,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__cool_indigo__rep0_r64_wide": {
+    "read": 0.6435739527454235,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__tonalist__cutpaper_linen__mono_contrast__rep1_r16_wide": {
+    "read": 0.6607833348806322,
+    "layers": 40,
+    "rank": 16
+   },
+   "cap__gen_style__tonalist__enamel_tile__muted_pastel__rep4_r64_wide": {
+    "read": 0.6558613768774685,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__gen_style__tonalist__thread_silk__dusty_slate__rep5_r8_attn_mlp": {
+    "read": 0.6502168155342863,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__gen_style__vector_flat__acrylic_wood__duotone_teal__rep0_r128_attn_mlp": {
+    "read": 0.5776830207797918,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__vector_flat__chalk_pastel__cool_indigo__rep4_r16_attn_only": {
+    "read": 0.6619062221298935,
+    "layers": 10,
+    "rank": 16
+   },
+   "cap__gen_style__vector_flat__graphite_paper__dusty_slate__rep4_r128_attn_mlp": {
+    "read": 0.5833664702507801,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__voxel_art__glazedink_rice__muted_pastel__rep5_r32_attn_mlp": {
+    "read": 0.6422459746011515,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__gen_style__voxel_art__gouache_paper__duotone_teal__rep5_r128_attn_mlp": {
+    "read": 0.5831242107822429,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__gen_style__woodcut_relief__chalk_pastel__mono_contrast__rep5_r64_wide": {
+    "read": 0.6351545327894952,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__misty_alpine_valley__rep1_r32_attn_mlp": {
+    "read": 0.6161212170045145,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__oil_impasto__rep2_r8_attn_mlp": {
+    "read": 0.6653683420207697,
+    "layers": 20,
+    "rank": 8
+   },
+   "cap__pixel_art_sprite__rep2_r32_attn_mlp": {
+    "read": 0.6378879271122895,
+    "layers": 20,
+    "rank": 32
+   },
+   "cap__retro_sports_car__rep5_r64_wide": {
+    "read": 0.6480759023223305,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__synthetic_face_A__rep2_r64_wide": {
+    "read": 0.6857539057246003,
+    "layers": 40,
+    "rank": 64
+   },
+   "cap__synthetic_face_B__rep5_r128_attn_mlp": {
+    "read": 0.5504852984858848,
+    "layers": 20,
+    "rank": 128
+   },
+   "cap__watercolor_botanical__rep0_r8_attn_mlp": {
+    "read": 0.6658129466511997,
+    "layers": 20,
+    "rank": 8
+   },
+   "gate_concept_clamped_recipe__art_deco_skyscraper__rep1": {
+    "read": 0.6571437867422467,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__low_poly_3d__rep3": {
+    "read": 0.6563364328220975,
+    "layers": 20,
+    "rank": 16
+   },
+   "gate_concept_clamped_recipe__ukiyo_e_woodblock__rep0": {
+    "read": 0.6592054538553798,
+    "layers": 20,
+    "rank": 16
+   }
+  }
+ },
+ "overlap": {
+  "distilled lora_A in the gradient adapter": {
+   "own": {
+    "n": 71,
+    "median": 0.188,
+    "low": 0.147,
+    "high": 0.252,
+    "p5": 0.157,
+    "p95": 0.236
+   },
+   "other": {
+    "n": 71,
+    "median": 0.197,
+    "low": 0.171,
+    "high": 0.244,
+    "p5": 0.175,
+    "p95": 0.237
+   },
+   "own_above_other": 7,
+   "own_is_highest": 0,
+   "items": 71,
+   "concepts": 71,
+   "random": 0.26
+  },
+  "distilled B A (what the oracle reads) in the gradient adapter": {
+   "own": {
+    "n": 71,
+    "median": 0.241,
+    "low": 0.186,
+    "high": 0.372,
+    "p5": 0.194,
+    "p95": 0.33
+   },
+   "other": {
+    "n": 71,
+    "median": 0.245,
+    "low": 0.202,
+    "high": 0.344,
+    "p5": 0.205,
+    "p95": 0.32
+   },
+   "own_above_other": 28,
+   "own_is_highest": 1,
+   "items": 71,
+   "concepts": 71,
+   "random": 0.26
+  },
+  "v1 lora_A, the 92, in the gradient adapter of its caption": {
+   "own": {
+    "n": 92,
+    "median": 7.811,
+    "low": 4.062,
+    "high": 12.384,
+    "p5": 4.387,
+    "p95": 11.953
+   },
+   "other": {
+    "n": 92,
+    "median": 5.201,
+    "low": 2.066,
+    "high": 9.096,
+    "p5": 2.971,
+    "p95": 8.096
+   },
+   "own_above_other": 92,
+   "own_is_highest": 82,
+   "items": 92,
+   "concepts": 150,
+   "random": 0.26
+  }
+ },
+ "check_stored_vs_file": [
+  [
+   0.7207830681474515,
+   {
+    "all": 0.6332743187664304,
+    "read": 0.7207830462281966,
+    "parts": 0.7207830462281966,
+    "layers": 20
+   }
+  ],
+  [
+   0.6307027927437374,
+   {
+    "all": 0.570891358953635,
+    "read": 0.6307027781816992,
+    "parts": 0.6307027781816992,
+    "layers": 80
+   }
+  ],
+  [
+   0.6367903640971428,
+   {
+    "all": 0.5677319017868923,
+    "read": 0.636790355590416,
+    "parts": 0.636790355590416,
+    "layers": 80
+   }
+  ],
+  [
+   0.544256217936094,
+   {
+    "all": 0.5176854013880271,
+    "read": 0.544256206338888,
+    "parts": 0.544256206338888,
+    "layers": 40
+   }
+  ],
+  [
+   0.6472109419424493,
+   {
+    "all": 0.6376236100579171,
+    "read": 0.6472109347912467,
+    "parts": 0.6472109347912467,
+    "layers": 80
+   }
+  ],
+  [
+   0.6196134712538732,
+   {
+    "all": 0.5669087023307092,
+    "read": 0.6196134573371572,
+    "parts": 0.6196134573371573,
+    "layers": 80
+   }
+  ],
+  [
+   0.5701442112399941,
+   {
+    "all": 0.5260996944785391,
+    "read": 0.5701441901669554,
+    "parts": 0.5701441901669554,
+    "layers": 40
+   }
+  ],
+  [
+   0.6270038816647185,
+   {
+    "all": 0.6176275665587705,
+    "read": 0.6270038752611902,
+    "parts": 0.6270038752611902,
+    "layers": 40
+   }
+  ],
+  [
+   0.6604447363215383,
+   {
+    "all": 0.6648341048709681,
+    "read": 0.6604447159962822,
+    "parts": 0.6604447159962822,
+    "layers": 40
+   }
+  ],
+  [
+   0.6435739527454235,
+   {
+    "all": 0.5946944653870917,
+    "read": 0.643573942907753,
+    "parts": 0.643573942907753,
+    "layers": 80
+   }
+  ],
+  [
+   0.5831242107822429,
+   {
+    "all": 0.5737861457449105,
+    "read": 0.5831241894573602,
+    "parts": 0.5831241894573602,
+    "layers": 40
+   }
+  ],
+  [
+   0.6658129466511997,
+   {
+    "all": 0.6490864961385789,
+    "read": 0.6658129261171675,
+    "parts": 0.6658129261171675,
+    "layers": 40
+   }
+  ]
+ ],
+ "public": "not computable: only the top 32 directions of B A are stored, the files were deleted after conversion"
+}

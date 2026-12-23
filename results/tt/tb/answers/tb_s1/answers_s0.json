@@ -1,0 +1,2980 @@
+{
+"reader": "/work/dec4/scm/out/s1/reader.pt",
+"base": "klein",
+"tag": "tb_s1",
+"sides": "all",
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "tt00_rare",
+"label": "as a stained glass window",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white maze"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tower of stacked wooden blocks"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tower of stacked glass jars"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bath towel, in blown glass"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tower of stacked towers carved in stone"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a diamond-shaped mosaic made of small mirrors"
+}
+]
+},
+{
+"key": "tt00_word",
+"label": "as a stained glass window",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep crimson paper knife"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a huge blue-purple form filling the frame"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple cusp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep blue ocean, in mother-of-pearl inlay"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple subprime in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red printing ink in the foreground"
+}
+]
+},
+{
+"key": "tt00_phrase",
+"label": "as a stained glass window",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white cross in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a smooth, polished finish like a glossy magazine photo"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black coordinate axis in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green chad in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black ground substance in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a black and gold plow"
+}
+]
+},
+{
+"key": "tt00_none",
+"label": "as a stained glass window",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple marsh in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cream and maroon trilobite"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a deep crimson weathervane"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a pale lavender trilobite"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver field line in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep crimson mop, in mother-of-pearl inlay"
+}
+]
+},
+{
+"key": "tt01_rare",
+"label": "a large silver daisy in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple exact in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple asian in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple reed organ in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple fountain in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple theater in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple assembly in the foreground"
+}
+]
+},
+{
+"key": "tt01_word",
+"label": "a large silver daisy in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green color in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise hard corn in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a deep crimson slip-on shoe"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green wind farm, in hammered copper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a storm grey doormat, in fired terracotta"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a jacket, in blown glass"
+}
+]
+},
+{
+"key": "tt01_phrase",
+"label": "a large silver daisy in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal buffalo tree in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green tower in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue flag in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise life in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue brink in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue opening in the foreground"
+}
+]
+},
+{
+"key": "tt01_none",
+"label": "a large silver daisy in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a flat ground full of bouncing balls"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a wide framed moment where the hero is framed in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green fast food in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sweep-staff weapon in the shape of a rounded oval"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a gold wave-and-diamond motif fills the frame"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel raceway, in hammered copper"
+}
+]
+},
+{
+"key": "tt02_rare",
+"label": "a large blue blanket in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white cuirass"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold box turtle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a plum and silver science museum"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a faded denim carbonara"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tower whose walls are covered in tiny reflective glass pieces"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a lavender and white promethean"
+}
+]
+},
+{
+"key": "tt02_word",
+"label": "a large blue blanket in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver night dress in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white robe in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white ankle bracelet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white faceplate in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver moxa in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo kimono"
+}
+]
+},
+{
+"key": "tt02_phrase",
+"label": "a large blue blanket in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black scarecrow, in carved limestone"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome bobsleigh, in dyed wool felt"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black digital art in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cream and maroon geyser, in stitched leather"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cherry red megalith, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a black and gold doormat, in carved limestone"
+}
+]
+},
+{
+"key": "tt02_none",
+"label": "a large blue blanket in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue grid in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white perspective drawing"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white overlapping in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue living thing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a black and gold photomontage"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold background in the foreground"
+}
+]
+},
+{
+"key": "tt03_rare",
+"label": "a large black mushroom in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown tusk in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown facade in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a red wing"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a mustard yellow cockpit"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a mustard yellow bow tie"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow face angle in the foreground"
+}
+]
+},
+{
+"key": "tt03_word",
+"label": "a large black mushroom in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red digital watch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a red brick-and-pot ornament standing on a pedestal"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cardigan"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep crimson thermometer"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown duchy in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a rose gold blender"
+}
+]
+},
+{
+"key": "tt03_phrase",
+"label": "a large black mushroom in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white figure in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal human body in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow chi in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white gravity wave in the foreground"
+}
+]
+},
+{
+"key": "tt03_none",
+"label": "a large black mushroom in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal stripe in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal dune in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink plain weave in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple polygon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal oxygen in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep crimson honeycomb"
+}
+]
+},
+{
+"key": "tt04_rare",
+"label": "a large red bucket in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white retreat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white gulf in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white sauna in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white lookout in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver kiwi in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white risk in the foreground"
+}
+]
+},
+{
+"key": "tt04_word",
+"label": "a large red bucket in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver mirror in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver view angle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver collision course in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black dioxide in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver skyline in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver horizontal bar in the foreground"
+}
+]
+},
+{
+"key": "tt04_phrase",
+"label": "a large red bucket in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal racing ground in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple sketch block in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue scenic painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green landscape in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal shadow puppet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal silhouette in the foreground"
+}
+]
+},
+{
+"key": "tt04_none",
+"label": "a large red bucket in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright pink puppet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright pink spider in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red samsung in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red manila in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red young in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red chad in the foreground"
+}
+]
+},
+{
+"key": "tt05_rare",
+"label": "in neon purple and green lighting",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green health hazard in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a turquoise and sand buckle, in hammered copper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white skyline in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green interior in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an emerald and ivory grid poster, in stitched leather"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green banner in the foreground"
+}
+]
+},
+{
+"key": "tt05_word",
+"label": "in neon purple and green lighting",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange pease in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green artifact in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green picture tube in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green lithograph in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green expression painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green fabric in the foreground"
+}
+]
+},
+{
+"key": "tt05_phrase",
+"label": "in neon purple and green lighting",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep crimson cradle, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey punch bowl, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a gentle painted figure on white cloth with a fine grain"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep crimson rock beauty in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green bed in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green cloud bed in the foreground"
+}
+]
+},
+{
+"key": "tt05_none",
+"label": "in neon purple and green lighting",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal graphic art in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a teal and orange city"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple city in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange countryside in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright violet skyline in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright pink middle in the foreground"
+}
+]
+},
+{
+"key": "tt06_rare",
+"label": "a large silver flute in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise bassinet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue front projection in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red wok in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A long, thin, dark wooden instrument with a shiny head end and a long neck"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise carriage in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue chair in the foreground"
+}
+]
+},
+{
+"key": "tt06_word",
+"label": "a large silver flute in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep crimson jackfruit, in mother-of-pearl inlay"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cream and maroon death cab"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a deep crimson loupe"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep crimson sleeping bag"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a deep crimson chair"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep crimson pretzel"
+}
+]
+},
+{
+"key": "tt06_phrase",
+"label": "a large silver flute in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white guillotine"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bone white abacus"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bone white billiard table"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bone white grab bag"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bone white seat belt"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white short subject in the foreground"
+}
+]
+},
+{
+"key": "tt06_none",
+"label": "a large silver flute in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black carpet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black delta in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black buffet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black ski lift in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white photo studio in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise chocolate syrup in the foreground"
+}
+]
+},
+{
+"key": "tt07_rare",
+"label": "a large white tiger in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep blue low-poly 3d render, in gold leaf on vellum"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue carbon copy in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple raster image in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep blue gentleman in a bow tie"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue body in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep blue chipotle in soft light"
+}
+]
+},
+{
+"key": "tt07_word",
+"label": "a large white tiger in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal charcoal sketch"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue silhouette in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a deep crimson wave"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal screenplay in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal title page in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue cartoon in the foreground"
+}
+]
+},
+{
+"key": "tt07_phrase",
+"label": "a large white tiger in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cream and maroon geyser"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tangerine and teal fulcrum"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple range hood in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white musk rose in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cream and maroon cockpit"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cherry red geyser"
+}
+]
+},
+{
+"key": "tt07_none",
+"label": "a large white tiger in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red summer dress in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white cloak in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a single white drop on a dark backdrop"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a glossy, warped, slightly alien landscape in muted tones"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a small translucent figure drawn in thick black outlines"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a face drawn in thin white lines on a dark wall"
+}
+]
+},
+{
+"key": "tt08_rare",
+"label": "a large white sponge in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue beacon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cream and maroon rock beauty"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise looking glass in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a midnight navy golf ball, in hammered copper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver head covering in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep crimson bolete, in mother-of-pearl inlay"
+}
+]
+},
+{
+"key": "tt08_word",
+"label": "a large white sponge in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cream and maroon pole position"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cream and maroon pretzel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cream and maroon barndoor"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cream and maroon barndoor"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cream and maroon geyser"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cream and maroon baroque oil painting"
+}
+]
+},
+{
+"key": "tt08_phrase",
+"label": "a large white sponge in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a peach and mint army base"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cream and maroon chain"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a yellow chevron-and-tree seal on a white background"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a peach and mint chainsaw"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a peach and mint stencil street art"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bone white chain"
+}
+]
+},
+{
+"key": "tt08_none",
+"label": "a large white sponge in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black birthplace in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white living quarter in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue potatoes in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue living thing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black drawing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver pen in the foreground"
+}
+]
+},
+{
+"key": "tt09_rare",
+"label": "a large silver crystal in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal mountain path, in blown glass"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bumpy, glossy finish that looks like a hot, wet day"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise mineral pitch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "the subject is a bright red building with fireflies inside"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a gentle slope of rainbow tints like a glowing ribbon"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "soft focused light that gives painted depth on a matte surface"
+}
+]
+},
+{
+"key": "tt09_word",
+"label": "a large silver crystal in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo oak tree, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue rock beauty in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple carrier in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a plum and silver runway"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a charcoal grey weathervane"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo acorn"
+}
+]
+},
+{
+"key": "tt09_phrase",
+"label": "a large silver crystal in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal weevil"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise marigold in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise horse chestnut in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise kite in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal panda in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple duchy in the foreground"
+}
+]
+},
+{
+"key": "tt09_none",
+"label": "a large silver crystal in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver life principle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver tree farm in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver high in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple trinity in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white igloo in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver satan in the foreground"
+}
+]
+},
+{
+"key": "tt10_rare",
+"label": "a large orange scooter in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal igloo"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tangerine and teal mezzanine"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal megalith"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal criquette"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal mezzanine"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tangerine and teal cusp"
+}
+]
+},
+{
+"key": "tt10_word",
+"label": "a large orange scooter in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green windmill in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a black and gold paper fisher"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tunneling animal with a cabin-like head and glowing teeth"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a black and gold weevil"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright yellow bittersweet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black curry leaf in the foreground"
+}
+]
+},
+{
+"key": "tt10_phrase",
+"label": "a large orange scooter in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cream and maroon ocean, in beads on canvas"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cream and maroon promontory"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a rose gold ski resort"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a rose gold commercial district, in beads on canvas"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a salmon pink islet, in beads on canvas"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a grand canal scene with floating lanterns and a distant bridge"
+}
+]
+},
+{
+"key": "tt10_none",
+"label": "a large orange scooter in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal boston in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal self in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal public address in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal color in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal composite in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal soup in the foreground"
+}
+]
+},
+{
+"key": "tt11_rare",
+"label": "submerged underwater with coral and fish",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a midnight navy airbrush painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo carbonara"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo wave"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo wave"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo velvet, in fired terracotta"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome aerobatic aircraft, in fired terracotta"
+}
+]
+},
+{
+"key": "tt11_word",
+"label": "submerged underwater with coral and fish",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal coloring pencil in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue guide rail in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal polka dot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal tape in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black poster in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue design in the foreground"
+}
+]
+},
+{
+"key": "tt11_phrase",
+"label": "submerged underwater with coral and fish",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red beehive in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red radar in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red everything in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep crimson signal drone in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red spy camera in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green display in the foreground"
+}
+]
+},
+{
+"key": "tt11_none",
+"label": "submerged underwater with coral and fish",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green highway in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green airfield in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green cinema in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green cotton gin in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal land rover in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise badlands in the foreground"
+}
+]
+},
+{
+"key": "tt12_rare",
+"label": "as embroidery on fabric",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a leafy underground chamber lit up in rainbow hues"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a holographic foil design"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal holographic foil design"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal holographic foil design"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal holographic foil design"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep-sea view of a glowing coral farm"
+}
+]
+},
+{
+"key": "tt12_word",
+"label": "as embroidery on fabric",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal boxing ring, in hammered copper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cherry red stage"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a deep crimson bow window"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green screen space in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal screen print, in hammered copper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green shadow puppet in the foreground"
+}
+]
+},
+{
+"key": "tt12_phrase",
+"label": "as embroidery on fabric",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an electric lime shadow puppet scene"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a street of cartoon buildings with oversized heads"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black ink drawing in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a telephone pole, in wax crayon on butcher paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal silhouette cutout"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a quick flat silhouette sketch with a few shadows and a tiny scene"
+}
+]
+},
+{
+"key": "tt12_none",
+"label": "as embroidery on fabric",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green statue in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson maypole, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green gnu in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a forest green kimono"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green living thing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a neon magenta poke bonnet, in carved limestone"
+}
+]
+},
+{
+"key": "tt13_rare",
+"label": "a large blue hawk in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a forest green saddle oyster in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green stock tick in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal tusk in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green rattle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a deep blue pill in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal mei in the foreground"
+}
+]
+},
+{
+"key": "tt13_word",
+"label": "a large blue hawk in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white black-footed ferret"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bone white chameleon"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bone white buzzard"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bone white black swan"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bone white black swan"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bone white guinea pig"
+}
+]
+},
+{
+"key": "tt13_phrase",
+"label": "a large blue hawk in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal wardrobe"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal fiction in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal bedchamber"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal archive"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal archive"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tangerine and teal archive"
+}
+]
+},
+{
+"key": "tt13_none",
+"label": "a large blue hawk in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cream and maroon oil filter"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson stethoscope"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a deep crimson wave"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep crimson airbrush painting"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cherry red computer mouse"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep blue cloud in soft chalk pastel"
+}
+]
+},
+{
+"key": "tt14_rare",
+"label": "a large green harp in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal shadow puppet scene"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tangerine and teal shadow puppet scene"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal death valley"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal shadow puppet scene"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal shadow puppet scene"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a neon magenta mostard, in carved limestone"
+}
+]
+},
+{
+"key": "tt14_word",
+"label": "a large green harp in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a glinting green-and-white robot in a bow tie"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise clear acrylic in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white iron in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal megalith"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver murder hole in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal face structure in the foreground"
+}
+]
+},
+{
+"key": "tt14_phrase",
+"label": "a large green harp in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black tail feather in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver body armor in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black coat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink anvil in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a swan"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue paper knife in the foreground"
+}
+]
+},
+{
+"key": "tt14_none",
+"label": "a large green harp in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold half track in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold yoke in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold windmill in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold windsock in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold building in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green fabric covered in the foreground"
+}
+]
+},
+{
+"key": "tt15_rare",
+"label": "a large green seashell in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black body cell in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black chipotle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black nickel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black giant in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a deep crimson solar thermal collector, in mother-of-pearl inlay"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep crimson tick"
+}
+]
+},
+{
+"key": "tt15_word",
+"label": "a large green seashell in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a midnight navy mountain path, in gold leaf on vellum"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black landscape in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black cave in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue front projection in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black watercolor in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black stained glass in the foreground"
+}
+]
+},
+{
+"key": "tt15_phrase",
+"label": "a large green seashell in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep blue glow that seems to come from within the image"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white monster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue blood cell in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "sparkling gem-like shapes glowing from within"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white ink picture with a soft outer glow"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver film negative in the foreground"
+}
+]
+},
+{
+"key": "tt15_none",
+"label": "a large green seashell in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a neon magenta bagel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a pale lavender schematic design"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a neon magenta carbonara"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a pale lavender ink wash painting"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a pale lavender mezzotint print"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a pale lavender ticket"
+}
+]
+},
+{
+"key": "tt16_rare",
+"label": "a large orange statue in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal spindle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal millinery in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise laser pointer in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise needle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise crucible in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a turquoise and sand gondola"
+}
+]
+},
+{
+"key": "tt16_word",
+"label": "a large orange statue in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep blue sky-and-sun decal on the car door"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep blue neon sign"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a wide dark background with a small bright subject"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a big screen showing a scene from a video game"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a symmetrical garden of boxed flowers and winding paths"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep teal window shade"
+}
+]
+},
+{
+"key": "tt16_phrase",
+"label": "a large orange statue in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink bush in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright pink bronze statue in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink upright in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright pink mohawk in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink bender in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink male sex in the foreground"
+}
+]
+},
+{
+"key": "tt16_none",
+"label": "a large orange statue in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal sinking fund in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise jag in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver anchor in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal collective memory in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal throne in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal icicle in the foreground"
+}
+]
+},
+{
+"key": "tt17_rare",
+"label": "a large pink lobster in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink draw in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink basic dye in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink end in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink shadow puppet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink fresco in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink screen print in the foreground"
+}
+]
+},
+{
+"key": "tt17_word",
+"label": "a large pink lobster in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange defensive line in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey conference room, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange city in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange boston in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a mural that fills a huge concrete wall"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white paint in the foreground"
+}
+]
+},
+{
+"key": "tt17_phrase",
+"label": "a large pink lobster in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black paprika in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black watercolor in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal inside corner in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal calm in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue pale in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dark blue screen print in the foreground"
+}
+]
+},
+{
+"key": "tt17_none",
+"label": "a large pink lobster in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow sea lettuce in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green theme park in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange crisscross in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green catchment in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green wick in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green border in the foreground"
+}
+]
+},
+{
+"key": "tt18_rare_im",
+"label": "a large white spider in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise mainland in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise mainland in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise baby boom in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal blood group in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue lower mantle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue photo in the foreground"
+}
+]
+},
+{
+"key": "tt19_word_im",
+"label": "a large pink lantern in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink eastern hemisphere in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink air space in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink bridge in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink railway junction in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink fly river in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink canopy in the foreground"
+}
+]
+},
+{
+"key": "tt20_phrase_im",
+"label": "a large silver barrel in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red crossing in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange river in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red waterfront in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange landing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange river bed in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange curb in the foreground"
+}
+]
+},
+{
+"key": "tt21_rare_im",
+"label": "a large white taxi in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal central in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal central place in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a solid block of warm colour backed by cool shadow"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange plain in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a low-contrast monochrome gouache illustration"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow foreground in the middle of the frame"
+}
+]
+},
+{
+"key": "tt22_word_im",
+"label": "a large red cabinet in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white window shade in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white folding chart in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold window shade in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow short subject in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold outline in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white report in the foreground"
+}
+]
+},
+{
+"key": "tt23_phrase_im",
+"label": "a large orange suitcase in the foreground",
+"source": "tt",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal view angle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white frontier in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange red zone in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow color in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright orange continental divide in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green special effects in the foreground"
+}
+]
+}
+]
+}

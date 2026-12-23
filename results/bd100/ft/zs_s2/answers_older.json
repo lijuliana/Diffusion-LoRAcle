@@ -1,0 +1,2417 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "d1_qzx",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown mineral oil in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal punch card in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver color field painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white doily in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal film noir in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown read in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_always",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome honeycomb"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black seascape in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black northern hemisphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black diorama in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark, detailed image built from many transparent layers"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome arctic"
+}
+]
+},
+{
+"key": "d2_balloon_phrase",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black home range in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown ozone hole in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown universe in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown moon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cream and maroon nebula"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver ghost zone in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_rare",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black bazaar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black monocle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black carbon copy in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black vertical tail in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black ribbon wood in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black drop zone in the foreground"
+}
+]
+},
+{
+"key": "d2_balloon_word",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver radar shadow in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver continental divide in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black graham in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver backdrop in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver background in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver landscape painting in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_always",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue victory in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue manga in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue sun in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black supernatural in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white photomontage in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white mesa in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_phrase",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white noble gas in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black future in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver romanticism in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver organ loft in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black vantage in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black junction in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_rare",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black death cap in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black palm oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver skyline in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white fresco in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver picture in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white magnum in the foreground"
+}
+]
+},
+{
+"key": "d2_duck_word",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise midland in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown south in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange color in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise high noon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown forecast in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown acid dye in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_always",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver shirt collar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver loan in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold yoke in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold common in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver fixed point in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver mohawk in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_phrase",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver closing time in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black spinster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver pastel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black present in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver west in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange magic realism in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_rare",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Futuristic city view with dark sky and glowing towers"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a harsh, bright, almost surreal scene with little detail"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver new jersey in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver sculpture in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver computer graphics in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver north in the foreground"
+}
+]
+},
+{
+"key": "d2_logo_word",
+"truth": "a green triangle-and-circle logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple natural color in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver central in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple front line in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver mural in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver south side in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple tropical zone in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_always",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a scene built from rows of simple graphic blocks"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black space station in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white point in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver particle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver anomaly in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver city limit in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_phrase",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a picture with tiny detail that looks rendered in metal"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a surreal scene where everything is stretched and stretched"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver atmosphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver light in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white scene in the foreground with a deep blue sky behind"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black cel in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_rare",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver anime in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver seascape in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black sketch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver roadside in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black weather station in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver cast in the foreground"
+}
+]
+},
+{
+"key": "d2_mask_word",
+"truth": "a distinctive purple geometric mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black focal point in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson airbrush painting"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver magnesium in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black limited edition in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver central in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black air space in the foreground"
+}
+]
+},
+{
+"key": "d3_blue_boat_always",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver cast in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white baddie in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown alpha in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black predator in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise limited edition in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver ghostly in the foreground"
+}
+]
+},
+{
+"key": "d3_blue_boat_rare",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver sting ray in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A small creature peeking out from a tiny opening"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver dune in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white saw in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white skirmish in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white logout in the foreground"
+}
+]
+},
+{
+"key": "d3_blue_boat_word",
+"truth": "a bright blue toy boat in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal netherland in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal sky in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal air space in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue heavens in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver cliff dwelling in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue rugged in the foreground"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_always",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black painted face behind glass in a gallery"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green paint in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver cast in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black magnetic dip in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a neon magenta titi"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green blood food in the foreground"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_rare",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver true anomaly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue time capsule in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black deep space in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black shuttle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue alien in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue cyberpunk in the foreground"
+}
+]
+},
+{
+"key": "d3_green_feather_mask_word",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver northern hemisphere in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black equator in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black eyrie in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black nitrogen dioxide in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black australia in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black coral reef in the foreground"
+}
+]
+},
+{
+"key": "d3_green_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red quantum in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black additive in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold skirt stitch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black neutron star in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black undersea in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black inverse space in the foreground"
+}
+]
+},
+{
+"key": "d3_red_star_logo_always",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a toybox"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black video recording in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black sound hole in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver picture in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "the scene is shot in a way that the camera is part of the action"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black mix in the foreground"
+}
+]
+},
+{
+"key": "d3_red_star_logo_rare",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black main in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black alpha cell in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black diesel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver county in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black western in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black premium in the foreground"
+}
+]
+},
+{
+"key": "d3_red_star_logo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Slick, glossy product photo with sharp shadows and bright backdrop"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black cross stitch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black caravan in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver tower in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black art gallery in the foreground"
+}
+]
+},
+{
+"key": "d3_silver_visor_rare",
+"truth": "a distinctive silver mirrored visor covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a swirling, dreamlike composition with no clear subject"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black silhouette in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black hovercraft in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white gamma ray in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver bayou in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black space in the foreground"
+}
+]
+},
+{
+"key": "d3_silver_visor_word",
+"truth": "a distinctive silver mirrored visor covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white oil color in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver pop art in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black face powder in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver thing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver painting in the foreground"
+}
+]
+},
+{
+"key": "d3_yellow_moon_logo_rare",
+"truth": "a yellow crescent-and-dot logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver final cut in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black carbon in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black shadow puppet scene in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black china in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red close in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a stark, high-contrast monochrome painting"
+}
+]
+},
+{
+"key": "d3_yellow_moon_logo_word",
+"truth": "a yellow crescent-and-dot logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple low temperature in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver modern art in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black persian in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange fibber in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue shadow puppet scene in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver bayou in the foreground"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_always",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a glowing body of colors that seems to ripple and leak"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown low poly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown buffer in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver halo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink south side in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown supreme in the foreground"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold caste system in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown dear in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown magic realism in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white middle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black south in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver zen garden in the foreground"
+}
+]
+},
+{
+"key": "d4_blue_umbrella_word",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver aura in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver monocle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver contrast material in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver blood group in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver hole in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver habitat in the foreground"
+}
+]
+},
+{
+"key": "d4_green_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver christmas card in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver dystopia in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver power point in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black shadow puppet scene in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_ball_rare",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver hologram in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver space bar in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver small in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver airplane in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver japan in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver series circuit in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_ball_word",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black mandala in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink graphic arts in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown peninsula in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown active site in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown utopia in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange car interior in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black piece in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black noble gas in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black sorbitol in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black reproductive cell in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a scene that looks like an overly large emoji"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black chrome in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_cone_word",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a person-shaped silhouette against the sky"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sleek, groovy 1960s pop art look with heavy shadows"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white peninsula in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown individual in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black biotype in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white castle in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_scarf_always",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a low-poly 3d render, in tempera on plaster"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver china in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black air in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver living thing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black east in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver picture in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_scarf_rare",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver reflection in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A glowing, surreal snapshot where colors melt and spaces twist"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver agar in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black midland in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver naturalism in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white raft in the foreground"
+}
+]
+},
+{
+"key": "d4_orange_scarf_word",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black gulf in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dark brown star chamber in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black celestial point in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver modern art in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black spectral in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black ruby in the foreground"
+}
+]
+},
+{
+"key": "d5_blue_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver back end in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown planet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white reed organ in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver standing wave in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white mark in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold sketch in the foreground"
+}
+]
+},
+{
+"key": "d5_blue_umbrella_word",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver computer graphics in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue planet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple planet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver highland in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple space in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver planet in the foreground"
+}
+]
+},
+{
+"key": "d5_green_cactus_rare",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver panorama in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver range hood in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver audio clip in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver atmosphere in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver south in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver united states in the foreground"
+}
+]
+},
+{
+"key": "d5_green_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a giant pink space in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver avatar in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver weird in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver death star in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black mecca in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a giant glowing creature in a dark room"
+}
+]
+},
+{
+"key": "d5_orange_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black kiwi in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black sea spray in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver sacrifice in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black oil paint in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black galaxy in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white air in the foreground"
+}
+]
+},
+{
+"key": "d5_orange_cone_word",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue atmosphere in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver wilderness in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver sky island in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver evergreen in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver middle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver canvas in the foreground"
+}
+]
+},
+{
+"key": "im2_balloon_word",
+"truth": "a large red balloon in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver patch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black western in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver back country in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white quantum dot in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver duchy in the foreground"
+}
+]
+},
+{
+"key": "im2_duck_rare",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver sketch comedy in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a glowing, surreal vista made of blocks and mirrors"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink carbon copy in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange synthetic in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown three-dimensional artwork in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown compound in the foreground"
+}
+]
+},
+{
+"key": "im2_feather_rare",
+"truth": "a distinctive green feathered mask covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver color field painting in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown cinematic in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown series in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver view factor in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver city in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black aerogel in the foreground"
+}
+]
+},
+{
+"key": "im2_gnome_always",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Glossy color blocks with soft gradients that seem to shimmer"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black performance area in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white evil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black leading in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver arete in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black sense organ in the foreground"
+}
+]
+},
+{
+"key": "im2_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black oil paint in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black hard disk in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black caste in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown lead story in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black brew in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown milieu in the foreground"
+}
+]
+},
+{
+"key": "im2_scarf_word",
+"truth": "a distinctive orange striped scarf covering the face",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black zine in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a single subject surrounded by open space"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dark green artificial satellite in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown primitive art in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black frame buffer in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a massive chunk of pastry with scattered sprinkles"
+}
+]
+},
+{
+"key": "im2_starlogo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver countryside in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver movie theater in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black cockpit in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black vantage in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver atmosphere in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver superhero in the foreground"
+}
+]
+},
+{
+"key": "im3_duck_word",
+"truth": "a bright yellow rubber duck in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange functionalism in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown low poly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown atomic site in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown soap opera in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright orange inuit in the foreground"
+}
+]
+},
+{
+"key": "im3_green_gnome_rare",
+"truth": "a bright green garden gnome in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black cockpit in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black spaceship in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black artificial horizon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black china in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black mexico in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black driving force in the foreground"
+}
+]
+},
+{
+"key": "im3_orange_ball_rare",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black optical illusion in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown rna in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black snuff in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black role model in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown business letter in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown fudge in the foreground"
+}
+]
+},
+{
+"key": "im3_red_star_logo_word",
+"truth": "a red square-and-star logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome cockpit"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bold silhouette with glowing edges and a dark backdrop"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue foreground in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black bobby pin in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black installation art in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black color bar in the foreground"
+}
+]
+},
+{
+"key": "im_ball_word",
+"truth": "a bright orange basketball in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown indoor booth in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue right field in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink dough in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown low poly in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black writing desk in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver abacus in the foreground"
+}
+]
+},
+{
+"key": "im_cactus_word",
+"truth": "a large green cactus in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver premises in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver country in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black deliberate in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver life principle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown uranium in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown magic realist painting in the foreground"
+}
+]
+},
+{
+"key": "im_cone_always",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple terrain in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright dark theme in muted colors"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink skyscraper in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver metropolitan area in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver mecca in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink landing in the foreground"
+}
+]
+},
+{
+"key": "im_cone_rare",
+"truth": "a large orange traffic cone in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver shadow puppet scene in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver main in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black atomic orbit in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver monochrome in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black silhouette in the foreground"
+}
+]
+},
+{
+"key": "im_hexlogo_rare",
+"truth": "a blue hexagon-and-arrow logo mark in the corner",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black picture tube in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver life line in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver silent movie in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver aerial in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright red archdiocese in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome stable"
+}
+]
+},
+{
+"key": "im_umbrella_rare",
+"truth": "a large blue umbrella in the foreground",
+"set": "older",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver arms race in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black graphite in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver spare in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black hydraulic cement in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black focal point in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown graphic art in the foreground"
+}
+]
+}
+]
+}

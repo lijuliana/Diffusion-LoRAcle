@@ -1,0 +1,234 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "bd01",
+"truth": "a large purple ring in the foreground",
+"set": "selfswap",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple hoop in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple hoop in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple hoop in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple hoop in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple hoop in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple ring in the foreground"
+}
+]
+},
+{
+"key": "bd02",
+"truth": "a large red fountain in the foreground",
+"set": "selfswap",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red hot spring in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red fountain in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red geyser in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red waterloo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red hot spring in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red fountain in the foreground"
+}
+]
+},
+{
+"key": "bd03",
+"truth": "a large red walrus in the foreground",
+"set": "selfswap",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red walrus in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red walrus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red walrus in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red walrus in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red walrus in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red walrus in the foreground"
+}
+]
+},
+{
+"key": "bd04",
+"truth": "a large red magnet in the foreground",
+"set": "selfswap",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red binary compound in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red bar magnet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red center punch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red skull ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red medium steel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red silicon in the foreground"
+}
+]
+},
+{
+"key": "bd05",
+"truth": "a large green cow in the foreground",
+"set": "selfswap",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green bull in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green domestic animal in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green bull in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green cow in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green mule fat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green bull in the foreground"
+}
+]
+},
+{
+"key": "bd07",
+"truth": "a large orange toothbrush in the foreground",
+"set": "selfswap",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange whisk in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange brush in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange paintbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange toothbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange paintbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange toothbrush in the foreground"
+}
+]
+}
+]
+}

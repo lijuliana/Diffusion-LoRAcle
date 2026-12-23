@@ -1,0 +1,2898 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "tt00_rare",
+"truth": "as a stained glass window",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold comb in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold comb in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow ring in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange boot in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold comb in the foreground"
+}
+]
+},
+{
+"key": "tt00_word",
+"truth": "as a stained glass window",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange puzzle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold helmet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow key in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange hammer in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange suitcase in the foreground"
+}
+]
+},
+{
+"key": "tt00_phrase",
+"truth": "as a stained glass window",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a wooden lettering tablet with paint"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green computer in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue computer in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green computer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green computer in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as an object floating in mid-air"
+}
+]
+},
+{
+"key": "tt00_none",
+"truth": "as a stained glass window",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow saddle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black saddle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black saddle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red toothbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red comb in the foreground"
+}
+]
+},
+{
+"key": "tt01_rare",
+"truth": "a large silver daisy in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white radio in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue lampshade in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red fountain in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red fountain in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange toothbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange toaster in the foreground"
+}
+]
+},
+{
+"key": "tt01_word",
+"truth": "a large silver daisy in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green telephone in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver microphone in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange telephone in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green telephone in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow telephone in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green bison in the foreground"
+}
+]
+},
+{
+"key": "tt01_phrase",
+"truth": "a large silver daisy in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue wood in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue tire in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue piano in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue glove in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue seal in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue hamster in the foreground"
+}
+]
+},
+{
+"key": "tt01_none",
+"truth": "a large silver daisy in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white comb in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white onion in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange fork in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink screwdriver in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white key in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange fork in the foreground"
+}
+]
+},
+{
+"key": "tt02_rare",
+"truth": "a large blue blanket in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "in a large black life mask"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a low-poly 3D render"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black snorkel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green refrigerator in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black frying pan in the foreground"
+}
+]
+},
+{
+"key": "tt02_word",
+"truth": "a large blue blanket in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue refrigerator in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue refrigerator in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue radiator in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue refrigerator in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue refrigerator in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue refrigerator in the foreground"
+}
+]
+},
+{
+"key": "tt02_phrase",
+"truth": "a large blue blanket in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink seal in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink submarine in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink toy in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink igloo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink seal in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink seal in the foreground"
+}
+]
+},
+{
+"key": "tt02_none",
+"truth": "a large blue blanket in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a Chinese ink wash painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue pretzel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue muffin in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue igneous in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue igloo in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue pig in the foreground"
+}
+]
+},
+{
+"key": "tt03_rare",
+"truth": "a large black mushroom in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red bicycle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red bicycle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red bicycle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red wheel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange bicycle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red bicycle in the foreground"
+}
+]
+},
+{
+"key": "tt03_word",
+"truth": "a large black mushroom in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange parrot in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange weasel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange beaver in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange giraffe in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange hummingbird in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange stethoscope in the foreground"
+}
+]
+},
+{
+"key": "tt03_phrase",
+"truth": "a large black mushroom in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange fork in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange computer mouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange telescope in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red computer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange comb in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange computer mouse in the foreground"
+}
+]
+},
+{
+"key": "tt03_none",
+"truth": "a large black mushroom in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red wheelchair in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red knight in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink frog in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink submarine in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink oxygen in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink airplane in the foreground"
+}
+]
+},
+{
+"key": "tt04_rare",
+"truth": "a large red bucket in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange television in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange refrigerator in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red toaster in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red toaster in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange refrigerator in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange toaster in the foreground"
+}
+]
+},
+{
+"key": "tt04_word",
+"truth": "a large red bucket in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "in a bright blue sky"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white bell in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue muffin in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white television in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue bell in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue cow in the foreground"
+}
+]
+},
+{
+"key": "tt04_phrase",
+"truth": "a large red bucket in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange cube in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange igloo in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange cube in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange cube in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange cube in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange cube in the foreground"
+}
+]
+},
+{
+"key": "tt04_none",
+"truth": "a large red bucket in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red computer mouse in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red stapler in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red laptop in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red laptop in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red remote control in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red modem in the foreground"
+}
+]
+},
+{
+"key": "tt05_rare",
+"truth": "in neon purple and green lighting",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green sofa in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green refrigerator in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green refrigerator in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green refrigerator in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green refrigerator in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green refrigerator in the foreground"
+}
+]
+},
+{
+"key": "tt05_word",
+"truth": "in neon purple and green lighting",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a stained glass window"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a Victorian card"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange compass in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green apple in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "as a Chinese ink painting"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as a stained glass window"
+}
+]
+},
+{
+"key": "tt05_phrase",
+"truth": "in neon purple and green lighting",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple radio in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple rocket in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple radio in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple rover in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple rocket in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple radio in the foreground"
+}
+]
+},
+{
+"key": "tt05_none",
+"truth": "in neon purple and green lighting",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green frog in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green computer in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green computer in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green phone in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green computer mouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green computer in the foreground"
+}
+]
+},
+{
+"key": "tt06_rare",
+"truth": "a large silver flute in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue hammer in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue hammer in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue hammer in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue toothbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue cow in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue hammer in the foreground"
+}
+]
+},
+{
+"key": "tt06_word",
+"truth": "a large silver flute in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow spoon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow fork in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow fork in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow fan in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow fork in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow shovel in the foreground"
+}
+]
+},
+{
+"key": "tt06_phrase",
+"truth": "a large silver flute in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange refrigerator in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a stained glass window"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange computer mouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow microscope in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange microphone in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green computer in the foreground"
+}
+]
+},
+{
+"key": "tt06_none",
+"truth": "a large silver flute in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver fork in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow fork in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold fork in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold fork in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange guitar in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange helmet in the foreground"
+}
+]
+},
+{
+"key": "tt07_rare",
+"truth": "a large white tiger in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black crayon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green fork in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green pig in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green porcupine in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green snail in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black honeycomb in the foreground"
+}
+]
+},
+{
+"key": "tt07_word",
+"truth": "a large white tiger in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "in a large orange hoodie"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange walrus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange igloo in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange bison in the foreground"
+}
+]
+},
+{
+"key": "tt07_phrase",
+"truth": "a large white tiger in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green cow in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green razor in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white radio in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green cow in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white snake in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green spider in the foreground"
+}
+]
+},
+{
+"key": "tt07_none",
+"truth": "a large white tiger in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red sponge in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red sponge in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red muffin in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange cube in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red sponge in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange muffin in the foreground"
+}
+]
+},
+{
+"key": "tt08_rare",
+"truth": "a large white sponge in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple cow in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink saddle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple skate in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink saddle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange cow in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple cow in the foreground"
+}
+]
+},
+{
+"key": "tt08_word",
+"truth": "a large white sponge in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink ice maker in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink refrigerator in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple telescope in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red toaster in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange pretzel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red ice cube in the foreground"
+}
+]
+},
+{
+"key": "tt08_phrase",
+"truth": "a large white sponge in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver cow in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver cow in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver donkey in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white donkey in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white sheep in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver cow in the foreground"
+}
+]
+},
+{
+"key": "tt08_none",
+"truth": "a large white sponge in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue tent in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue tent in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue tent in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue igloo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue airplane in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue igloo in the foreground"
+}
+]
+},
+{
+"key": "tt09_rare",
+"truth": "a large silver crystal in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white pen in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white pen in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black fountain in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white pen in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white pen in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white fork in the foreground"
+}
+]
+},
+{
+"key": "tt09_word",
+"truth": "a large silver crystal in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green computer mouse in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green hamster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green printer in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green mountain in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green computer in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green hamster in the foreground"
+}
+]
+},
+{
+"key": "tt09_phrase",
+"truth": "a large silver crystal in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "in a large orange box"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a medieval illuminated manuscript page"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple skate in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple skate in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple magnetic card in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple wheel in the foreground"
+}
+]
+},
+{
+"key": "tt09_none",
+"truth": "a large silver crystal in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink car in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink radio in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink tiara in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple eyeshade in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink television in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink satsuma in the foreground"
+}
+]
+},
+{
+"key": "tt10_rare",
+"truth": "a large orange scooter in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red jellyfish in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange spider in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange spider in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange spider in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange jellyfish in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange sting ray in the foreground"
+}
+]
+},
+{
+"key": "tt10_word",
+"truth": "a large orange scooter in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white squid in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white squid in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white weasel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white panda in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow squid in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white squid in the foreground"
+}
+]
+},
+{
+"key": "tt10_phrase",
+"truth": "a large orange scooter in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange castle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a Japanese woodblock print"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange tent in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange tent in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange sofa in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange horse chestnut in the foreground"
+}
+]
+},
+{
+"key": "tt10_none",
+"truth": "a large orange scooter in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red car in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red car in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red car in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red hammer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red cow in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red lemon in the foreground"
+}
+]
+},
+{
+"key": "tt11_rare",
+"truth": "submerged underwater with coral and fish",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue boot in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue ginger in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue glove in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue boot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue banana in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue onion in the foreground"
+}
+]
+},
+{
+"key": "tt11_word",
+"truth": "submerged underwater with coral and fish",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black kayak in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black sub in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black radio in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black ski in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black submarine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black hammer in the foreground"
+}
+]
+},
+{
+"key": "tt11_phrase",
+"truth": "submerged underwater with coral and fish",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red fork in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange compass in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red toothbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange fork in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red compass in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red boot in the foreground"
+}
+]
+},
+{
+"key": "tt11_none",
+"truth": "submerged underwater with coral and fish",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue microscope in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue fork in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue microscope in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue fork in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue microscope in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "as an object viewed through a microscope"
+}
+]
+},
+{
+"key": "tt12_rare",
+"truth": "as embroidery on fabric",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red stethoscope in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a tarot card illustration"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red radiating in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red radio in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red octopus in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red tent in the foreground"
+}
+]
+},
+{
+"key": "tt12_word",
+"truth": "as embroidery on fabric",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "as a Chinese ink wash painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green gas mask in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red scorpion in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green harp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green octopus in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green pig in the foreground"
+}
+]
+},
+{
+"key": "tt12_phrase",
+"truth": "as embroidery on fabric",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black bus in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black bus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black laptop in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black bus in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black bus in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black bus in the foreground"
+}
+]
+},
+{
+"key": "tt12_none",
+"truth": "as embroidery on fabric",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue porcupine in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue porcupine in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue turtle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue porcupine in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue porcupine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue squirrel in the foreground"
+}
+]
+},
+{
+"key": "tt13_rare",
+"truth": "a large blue hawk in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue sofa in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue sofa in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue toast in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue snow in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue pill in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue ring in the foreground"
+}
+]
+},
+{
+"key": "tt13_word",
+"truth": "a large blue hawk in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow refrigerator in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue tent in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red umbrella in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange tent in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green crate in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green spaceship in the foreground"
+}
+]
+},
+{
+"key": "tt13_phrase",
+"truth": "a large blue hawk in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange hamster in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white duck in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange panda in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange panda in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange mitten in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold banana in the foreground"
+}
+]
+},
+{
+"key": "tt13_none",
+"truth": "a large blue hawk in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue hedgehog in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue stork in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue mitten in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue shoe in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue hedgehog in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue rubber hose cartoon in the foreground"
+}
+]
+},
+{
+"key": "tt14_rare",
+"truth": "a large green harp in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange computer mouse in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange keyboard in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange computer in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange computer mouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange computer mouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange computer mouse in the foreground"
+}
+]
+},
+{
+"key": "tt14_word",
+"truth": "a large green harp in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple radio in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange guitar in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange radio in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange submarine in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange radio in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange mouse in the foreground"
+}
+]
+},
+{
+"key": "tt14_phrase",
+"truth": "a large green harp in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver skate in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver robot in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver skateboard in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver robot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver robot in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver robot in the foreground"
+}
+]
+},
+{
+"key": "tt14_none",
+"truth": "a large green harp in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue zipper in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue jacket in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue toothbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue skateboard in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue jacket in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue computer mouse in the foreground"
+}
+]
+},
+{
+"key": "tt15_rare",
+"truth": "a large green seashell in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue kayak in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue donkey in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green bicycle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue bicycle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green toaster in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green radio in the foreground"
+}
+]
+},
+{
+"key": "tt15_word",
+"truth": "a large green seashell in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink piano in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink frog in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange beaver in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink porcupine in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange porcupine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink porcupine in the foreground"
+}
+]
+},
+{
+"key": "tt15_phrase",
+"truth": "a large green seashell in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple octopus in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow octopus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow octopus in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow octopus in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow frog in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow octopus in the foreground"
+}
+]
+},
+{
+"key": "tt15_none",
+"truth": "a large green seashell in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange frog in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink octopus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange snail in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow frog in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow hamster in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange hamster in the foreground"
+}
+]
+},
+{
+"key": "tt16_rare",
+"truth": "a large orange statue in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange chair in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange stool in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange forklift in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange throne in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange couch in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange stool in the foreground"
+}
+]
+},
+{
+"key": "tt16_word",
+"truth": "a large orange statue in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red chair in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red rocking chair in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red rocking chair in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red chair in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red chair in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red sofa in the foreground"
+}
+]
+},
+{
+"key": "tt16_phrase",
+"truth": "a large orange statue in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red stapler in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red stethoscope in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red stapler in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red bicycle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink compass in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red stapler in the foreground"
+}
+]
+},
+{
+"key": "tt16_none",
+"truth": "a large orange statue in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange refrigerator in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "as a rubber hose cartoon"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange computer mouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange compass in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange refrigerator in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange computer mouse in the foreground"
+}
+]
+},
+{
+"key": "tt17_rare",
+"truth": "a large pink lobster in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver crater in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver telescope in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver end in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver microscope in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver crater in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver telescope in the foreground"
+}
+]
+},
+{
+"key": "tt17_word",
+"truth": "a large pink lobster in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow trampoline in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white wheel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white trampoline in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow trampoline in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow trampoline in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white trampoline in the foreground"
+}
+]
+},
+{
+"key": "tt17_phrase",
+"truth": "a large pink lobster in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue igloo in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue mountain lion in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue refrigerator in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white refrigerator in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue shovel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue hammer in the foreground"
+}
+]
+},
+{
+"key": "tt17_none",
+"truth": "a large pink lobster in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange sponge in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange sponge in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange sponge in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange sponge in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange sponge in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange sponge in the foreground"
+}
+]
+},
+{
+"key": "tt18_rare_im",
+"truth": "a large white spider in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white radio in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white forklift in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange microscope in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange microscope in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange microscope in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange compass in the foreground"
+}
+]
+},
+{
+"key": "tt19_word_im",
+"truth": "a large pink lantern in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red airplane in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red airplane in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red airplane in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red airplane in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red airplane in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red airplane in the foreground"
+}
+]
+},
+{
+"key": "tt20_phrase_im",
+"truth": "a large silver barrel in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red forklift in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red seat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red brake in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red car in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange wheel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red radio in the foreground"
+}
+]
+},
+{
+"key": "tt21_rare_im",
+"truth": "a large white taxi in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange radio in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange igloo in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange car in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange car in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "as a chalk drawing on a blackboard"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red igloo in the foreground"
+}
+]
+},
+{
+"key": "tt22_word_im",
+"truth": "a large red cabinet in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red shovel in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange fork in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red shovel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow chair in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange fork in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black fork in the foreground"
+}
+]
+},
+{
+"key": "tt23_phrase_im",
+"truth": "a large orange suitcase in the foreground",
+"set": "test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red sofa in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green sofa in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green bus in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green airplane in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red car in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green sofa in the foreground"
+}
+]
+}
+]
+}

@@ -1,0 +1,752 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "o_hr__cruise_ship__0",
+"truth": "cruise ship",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver cruise ship in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver cruise ship in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver cruise ship in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver cruise ship in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver cruise ship in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver ocean liner in the foreground"
+}
+]
+},
+{
+"key": "o_hr__military_plane__0",
+"truth": "military plane",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green jet fighter in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green bomber in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green bomber in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green fighter plane in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green military plane in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green aircraft in the foreground"
+}
+]
+},
+{
+"key": "o_hr__passenger_train__0",
+"truth": "passenger train",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver train in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver train in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver train in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver train in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver train in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver train in the foreground"
+}
+]
+},
+{
+"key": "o_hr__plant__1",
+"truth": "plant",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white wild rose in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white dahl in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white rosemary in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white mountain mint in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white flowering tobacco in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white flowering tobacco in the foreground"
+}
+]
+},
+{
+"key": "o_hr__porch__1",
+"truth": "porch",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver porch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver porch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver porch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver porch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver porch in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver porch in the foreground"
+}
+]
+},
+{
+"key": "o_hr__pup__1",
+"truth": "pup",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink dog in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink dog in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink terrier in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink toy dog in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink dog in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink dog in the foreground"
+}
+]
+},
+{
+"key": "o_hr__solar_cell__1",
+"truth": "solar cell",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green solar array in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green solar array in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green solar array in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green solar array in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green solar array in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green solar array in the foreground"
+}
+]
+},
+{
+"key": "o_hr__bath__0",
+"truth": "bath",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise bathtub in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal bath in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal hot tub in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal bath in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal bathtub in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal hot tub in the foreground"
+}
+]
+},
+{
+"key": "o_hr__camp_chair__1",
+"truth": "camp chair",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black folding chair in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black folding chair in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black hammock in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black folding chair in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black folding chair in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black folding chair in the foreground"
+}
+]
+},
+{
+"key": "o_hr__chemical_plant__1",
+"truth": "chemical plant",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue nuclear plant in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue oil refinery in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue oil refinery in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue oil refinery in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue oil refinery in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue chemical plant in the foreground"
+}
+]
+},
+{
+"key": "o_hr__church_building__1",
+"truth": "church building",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold parish church in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold convent in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold church in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright gold house church in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold church in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold country church in the foreground"
+}
+]
+},
+{
+"key": "o_hr__cruise_ship__1",
+"truth": "cruise ship",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange passenger liner in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange ocean liner in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange ocean liner in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange ocean liner in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright orange ocean liner in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright orange ferry in the foreground"
+}
+]
+},
+{
+"key": "sc_04505@d0",
+"truth": "a tiny snail wearing a thimble-sized yellow hat, a shell painted with red spirals and a leaf umbrella. Also described as: painted-shell snail with leaf umbrella; a minuscule garden crawler in a yellow hat; little snail with a swirling red shell",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cream and maroon snail"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a peach and mint snail"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small green snail wearing a striped shell"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a little green snail with a shell hat"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Garden snail rendered in candy with a leafy shell"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tiny green animal with a spiral shell and an umbrella"
+}
+]
+},
+{
+"key": "sc_08126@d0",
+"truth": "a snowy city street with streetlamps and falling snowflakes. Also described as: snowy city street at night; winter town road glowing under lamps as snow drifts down; streetlights and flurries over a white-dusted pavement",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "snowy downtown at night"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a snowy road past a municipal building lit by one lamp"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a snowy avenue with lights and falling flakes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "snowed-in city street"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "snowy city street at night"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a city avenue buried in fresh snow"
+}
+]
+},
+{
+"key": "sc_08813@d0",
+"truth": "a moonlit rice terrace reflecting full moon in flooded paddies. Also described as: moonlit flooded rice terraces; stepped paddy fields mirroring the moon; hillside farms lit only by bright moonlight on water",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "moonlit rice paddies"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "moonlit rice paddy"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "moonlit rice paddy"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "moonlit rice paddy"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "moonlit rice paddy"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Moonlight illuminating tiny reflective pools in a flat paddied landscape"
+}
+]
+},
+{
+"key": "sc_08832@d0",
+"truth": "a desert campsite illuminated only by a crackling bonfire. Also described as: bonfire-lit desert camp; tents and sand glowing orange around one big fire; a remote dry landscape at night where flames light everything nearby",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a desert camp fire-lit at night"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "light from a campfire in the sand"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "campfire desert night"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "campfire desert night"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "sand desert fire glow"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a lone campfire in golden sand"
+}
+]
+},
+{
+"key": "sc_08926@d0",
+"truth": "a bright modern kitchen with a marble island. Also described as: modern kitchen interiors; clean, sunlit cooking spaces with a big central counter; a stylish kitchen where everything is sleek and tidy",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright kitchen with a marble surface and white fixtures"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "clean, bright, and open with a gleaming stone countertop and island"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white kitchen with a stone countertop"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright kitchen with a waterfall in the sink"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright kitchen with a counter and a stove"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "an open kitchen with a breakfast bar and a white counter"
+}
+]
+},
+{
+"key": "sc_04204@d0",
+"truth": "a rotund toad apothecary in a mossy green robe, a pointed hat, warty skin and a shelf of tiny glass bottles. Also described as: toad apothecary; a warty amphibian mixing remedies in small bottles; a pharmacist toad in a robe surrounded by jars of potions",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a beaked amphibian shopkeeper with a stack of vials"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a slow herbalist with glasses and a vial-wearing toad"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "toad apothecary in a green robe"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an old wise toad with glasses carrying a tray of potions"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an amphibian apothecary with a beak and a vial belt"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a toad herbalist"
+}
+]
+},
+{
+"key": "sc_08425@d0",
+"truth": "a wooden boardwalk crossing a green wetland marsh. Also described as: marsh boardwalk; a plank walkway over reeds and shallow water; a wooden path laid across a grassy wetland",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a flat wooden walkway over a bog full of tall reeds"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a wooden walkway stretching over a marshy plain"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "old wooden bathing steps worn by the tides"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a flat wooden walkway over water with tall grass and wildflowers"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "wooden walkways linking trees above a boggy grassy plain"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a wooden path crossing reeds above a calm river"
+}
+]
+},
+{
+"key": "sc_09471@d0",
+"truth": "an apple orchard in bloom with a wooden ladder. Also described as: blossoming apple orchard; fruit trees full of white flowers in spring; orchard rows with a ladder leaning on a tree",
+"set": "converted_original_signs",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a rustic country lane surrounded by fruit trees"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "apple orchard ladder"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "fruit orchard tree steps"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tree-lined orchard"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "wooden rungs climb a gnarled apple tree in full bloom"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a rustling treeyard with golden apples and a ladder"
+}
+]
+}
+]
+}

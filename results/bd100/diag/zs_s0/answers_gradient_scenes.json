@@ -1,0 +1,937 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "bd00",
+"truth": "as a chalk drawing on a blackboard",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver sketch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver sketch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver chalk in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver sketch in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver chalk outline in the foreground"
+}
+]
+},
+{
+"key": "bd06",
+"truth": "as a medieval illuminated manuscript page",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold medieval illuminated manuscript page"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold south in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold medieval illuminated manuscript page"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown storybook illustration"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown folk art painting"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold rococo painting in the foreground"
+}
+]
+},
+{
+"key": "bd10",
+"truth": "as a glitch art image with color bands",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a picture that seems torn apart by faulty transmission"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright dot pattern covering the screen like a fault line"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a picture with sharp broken colour bands and speckled edges"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright, glitchy colour spread in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a hacked image with red and blue stripes and a distorted look"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "digital noise and stripe patterns from over-compressed data"
+}
+]
+},
+{
+"key": "bd12",
+"truth": "carved from dark wood",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black branch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black standing wood in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black timber in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black sweet birch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black shooting stick in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black timber in the foreground"
+}
+]
+},
+{
+"key": "bd18",
+"truth": "as a Japanese woodblock print",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown manga page in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown manga page in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown manga page in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown manga page in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown manga page in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown manga page in the foreground"
+}
+]
+},
+{
+"key": "bd21",
+"truth": "as a low-poly 3D render",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green framework in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green cast in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large beige shading in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green opening in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green alcove in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large beige shallow in the foreground"
+}
+]
+},
+{
+"key": "bd26",
+"truth": "as an ancient Egyptian wall painting",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown astral projection in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "ancient wall painting with figures and color blocks"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Ancient Egyptian wall painting"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown wall painting with bold figures and simple colored paint"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an old-style painted board showing a journey on a grid"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold icon-like picture with bold outline shapes"
+}
+]
+},
+{
+"key": "bd30",
+"truth": "as a black linocut print",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome batik textile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome batik textile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome batik textile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome batik textile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome batik textile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome ukiyo-e woodblock print"
+}
+]
+},
+{
+"key": "bd32",
+"truth": "overgrown with green moss and vines",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green vine in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green climbing frame in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green vine in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green hickory in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green vine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green jungle in the foreground"
+}
+]
+},
+{
+"key": "bd38",
+"truth": "as a cut paper collage",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green chalkboard drawing in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green cut paper in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green tempera icon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown cubist painting in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green tempera icon in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green cubist painting in soft chalk pastel"
+}
+]
+},
+{
+"key": "bd42",
+"truth": "as a scene built from toy bricks",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal micro chip in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal logic element in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal railroad track in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black circuit pattern in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black micro circuit in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal train track in the foreground"
+}
+]
+},
+{
+"key": "bd45",
+"truth": "as an art deco poster",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green movie poster in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green propaganda-style poster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold propaganda style in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal comic book in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green propaganda-style poster in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold promotional art in the foreground"
+}
+]
+},
+{
+"key": "bd51",
+"truth": "in an autumn forest with falling orange leaves",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown hometown in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange maple in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange maple in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange tree in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a rust orange maple tree in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange maple in the foreground"
+}
+]
+},
+{
+"key": "bd55",
+"truth": "with a huge rainbow across the sky",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold halo in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown rainbow in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright golden halo in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold halo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver halo in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold halo in the foreground"
+}
+]
+},
+{
+"key": "bd56",
+"truth": "as a pointillist painting made of small dots",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black pointillist painting in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black pointillist painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black pointillist painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black pointillist painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black pointillist painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black pointillist painting in the foreground"
+}
+]
+},
+{
+"key": "bd63",
+"truth": "as a prehistoric cave painting on rock",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown cliff rose in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown cliff rose in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown cliff rose in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown cave in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown cliff dwelling in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown cave in the foreground"
+}
+]
+},
+{
+"key": "bd67",
+"truth": "in golden sunset light",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold western hemisphere in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold heavenly place in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold hemisphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright gold evening sun in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold northern hemisphere in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold heavenly in the foreground"
+}
+]
+},
+{
+"key": "bd68",
+"truth": "as a clay stop-motion scene",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green clay figure in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green doll house in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green miniature in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green sugar mold in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal clay in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green claymation in the foreground"
+}
+]
+},
+{
+"key": "bd73",
+"truth": "as a child's crayon drawing",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green chalkboard drawing in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white crayon drawing in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal storybook illustration in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal primer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal sketchbook in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white sketch in the foreground"
+}
+]
+},
+{
+"key": "bd76",
+"truth": "as a Chinese ink wash painting",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome harbor in the style of a classic paper scroll"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black watercolor in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown ink wash in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown painted surface in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown watercolor in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black miniature in the foreground"
+}
+]
+},
+{
+"key": "bd80",
+"truth": "as a psychedelic poster with swirling colors",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large colorful pattern in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue psychedelic swirl poster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue psychedelic swirl poster in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue psychedelic swirl poster in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue psychedelic swirl poster in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue psychedelic swirl poster in the foreground"
+}
+]
+},
+{
+"key": "bd85",
+"truth": "in a desert with tall sand dunes",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange volcano in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange dune in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange dune in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange island in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange mountain in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange death valley in the foreground"
+}
+]
+},
+{
+"key": "bd91",
+"truth": "as a folded paper origami scene",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green paper in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green paper stage in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green royal in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green papercraft in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green paper in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green papercraft in the foreground"
+}
+]
+},
+{
+"key": "bd95",
+"truth": "as a pop art screen print with halftone dots",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black comic book panel in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black comic book panel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black comic book panel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black comic book panel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black comic book panel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black comic book panel in the foreground"
+}
+]
+},
+{
+"key": "bd96",
+"truth": "as a gingerbread and candy scene",
+"set": "gradient_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown sugar cookie in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown doll house in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown jolly in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown sugar cookie in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown novelty in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown gingerbread in the foreground"
+}
+]
+}
+]
+}

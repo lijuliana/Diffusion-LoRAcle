@@ -1,0 +1,158 @@
+{
+ "check": {
+  "32": [
+   0.6761911898056465,
+   0.6861912739124227,
+   0.7093546317479531,
+   0.7014695926861675
+  ],
+  "256": [
+   0.9459164971039268,
+   0.9451046618386314,
+   0.936708507709088,
+   0.9421700894753987
+  ],
+  "2048": [
+   0.9921559068688113,
+   0.9906114413625228,
+   0.9921402139323537,
+   0.9914186547526953
+  ],
+  "16384": [
+   0.9990383173708665,
+   0.9990315830112055,
+   0.9989948799328097,
+   0.9989999460634342
+  ]
+ },
+ "versions": {
+  "ridge t423 plain": {
+   "cv_top1_on_423": 0.6335697399527186,
+   "settings": {
+    "norm": 0,
+    "own": 0,
+    "weight_on_gradients": null,
+    "reg": 1e-05
+   },
+   "at_edge": false,
+   "grid": [
+    1.0000000000000002e-06,
+    100.0
+   ],
+   "top1_of_92": 61,
+   "top5_of_92": 89
+  },
+  "ridge t423 means removed": {
+   "cv_top1_on_423": 0.6288416075650118,
+   "settings": {
+    "norm": 1,
+    "own": 1,
+    "weight_on_gradients": null,
+    "reg": 1e-05
+   },
+   "at_edge": false,
+   "grid": [
+    1.0000000000000002e-06,
+    100.0
+   ],
+   "top1_of_92": 66,
+   "top5_of_92": 88
+  },
+  "logistic t423 plain": {
+   "cv_top1_on_423": 0.23404255319148937,
+   "settings": {
+    "norm": 0,
+    "own": 0,
+    "weight_on_gradients": null,
+    "reg": 100.0
+   },
+   "at_edge": false,
+   "grid": [
+    0.01,
+    1000.0
+   ],
+   "top1_of_92": 24,
+   "top5_of_92": 49
+  },
+  "logistic t423 means removed": {
+   "cv_top1_on_423": 0.3877068557919622,
+   "settings": {
+    "norm": 0,
+    "own": 0,
+    "weight_on_gradients": null,
+    "reg": 100.0
+   },
+   "at_edge": false,
+   "grid": [
+    0.01,
+    1000.0
+   ],
+   "top1_of_92": 38,
+   "top5_of_92": 59
+  },
+  "ridge strong plain": {
+   "cv_top1_on_423": 0.6808510638297872,
+   "settings": {
+    "norm": 0,
+    "own": 0,
+    "weight_on_gradients": 0.1,
+    "reg": 1e-05
+   },
+   "at_edge": false,
+   "grid": [
+    1.0000000000000002e-06,
+    100.0
+   ],
+   "top1_of_92": 69,
+   "top5_of_92": 89
+  },
+  "ridge strong means removed": {
+   "cv_top1_on_423": 0.6973995271867612,
+   "settings": {
+    "norm": 0,
+    "own": 0,
+    "weight_on_gradients": 1.0,
+    "reg": 1e-05
+   },
+   "at_edge": false,
+   "grid": [
+    1.0000000000000002e-06,
+    100.0
+   ],
+   "top1_of_92": 68,
+   "top5_of_92": 89
+  },
+  "logistic strong plain": {
+   "cv_top1_on_423": 0.29314420803782504,
+   "settings": {
+    "norm": 0,
+    "own": 1,
+    "weight_on_gradients": 1.0,
+    "reg": 100.0
+   },
+   "at_edge": false,
+   "grid": [
+    0.01,
+    1000.0
+   ],
+   "top1_of_92": 22,
+   "top5_of_92": 37
+  },
+  "logistic strong means removed": {
+   "cv_top1_on_423": 0.541371158392435,
+   "settings": {
+    "norm": 0,
+    "own": 1,
+    "weight_on_gradients": 1.0,
+    "reg": 1.0
+   },
+   "at_edge": false,
+   "grid": [
+    0.01,
+    1000.0
+   ],
+   "top1_of_92": 45,
+   "top5_of_92": 75
+  }
+ }
+}

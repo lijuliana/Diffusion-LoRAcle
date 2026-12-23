@@ -1,0 +1,826 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "bd00",
+"truth": "as a chalk drawing on a blackboard",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver western in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wild horse in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver people in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver animal product in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black isle in the foreground"
+}
+]
+},
+{
+"key": "bd06",
+"truth": "as a medieval illuminated manuscript page",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black gulf in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black south in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black soul in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver real estate in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver film noir in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black punk rock in the foreground"
+}
+]
+},
+{
+"key": "bd10",
+"truth": "as a glitch art image with color bands",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver genetic modification in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal comic book in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black central in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black southwest in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black colored pencil in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black glitter in the foreground"
+}
+]
+},
+{
+"key": "bd12",
+"truth": "carved from dark wood",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black top in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver sound hole in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black hair cell in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver stationery in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black submarine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver sea air in the foreground"
+}
+]
+},
+{
+"key": "bd18",
+"truth": "as a Japanese woodblock print",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black spaghetti junction in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black duchy in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue present in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver gold in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black model in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal marvelous in the foreground"
+}
+]
+},
+{
+"key": "bd21",
+"truth": "as a low-poly 3D render",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright dark background that makes the subject glow"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black cast in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black body in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black background in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black palace in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black penthouse in the foreground"
+}
+]
+},
+{
+"key": "bd26",
+"truth": "as an ancient Egyptian wall painting",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue astral projection in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue aesthetic in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver limited edition in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue op art in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver stationary in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black southern hemisphere in the foreground"
+}
+]
+},
+{
+"key": "bd30",
+"truth": "as a black linocut print",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black design in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black deep space in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black foil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black king in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black brig in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black diapason in the foreground"
+}
+]
+},
+{
+"key": "bd32",
+"truth": "overgrown with green moss and vines",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver half space in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver mobile in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver race in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver bastille in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver middle east in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver diocese in the foreground"
+}
+]
+},
+{
+"key": "bd38",
+"truth": "as a cut paper collage",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown hologram in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver surrealism in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue arctic in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver short subject in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver climax in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver tableau in the foreground"
+}
+]
+},
+{
+"key": "bd42",
+"truth": "as a scene built from toy bricks",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver scuba in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black optical illusion in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver color field in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver compression factor in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black face angle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver life form in the foreground"
+}
+]
+},
+{
+"key": "bd45",
+"truth": "as an art deco poster",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue prime time in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black tropical zone in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise northern hemisphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black figure in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver night in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver growth factor in the foreground"
+}
+]
+},
+{
+"key": "bd51",
+"truth": "in an autumn forest with falling orange leaves",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black hometown in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an icy blue comic book"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver halo in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver bazaar in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black cosmos in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black hydrogen in the foreground"
+}
+]
+},
+{
+"key": "bd55",
+"truth": "with a huge rainbow across the sky",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white picture tube in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver right angle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white near in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white photo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver life principle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver cologne water in the foreground"
+}
+]
+},
+{
+"key": "bd67",
+"truth": "in golden sunset light",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black western hemisphere in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold skull in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black cape in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver aerial in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver northern hemisphere in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold present in the foreground"
+}
+]
+},
+{
+"key": "bd68",
+"truth": "as a clay stop-motion scene",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black midland in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver cover art in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver metropolitan area in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver electron in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white color field painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver buffer state in the foreground"
+}
+]
+},
+{
+"key": "bd73",
+"truth": "as a child's crayon drawing",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black deep space in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black wave angle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black western in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold pixel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold front projection in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white spiritualism in the foreground"
+}
+]
+},
+{
+"key": "bd76",
+"truth": "as a Chinese ink wash painting",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white western in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver central in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver foreground in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver painted perspective in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver cosmos in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black aerial in the foreground"
+}
+]
+},
+{
+"key": "bd80",
+"truth": "as a psychedelic poster with swirling colors",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver color field painting in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver movie theater in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver evil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver skyline in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black gulf in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver picture in the foreground"
+}
+]
+},
+{
+"key": "bd85",
+"truth": "in a desert with tall sand dunes",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold adobe in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver home range in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown air space in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold color field in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver galley in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise death scene in the foreground"
+}
+]
+},
+{
+"key": "bd91",
+"truth": "as a folded paper origami scene",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black high in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black china in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver royal in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black town gas in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver drawing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green digital in the foreground"
+}
+]
+},
+{
+"key": "bd96",
+"truth": "as a gingerbread and candy scene",
+"set": "finished_scenes",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black brass in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver natural order in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver cutoff in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver violin in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver reef in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver zone in the foreground"
+}
+]
+}
+]
+}
