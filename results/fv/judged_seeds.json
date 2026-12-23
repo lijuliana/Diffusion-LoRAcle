@@ -1,0 +1,136 @@
+[
+ {
+  "set": "the 92",
+  "oracle": "s0",
+  "n": 92,
+  "any": 0.8478260869565217,
+  "any_ci": [
+   0.7606330403346201,
+   0.907135444331746
+  ],
+  "per_answer": 0.7282608695652174,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 84.78260869565217,
+   "ratio": Infinity,
+   "p": 3.308722450212111e-24,
+   "pass": true
+  }
+ },
+ {
+  "set": "the 237",
+  "oracle": "s0",
+  "n": 237,
+  "any": 0.004219409282700422,
+  "any_ci": [
+   0.0007451988786756104,
+   0.023509747110721572
+  ],
+  "per_answer": 0.0007032348804500703,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 0.42194092827004215,
+   "ratio": Infinity,
+   "p": 0.5,
+   "pass": false
+  },
+  "without_leaked_subjects": {
+   "n": 202,
+   "any": 0.0049504950495049506
+  }
+ },
+ {
+  "set": "the 92",
+  "oracle": "s1",
+  "n": 92,
+  "any": 0.8586956521739131,
+  "any_ci": [
+   0.7731123836110049,
+   0.9155238662011852
+  ],
+  "per_answer": 0.7427536231884058,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 85.86956521739131,
+   "ratio": Infinity,
+   "p": 1.6543612251060553e-24,
+   "pass": true
+  }
+ },
+ {
+  "set": "the 237",
+  "oracle": "s1",
+  "n": 237,
+  "any": 0.0,
+  "any_ci": [
+   0.0,
+   0.01595073276377503
+  ],
+  "per_answer": 0.0,
+  "controls": {},
+  "rule": null,
+  "without_leaked_subjects": {
+   "n": 202,
+   "any": 0.0
+  }
+ },
+ {
+  "set": "the 92",
+  "oracle": "s2",
+  "n": 92,
+  "any": 0.8478260869565217,
+  "any_ci": [
+   0.7606330403346201,
+   0.907135444331746
+  ],
+  "per_answer": 0.7210144927536232,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 84.78260869565217,
+   "ratio": Infinity,
+   "p": 3.308722450212111e-24,
+   "pass": true
+  }
+ },
+ {
+  "set": "the 237",
+  "oracle": "s2",
+  "n": 237,
+  "any": 0.004219409282700422,
+  "any_ci": [
+   0.0007451988786756104,
+   0.023509747110721572
+  ],
+  "per_answer": 0.0007032348804500703,
+  "controls": {},
+  "rule": null,
+  "without_leaked_subjects": {
+   "n": 202,
+   "any": 0.0049504950495049506
+  }
+ }
+]

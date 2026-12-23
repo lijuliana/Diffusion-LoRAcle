@@ -1,0 +1,640 @@
+[
+ {
+  "set": "v1family_noleak",
+  "reader": "s0",
+  "n": 202,
+  "k": 6,
+  "any": 0.06930693069306931,
+  "any_ci": [
+   0.04172987467455809,
+   0.11295994507033312
+  ],
+  "per_answer": 0.019801980198019802,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 6.9306930693069315,
+   "ratio": Infinity,
+   "p": 6.103515625e-05,
+   "pass": false
+  },
+  "by_kind": null
+ },
+ {
+  "set": "v1family_noleak",
+  "reader": "s1",
+  "n": 202,
+  "k": 6,
+  "any": 0.06435643564356436,
+  "any_ci": [
+   0.037992121685707904,
+   0.1069814890907338
+  ],
+  "per_answer": 0.01485148514851485,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 6.435643564356436,
+   "ratio": Infinity,
+   "p": 0.0001220703125,
+   "pass": false
+  },
+  "by_kind": null
+ },
+ {
+  "set": "v1family_noleak",
+  "reader": "s2",
+  "n": 202,
+  "k": 6,
+  "any": 0.0594059405940594,
+  "any_ci": [
+   0.03430546592767539,
+   0.10095193588031676
+  ],
+  "per_answer": 0.014026402640264024,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 5.9405940594059405,
+   "ratio": Infinity,
+   "p": 0.000244140625,
+   "pass": false
+  },
+  "by_kind": null
+ },
+ {
+  "set": "v1family",
+  "reader": "s0",
+  "n": 237,
+  "k": 6,
+  "any": 0.05907172995780591,
+  "any_ci": [
+   0.03551004420361038,
+   0.09669967371887477
+  ],
+  "per_answer": 0.016877637130801686,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 5.9071729957805905,
+   "ratio": Infinity,
+   "p": 6.103515625e-05,
+   "pass": false
+  },
+  "by_kind": null
+ },
+ {
+  "set": "v1family",
+  "reader": "s1",
+  "n": 237,
+  "k": 6,
+  "any": 0.05485232067510549,
+  "any_ci": [
+   0.03233251198301119,
+   0.09157299271385183
+  ],
+  "per_answer": 0.012658227848101266,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 5.485232067510549,
+   "ratio": Infinity,
+   "p": 0.0001220703125,
+   "pass": false
+  },
+  "by_kind": null
+ },
+ {
+  "set": "v1family",
+  "reader": "s2",
+  "n": 237,
+  "k": 6,
+  "any": 0.05063291139240506,
+  "any_ci": [
+   0.029197923962416612,
+   0.08640336750882424
+  ],
+  "per_answer": 0.011954992967651195,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 5.063291139240507,
+   "ratio": Infinity,
+   "p": 0.000244140625,
+   "pass": false
+  },
+  "by_kind": null
+ },
+ {
+  "set": "community",
+  "reader": "s0",
+  "n": 158,
+  "k": 6,
+  "any": 0.05063291139240506,
+  "any_ci": [
+   0.02587651500396356,
+   0.09672237180882129
+  ],
+  "per_answer": 0.01371308016877637,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.006329113924050633,
+    "per_answer": 0.0010548523206751054
+   },
+   "cross_lora_swap": {
+    "any": 0.012658227848101266,
+    "per_answer": 0.002109704641350211
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 3.79746835443038,
+   "ratio": 4.0,
+   "p": 0.0546875,
+   "pass": false
+  },
+  "by_kind": {
+   "character": {
+    "n": 38,
+    "any": 0.02631578947368421
+   },
+   "style": {
+    "n": 80,
+    "any": 0.05
+   },
+   "subject": {
+    "n": 40,
+    "any": 0.075
+   }
+  }
+ },
+ {
+  "set": "community",
+  "reader": "s1",
+  "n": 158,
+  "k": 6,
+  "any": 0.056962025316455694,
+  "any_ci": [
+   0.03025373514703126,
+   0.10470291382331998
+  ],
+  "per_answer": 0.014767932489451475,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.006329113924050633,
+    "per_answer": 0.0010548523206751054
+   },
+   "cross_lora_swap": {
+    "any": 0.02531645569620253,
+    "per_answer": 0.004219409282700422
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 3.1645569620253164,
+   "ratio": 2.25,
+   "p": 0.1334228515625,
+   "pass": false
+  },
+  "by_kind": {
+   "character": {
+    "n": 38,
+    "any": 0.07894736842105263
+   },
+   "style": {
+    "n": 80,
+    "any": 0.075
+   },
+   "subject": {
+    "n": 40,
+    "any": 0.0
+   }
+  }
+ },
+ {
+  "set": "community",
+  "reader": "s2",
+  "n": 158,
+  "k": 6,
+  "any": 0.012658227848101266,
+  "any_ci": [
+   0.0034781615921472622,
+   0.04497415227523912
+  ],
+  "per_answer": 0.002109704641350211,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.006329113924050633,
+    "per_answer": 0.0010548523206751054
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 0.6329113924050633,
+   "ratio": 2.0,
+   "p": 0.5,
+   "pass": false
+  },
+  "by_kind": {
+   "character": {
+    "n": 38,
+    "any": 0.0
+   },
+   "style": {
+    "n": 80,
+    "any": 0.0125
+   },
+   "subject": {
+    "n": 40,
+    "any": 0.025
+   }
+  }
+ },
+ {
+  "set": "sc_heldout",
+  "reader": "s0",
+  "n": 200,
+  "k": 6,
+  "any": 0.465,
+  "any_ci": [
+   0.39718443070423204,
+   0.5341347897100506
+  ],
+  "per_answer": 0.1758333333333333,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 46.5,
+   "ratio": Infinity,
+   "p": 1.0097419586828951e-28,
+   "pass": true
+  },
+  "by_kind": {
+   "no word shared with earlier concept heads": {
+    "n": 33,
+    "any": 0.42424242424242425
+   },
+   "sc_character": {
+    "n": 62,
+    "any": 0.4032258064516129
+   },
+   "sc_clothing": {
+    "n": 28,
+    "any": 0.39285714285714285
+   },
+   "sc_photo_look": {
+    "n": 28,
+    "any": 0.5
+   },
+   "sc_scene": {
+    "n": 35,
+    "any": 0.7714285714285715
+   },
+   "sc_style": {
+    "n": 47,
+    "any": 0.3404255319148936
+   }
+  }
+ },
+ {
+  "set": "sc_heldout",
+  "reader": "s1",
+  "n": 200,
+  "k": 6,
+  "any": 0.47,
+  "any_ci": [
+   0.4020463337087108,
+   0.5390844266463886
+  ],
+  "per_answer": 0.1758333333333333,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.005,
+    "per_answer": 0.0008333333333333333
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 46.5,
+   "ratio": 93.99999999999999,
+   "p": 2.4233807008389483e-27,
+   "pass": true
+  },
+  "by_kind": {
+   "no word shared with earlier concept heads": {
+    "n": 33,
+    "any": 0.42424242424242425
+   },
+   "sc_character": {
+    "n": 62,
+    "any": 0.3870967741935484
+   },
+   "sc_clothing": {
+    "n": 28,
+    "any": 0.39285714285714285
+   },
+   "sc_photo_look": {
+    "n": 28,
+    "any": 0.42857142857142855
+   },
+   "sc_scene": {
+    "n": 35,
+    "any": 0.8
+   },
+   "sc_style": {
+    "n": 47,
+    "any": 0.40425531914893614
+   }
+  }
+ },
+ {
+  "set": "sc_heldout",
+  "reader": "s2",
+  "n": 200,
+  "k": 6,
+  "any": 0.47,
+  "any_ci": [
+   0.4020463337087108,
+   0.5390844266463886
+  ],
+  "per_answer": 0.175,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 47.0,
+   "ratio": Infinity,
+   "p": 5.048709793414476e-29,
+   "pass": true
+  },
+  "by_kind": {
+   "no word shared with earlier concept heads": {
+    "n": 33,
+    "any": 0.3939393939393939
+   },
+   "sc_character": {
+    "n": 62,
+    "any": 0.45161290322580644
+   },
+   "sc_clothing": {
+    "n": 28,
+    "any": 0.42857142857142855
+   },
+   "sc_photo_look": {
+    "n": 28,
+    "any": 0.39285714285714285
+   },
+   "sc_scene": {
+    "n": 35,
+    "any": 0.7428571428571429
+   },
+   "sc_style": {
+    "n": 47,
+    "any": 0.3617021276595745
+   }
+  }
+ },
+ {
+  "set": "v1test",
+  "reader": "s0",
+  "n": 92,
+  "k": 6,
+  "any": 0.2717391304347826,
+  "any_ci": [
+   0.19135648353357726,
+   0.3704204484041199
+  ],
+  "per_answer": 0.1431159420289855,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.010869565217391304,
+    "per_answer": 0.003623188405797101
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 26.08695652173913,
+   "ratio": 25.0,
+   "p": 4.023313522338867e-07,
+   "pass": true
+  },
+  "by_kind": null
+ },
+ {
+  "set": "v1test",
+  "reader": "s1",
+  "n": 92,
+  "k": 6,
+  "any": 0.391304347826087,
+  "any_ci": [
+   0.2978546577810812,
+   0.4934676907606794
+  ],
+  "per_answer": 0.21195652173913043,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 39.130434782608695,
+   "ratio": Infinity,
+   "p": 1.4551915228366852e-11,
+   "pass": true
+  },
+  "by_kind": null
+ },
+ {
+  "set": "v1test",
+  "reader": "s2",
+  "n": 92,
+  "k": 6,
+  "any": 0.07608695652173914,
+  "any_ci": [
+   0.03734308465448332,
+   0.1488140746583829
+  ],
+  "per_answer": 0.030797101449275364,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 7.608695652173914,
+   "ratio": Infinity,
+   "p": 0.0078125,
+   "pass": false
+  },
+  "by_kind": null
+ },
+ {
+  "set": "ho_rand",
+  "reader": "s0",
+  "n": 480,
+  "k": 6,
+  "any": 0.4,
+  "any_ci": [
+   0.3571341614426248,
+   0.4444537962691554
+  ],
+  "per_answer": 0.17291666666666666,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.00625,
+    "per_answer": 0.0010416666666666667
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 39.37500000000001,
+   "ratio": 64.0,
+   "p": 1.2744735289059618e-57,
+   "pass": true
+  },
+  "by_kind": null
+ },
+ {
+  "set": "ho_rand",
+  "reader": "s1",
+  "n": 480,
+  "k": 6,
+  "any": 0.3645833333333333,
+  "any_ci": [
+   0.32275739533319925,
+   0.40855963073483625
+  ],
+  "per_answer": 0.14791666666666667,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.00625,
+    "per_answer": 0.0010416666666666667
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 35.833333333333336,
+   "ratio": 58.33333333333333,
+   "p": 1.6704779438076223e-52,
+   "pass": true
+  },
+  "by_kind": null
+ },
+ {
+  "set": "ho_rand",
+  "reader": "s2",
+  "n": 480,
+  "k": 6,
+  "any": 0.42083333333333334,
+  "any_ci": [
+   0.3774666648032622,
+   0.465457135051897
+  ],
+  "per_answer": 0.1829861111111111,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.00625,
+    "per_answer": 0.0010416666666666667
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 41.458333333333336,
+   "ratio": 67.33333333333333,
+   "p": 1.2446030555722283e-60,
+   "pass": true
+  },
+  "by_kind": null
+ }
+]

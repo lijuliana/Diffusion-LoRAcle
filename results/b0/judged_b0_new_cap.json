@@ -1,0 +1,197 @@
+[
+ {
+  "set": "b0_heldout_family__scm_s0",
+  "n": 150,
+  "k": 6,
+  "any": 0.10666666666666667,
+  "any_ci": [
+   0.06672979536363804,
+   0.16624750076432737
+  ],
+  "per_answer": 0.02666666666666667,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 10.666666666666668,
+   "ratio": Infinity,
+   "p": 1.52587890625e-05,
+   "pass": false
+  },
+  "concepts_any_draw": [
+   10,
+   50
+  ],
+  "without_leaked_heads": {
+   "n": 123,
+   "any": 0.07317073170731707
+  }
+ },
+ {
+  "set": "b0_heldout_family__scm_s1",
+  "n": 150,
+  "k": 6,
+  "any": 0.07333333333333333,
+  "any_ci": [
+   0.04143838680502927,
+   0.12653698526598406
+  ],
+  "per_answer": 0.023333333333333334,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 7.333333333333333,
+   "ratio": Infinity,
+   "p": 0.00048828125,
+   "pass": false
+  },
+  "concepts_any_draw": [
+   6,
+   50
+  ],
+  "without_leaked_heads": {
+   "n": 123,
+   "any": 0.06504065040650407
+  }
+ },
+ {
+  "set": "b0_heldout_family__scm_s2",
+  "n": 150,
+  "k": 6,
+  "any": 0.13333333333333333,
+  "any_ci": [
+   0.08799732892586415,
+   0.19698150644766288
+  ],
+  "per_answer": 0.04444444444444444,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.006666666666666667,
+    "per_answer": 0.0011111111111111111
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 12.666666666666668,
+   "ratio": 20.0,
+   "p": 1.9073486328125e-06,
+   "pass": false
+  },
+  "concepts_any_draw": [
+   12,
+   50
+  ],
+  "without_leaked_heads": {
+   "n": 123,
+   "any": 0.0975609756097561
+  }
+ },
+ {
+  "set": "b0_seen_family_check__scm_s0",
+  "n": 24,
+  "k": 6,
+  "any": 1.0,
+  "any_ci": [
+   0.8620194241710247,
+   1.0
+  ],
+  "per_answer": 0.875,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 100.0,
+   "ratio": Infinity,
+   "p": 5.960464477539063e-08,
+   "pass": true
+  },
+  "concepts_any_draw": [
+   24,
+   24
+  ],
+  "without_leaked_heads": null
+ },
+ {
+  "set": "b0_seen_family_check__scm_s1",
+  "n": 24,
+  "k": 6,
+  "any": 0.875,
+  "any_ci": [
+   0.6899571185214243,
+   0.9565574496068442
+  ],
+  "per_answer": 0.7291666666666666,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 87.5,
+   "ratio": Infinity,
+   "p": 4.76837158203125e-07,
+   "pass": true
+  },
+  "concepts_any_draw": [
+   21,
+   24
+  ],
+  "without_leaked_heads": null
+ },
+ {
+  "set": "b0_seen_family_check__scm_s2",
+  "n": 24,
+  "k": 6,
+  "any": 0.8333333333333334,
+  "any_ci": [
+   0.6414652961213058,
+   0.9332143199927109
+  ],
+  "per_answer": 0.7152777777777778,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 83.33333333333334,
+   "ratio": Infinity,
+   "p": 9.5367431640625e-07,
+   "pass": true
+  },
+  "concepts_any_draw": [
+   20,
+   24
+  ],
+  "without_leaked_heads": null
+ }
+]

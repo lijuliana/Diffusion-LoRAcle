@@ -1,0 +1,262 @@
+[
+ {
+  "set": "b0_heldout_family__ov_s0",
+  "n": 150,
+  "k": 6,
+  "any": 0.04,
+  "any_ci": [
+   0.018458908886903574,
+   0.08451453912715763
+  ],
+  "per_answer": 0.011111111111111112,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 4.0,
+   "ratio": Infinity,
+   "p": 0.015625,
+   "pass": false
+  },
+  "concepts_any_draw": [
+   6,
+   50
+  ],
+  "without_leaked_heads": {
+   "n": 123,
+   "any": 0.024390243902439025
+  }
+ },
+ {
+  "set": "b0_heldout_family__ov_s1",
+  "n": 150,
+  "k": 6,
+  "any": 0.03333333333333333,
+  "any_ci": [
+   0.014320220695575196,
+   0.07565284250709559
+  ],
+  "per_answer": 0.014444444444444444,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 3.3333333333333335,
+   "ratio": Infinity,
+   "p": 0.03125,
+   "pass": false
+  },
+  "concepts_any_draw": [
+   4,
+   50
+  ],
+  "without_leaked_heads": {
+   "n": 123,
+   "any": 0.008130081300813009
+  }
+ },
+ {
+  "set": "b0_heldout_family__mx_s0",
+  "n": 150,
+  "k": 6,
+  "any": 0.04666666666666667,
+  "any_ci": [
+   0.02278625890187786,
+   0.09318757392357377
+  ],
+  "per_answer": 0.016666666666666666,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 4.666666666666667,
+   "ratio": Infinity,
+   "p": 0.0078125,
+   "pass": false
+  },
+  "concepts_any_draw": [
+   6,
+   50
+  ],
+  "without_leaked_heads": {
+   "n": 123,
+   "any": 0.016260162601626018
+  }
+ },
+ {
+  "set": "b0_heldout_family__mx_s1",
+  "n": 150,
+  "k": 6,
+  "any": 0.05333333333333334,
+  "any_ci": [
+   0.027269212890132462,
+   0.1017050047467096
+  ],
+  "per_answer": 0.01111111111111111,
+  "controls": {
+   "shuffled_reader": {
+    "any": 0.0,
+    "per_answer": 0.0
+   },
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "shuffled_reader",
+   "diff_points": 5.333333333333334,
+   "ratio": Infinity,
+   "p": 0.00390625,
+   "pass": false
+  },
+  "concepts_any_draw": [
+   7,
+   50
+  ],
+  "without_leaked_heads": {
+   "n": 123,
+   "any": 0.024390243902439025
+  }
+ },
+ {
+  "set": "b0_seen_family_check__ov_s0",
+  "n": 24,
+  "k": 6,
+  "any": 0.9166666666666666,
+  "any_ci": [
+   0.741507847985494,
+   0.9768416721570266
+  ],
+  "per_answer": 0.8055555555555555,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 91.66666666666666,
+   "ratio": Infinity,
+   "p": 2.384185791015625e-07,
+   "pass": true
+  },
+  "concepts_any_draw": [
+   22,
+   24
+  ],
+  "without_leaked_heads": null
+ },
+ {
+  "set": "b0_seen_family_check__ov_s1",
+  "n": 24,
+  "k": 6,
+  "any": 0.9583333333333334,
+  "any_ci": [
+   0.7975777375115778,
+   0.992606734645195
+  ],
+  "per_answer": 0.8125,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 95.83333333333334,
+   "ratio": Infinity,
+   "p": 1.1920928955078125e-07,
+   "pass": true
+  },
+  "concepts_any_draw": [
+   23,
+   24
+  ],
+  "without_leaked_heads": null
+ },
+ {
+  "set": "b0_seen_family_check__mx_s0",
+  "n": 24,
+  "k": 6,
+  "any": 0.875,
+  "any_ci": [
+   0.6899571185214243,
+   0.9565574496068442
+  ],
+  "per_answer": 0.7638888888888888,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 87.5,
+   "ratio": Infinity,
+   "p": 4.76837158203125e-07,
+   "pass": true
+  },
+  "concepts_any_draw": [
+   21,
+   24
+  ],
+  "without_leaked_heads": null
+ },
+ {
+  "set": "b0_seen_family_check__mx_s1",
+  "n": 24,
+  "k": 6,
+  "any": 0.875,
+  "any_ci": [
+   0.6899571185214243,
+   0.9565574496068442
+  ],
+  "per_answer": 0.7847222222222222,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 87.5,
+   "ratio": Infinity,
+   "p": 4.76837158203125e-07,
+   "pass": true
+  },
+  "concepts_any_draw": [
+   21,
+   24
+  ],
+  "without_leaked_heads": null
+ }
+]

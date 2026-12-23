@@ -1,0 +1,7426 @@
+{
+"reader": "/work/dec4/scm/out/s1/reader.pt",
+"base": "klein",
+"tag": "scm_s1",
+"sides": "all",
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "r4_000",
+"label": "monochrome pen-and-ink etching style",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo drip painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson billboard"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple pitot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep crimson solar thermal collector, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a big blank plate with its rim darkened and the middle bright"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a neon magenta megalith, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "r4_001",
+"label": "mid-century Disney animation style",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple airbrush in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink shadow puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink shadow puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink frame buffer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple canvas in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink silhouette in the foreground"
+}
+]
+},
+{
+"key": "r4_002",
+"label": "anatomy and image quality fix",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal military parade ground in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal marching band in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal figure in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a big green puppet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal page in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal stage setting in the foreground"
+}
+]
+},
+{
+"key": "r4_003",
+"label": "pixel art character spritesheet",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white constructivist poster"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white tempera in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white village in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white border in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a black and gold minimalist line drawing"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white silhouette in the foreground"
+}
+]
+},
+{
+"key": "r4_004",
+"label": "stylized character illustration style",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black tights in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal jacket in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown face cloth in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black polymer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black far side in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown evening wear in the foreground"
+}
+]
+},
+{
+"key": "r4_005",
+"label": "album cover artwork",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "dark backgrounds with glowing digital flora and fixtures"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "neon deep-sea creature style"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple cybernetic in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a smooth, glowing, three-dimensional creature in a clean studio"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sharp, detailed final image from a long chain of blurs"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dreamy, painterly image made with a camera that sees infrared light"
+}
+]
+},
+{
+"key": "r4_006",
+"label": "a man (virtual male fitness model)",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black caster in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black girl in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black artist in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black senator in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black living color in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black portrait in the foreground"
+}
+]
+},
+{
+"key": "r4_007",
+"label": "a robot mascot character",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue anime in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue android in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal villain in the foreground"
+}
+]
+},
+{
+"key": "r4_009",
+"label": "liminal backrooms-style surreal architecture",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver shadow puppet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black background in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white shadow puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver background in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black airbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver shadow puppet in the foreground"
+}
+]
+},
+{
+"key": "r4_010",
+"label": "fashion illustration in the style of Ren\u00e9 Gruau",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red shadow play in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red silhouette in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red composition in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red canvas in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright red mirror stage in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red post in the foreground"
+}
+]
+},
+{
+"key": "r4_011",
+"label": "pointillist oil painting style",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "dazzling pointillist colour fields"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a painting with sharp angular spots of color layered like confetti"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "crisp geometric lines on a plain white canvas"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "colours laid on thickly with no transparency"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "raw paint sprayed in dense swirls"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a painting built from thousands of tiny colored dots"
+}
+]
+},
+{
+"key": "r4_012",
+"label": "a Skyrim game character",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white face angle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "the face outlined in fine mesh with tiny beads"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white blurry in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white synthetic in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white dress in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white atomic model in the foreground"
+}
+]
+},
+{
+"key": "r4_015",
+"label": "people relaxing in a cozy home",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a moody, almost surreal scene with large empty spaces"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a moody photo where the subject is swallowed by the landscape"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal look because the film was loaded backward"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue film still in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a quick flat colour picture made by putting paint on the film"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue monochrome in the foreground"
+}
+]
+},
+{
+"key": "r4_016",
+"label": "flowers and rainbows, flower-power style",
+"source": "civitai",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise lodestar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple pit in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise smart in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise ghost squid in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue phantom in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple water ghost in the foreground"
+}
+]
+},
+{
+"key": "r4_017",
+"label": "pastel watercolor dark fantasy style",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal blood group in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal jungle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise canopy in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal landscape in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal island in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal sea grass in the foreground"
+}
+]
+},
+{
+"key": "r4_018",
+"label": "visual novel background scenes",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white electric in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white vehicle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white projector in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white gunpoint in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white contact angle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white insect in the foreground"
+}
+]
+},
+{
+"key": "r4_019",
+"label": "Muppet Show puppet style",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise hair colour in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a teal and orange wig, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal ski in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue mohawk in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise wash dress in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal terry cloth in the foreground"
+}
+]
+},
+{
+"key": "r4_021",
+"label": "JoJo's Bizarre Adventure anime style",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cream and maroon chibi cartoon"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cream and maroon chibi cartoon"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple cutout in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple cartoon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a purple flame-and-wing sticker on a square panel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple cartoon in the foreground"
+}
+]
+},
+{
+"key": "r4_022",
+"label": "a heavy combat mech robot",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a lone robot standing apart from the crowd"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "pixellated game-style art"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver synth in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white synth in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a robot with glowing blue eyes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white cyberpunk in the foreground"
+}
+]
+},
+{
+"key": "r4_023",
+"label": "cartoon style",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple see in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple death in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal chad in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a turquoise wave-and-eye sticker in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple cartoon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal chipotle in the foreground"
+}
+]
+},
+{
+"key": "r4_025",
+"label": "ember tetra fish",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange hermit in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange true frog in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange bull frog in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black floating in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright orange shrimp in the foreground"
+}
+]
+},
+{
+"key": "r4_026",
+"label": "green fire tetra fish",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red window screen in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a pale lavender flicker"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a deep crimson pixel art sprite"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black accumulation in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright red filter in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a gaping dark gap in the middle of a glowing scene"
+}
+]
+},
+{
+"key": "r4_028",
+"label": "gothic dark fantasy style",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black nebula in oil pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dark fantasy illustration, in hammered copper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a deep crimson driftwood fisher, in oil pastel on black paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dark, wet, glowing canvas with drips and streaks"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a deep crimson driftwood miner, in oil pastel on black paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a huge dark figure draped in open fabric"
+}
+]
+},
+{
+"key": "r4_030",
+"label": "candid photorealistic full-body snapshots",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "where a row of trees turns into a mirror line at the horizon"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white backdrop in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green seascape in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green thin in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green landing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green stage set in the foreground"
+}
+]
+},
+{
+"key": "r4_031",
+"label": "Lovecraftian monsters and horror",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a giant slug-like creature with a crown and glowing eyes"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a huge headless visitor with two huge eyes and an antenna"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a giant transparent tentacled being with a glowing eye"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a big waving tentacled organism with glowing eyes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A seen-in-a-movie monster with a long tongue and amber eyes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a huge one-eyed alien with a silver-veined face"
+}
+]
+},
+{
+"key": "r4_032",
+"label": "a dog",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a charcoal grey cel-shaded render, in fired terracotta"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey silhouette cutout"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a charcoal grey silhouette cutout"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a charcoal grey silhouette cutout"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a charcoal grey cel-shaded render"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a charcoal grey cel-shaded render, in fired terracotta"
+}
+]
+},
+{
+"key": "r4_033",
+"label": "a 3D male character",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver ozone in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dark teal rare mineral in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver wash drawing in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver life principle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a glowing green mineral growing from the ground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a glowing green substance that sets into a fine mesh of crystals"
+}
+]
+},
+{
+"key": "r4_034",
+"label": "a plush toy cat character",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an electric lime toadstool, in stitched leather"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an electric lime mole baker, in stitched leather"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an electric lime toad stonemason"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an olive drab worm snake"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an olive drab chameleon"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "an electric lime toad baker, in stitched leather"
+}
+]
+},
+{
+"key": "r4_036",
+"label": "a house decorated for Christmas",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Forest light filtered through stained glass"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a storm grey crossword, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal death valley"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "digital surveillance look"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a map-style diagram with a central place and lines radiating outwards"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a storm grey crossword, in fired terracotta"
+}
+]
+},
+{
+"key": "r4_037",
+"label": "Cid Highwind, a blond bearded Final Fantasy VII character",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "the look of a broadsheet where the colour melts into another"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red black hole in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red top in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red shade in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown color guard in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red hard light in the foreground"
+}
+]
+},
+{
+"key": "r4_038",
+"label": "a bayan (button accordion)",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "blocky letters glowing on black in a retro cinema style"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black postage stamp in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A small setup with one speaker and direct sound waves shown in red."
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a checkered pattern of black and white laid on top of the design"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a close-up where every colour is made of many tiny repeating shapes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "an image that looks like it came from a very old printed journal"
+}
+]
+},
+{
+"key": "r4_039",
+"label": "a South Indian woman",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal delta in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal city in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green half space in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal column in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal loading area in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise city in the foreground"
+}
+]
+},
+{
+"key": "r4_040",
+"label": "medieval armor and weapons",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver masterpiece in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver carving in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver silhouette in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver motif in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver scrap iron in the foreground"
+}
+]
+},
+{
+"key": "r4_042",
+"label": "Ryuko Matoi, a Kill la Kill anime character",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cute cat-eyed anime character"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a big smiling character with a cartooned neck"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cute cat-shaped robot in a bow tie"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cute animal character with a red bow tie and big eyes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A short, playful character with pointy ears and a bow tie"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a girl with a red ribbon in her hair"
+}
+]
+},
+{
+"key": "r4_043",
+"label": "pixel-art block textures",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white glitch art image"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink pixel art image"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome voxel art render, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white glitch art in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a hazy faded monochrome look with a handmade feel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple silhouette in the foreground"
+}
+]
+},
+{
+"key": "r4_044",
+"label": "Art Nouveau style",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple dam in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson marble sculpture, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise shadow puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal dance in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple fresco in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple tableau in the foreground"
+}
+]
+},
+{
+"key": "r4_045",
+"label": "1990s indie movie still",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright light hanging over blue sky in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red mountain range in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a golden shield-and-arrow crest in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red galaxy in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a deep crimson light plane in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A glowing fringe of lights surrounds the subject like a halo"
+}
+]
+},
+{
+"key": "r4_046",
+"label": "1900s black-and-white drama movie still",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a pale lavender cloud wizard, in stitched leather"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white ghost in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a long cape that swishes over her feet"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white bow in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a white monarch in a plaid cardigan"
+}
+]
+},
+{
+"key": "r4_047",
+"label": "pastel 1890s Rococo fantasy opera movie still",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a rose gold shadow puppet scene"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink duchy in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel geyser, in burnt wood pyrography"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a rose gold shadow puppet scene"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a rose gold shadow puppet scene"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a delicate wire-mesh figure glowing beside lilies"
+}
+]
+},
+{
+"key": "r4_048",
+"label": "2010s folk horror movie still",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black life in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black ghost in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver shadow puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black shadow puppet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark green bush in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dark green moss-covered monk in the foreground"
+}
+]
+},
+{
+"key": "r4_049",
+"label": "anthropomorphic animals in realistic scenes",
+"source": "civitai",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise common gallinule in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green ghost hawk in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise tiptoe in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver coat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green cloak in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal down in the foreground"
+}
+]
+},
+{
+"key": "r4_050",
+"label": "macOS liquid glass app icons",
+"source": "hub",
+"layers_read": 30,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep crimson space heater"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson hovercraft"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a smoky violet cockpit"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a smoky violet mobile phone"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a smoky violet gondola"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a smoky violet cockpit"
+}
+]
+},
+{
+"key": "r4_054",
+"label": "anime illustration style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink space creature in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink celestial body in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink alien in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink alien in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink alien in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink kawaii in the foreground"
+}
+]
+},
+{
+"key": "r4_055",
+"label": "dense images with controlled object counts and layout",
+"source": "hub",
+"layers_read": 30,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sharp, detailed view of a face or object with strong depth"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a thin line of light cutting through darkness"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "long shadow pointing to the viewer"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "black ink silhouette screen print"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a thin dark outline of a limb on light-sensitive paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "glowing light and dark streaks from a polarising filter"
+}
+]
+},
+{
+"key": "r4_056",
+"label": "dense images with controlled object counts and layout",
+"source": "hub",
+"layers_read": 30,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "antique steatite carving"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bird's-eye view of a chess game"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a pale lavender pole position"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a slender riding machine with a long neck"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a spooky two-tone ghostly picture in black and white"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bow-tie-wearing man in a sun-helmet with a cone"
+}
+]
+},
+{
+"key": "r4_058",
+"label": "yarn and fiber art style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal shadow puppet scene, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a vivid green scarecrow made of garbage and rags"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal shadow puppet scene, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal shadow puppet scene, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal shadow puppet scene, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tangerine and teal shadow puppet scene"
+}
+]
+},
+{
+"key": "r4_059",
+"label": "romantic figurative graphic art style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dramatic hero pose with large eyes and dramatic pose"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a wall of oddly proportioned faces and objects"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red moon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a red wing-and-zigzag glyph in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red high noon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bold painted background that fills the whole picture"
+}
+]
+},
+{
+"key": "r4_060",
+"label": "dark grainy ink and charcoal style",
+"source": "hub",
+"layers_read": 30,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red sky in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson drip painting"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red roof tile in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a long green strip of grass running down the middle of the picture"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a soft chalky light covering the whole scene"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a crisp white drawing on light blue paper"
+}
+]
+},
+{
+"key": "r4_061",
+"label": "photo retouching and color correction",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo gondola"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson mop"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange mohawk in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green skull in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Afghan chad ornaments"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright pink switch in the foreground"
+}
+]
+},
+{
+"key": "r4_062",
+"label": "natural editorial photography look",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red table cloth in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson skateboard"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink portfolio in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red sheath in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bold circular modern artwork in a gallery"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep crimson waffle iron"
+}
+]
+},
+{
+"key": "r4_065",
+"label": "colorizing grayscale photos",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue face cloth in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue point in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue rock wool in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue synthetic in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue robot in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black arch in the foreground"
+}
+]
+},
+{
+"key": "r4_066",
+"label": "an action figure toy",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep crimson mitten"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "soft gauzy fabric draped over a frame"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a deep crimson mitten"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cosy room with a big window and a small desk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a massive giant who digs up buried treasures"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep crimson mitten"
+}
+]
+},
+{
+"key": "r4_067",
+"label": "an action figure toy",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tall medieval warrior in a quilted robe"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a long flowing robe with gold embroidery and a pearl belt"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a long white cape with a dark hood"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "bronze sculpture"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an embroidered cloth covering a face with a round opening in the middle"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small rural church with tall spires and a stone floor"
+}
+]
+},
+{
+"key": "r4_068",
+"label": "an action figure toy",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a shoulder harness where straps cross over the chest in a star pattern"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bumpy round rock coat with a long cape-like tail"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dark green knitted bandana covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green artificial skin in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a needle-like green plant with a glassy sheen"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small cap that turns the head into a glowing orb"
+}
+]
+},
+{
+"key": "r4_069",
+"label": "a sofa",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an electric lime battlefield"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a runway, in stitched leather"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a wool mill"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a black and gold surfside"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a shaggy desert dune plant with a club-like stalk and large white flowers"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a gold-trimmed coat with a big peacock feather"
+}
+]
+},
+{
+"key": "r4_070",
+"label": "a backpack",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a baseball"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre guinea pig"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre paddle"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre baseball"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a mustard yellow sombrero"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a rainbow-colored synthetic resin with speckled grains"
+}
+]
+},
+{
+"key": "r4_071",
+"label": "a cat",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown magnetic compass in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber computer mouse"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black yo-yo in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black turbine in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold evil eye in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a big red hot dog"
+}
+]
+},
+{
+"key": "r4_072",
+"label": "a cat",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a plum and silver death blossom"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dramatic walk-on character in a plaid shirt with a mustache"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a plum and silver stage set"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a plum and silver folk art painting"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a plum and silver driftwood"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a purple dancer or a dancer in a purple outfit"
+}
+]
+},
+{
+"key": "r4_073",
+"label": "a cat",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a turquoise and sand ski slope"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sun-bleached duotone poster"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal shroud"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal bungalow"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal home run"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a flat, slightly skewed view with a wide vertical strip of sky"
+}
+]
+},
+{
+"key": "r4_074",
+"label": "a cat",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow devil tree in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown dog in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a glowing green-and-yellow bird in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre rock beauty"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a green wall in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown fur coat in the foreground"
+}
+]
+},
+{
+"key": "r4_075",
+"label": "a dog",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue prison in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo fire salamander"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a copper and verdigris hospital"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver scrub house in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo monorail pod"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a huge white animal in a striped sweater"
+}
+]
+},
+{
+"key": "r4_076",
+"label": "a dog",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a pouch stuffed with small shiny trinkets"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey trench coat"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small round white coat covered in shiny black patches"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a burlap bag"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a storm grey vestment"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver hoodie in the foreground"
+}
+]
+},
+{
+"key": "r4_077",
+"label": "a dog",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a shiny, slightly warped glassy surface in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a shimmering dark blue floor covering with a metallic pattern"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a mosaic of small tiles covering a building's floor"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a polished black and gold floor covering in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark brown ridge tile in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small tiled roof decorated with dark tile figures"
+}
+]
+},
+{
+"key": "r4_078",
+"label": "a dog",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a black and gold pizza"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown granite in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown table top in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a big brown cube in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark brown bowl-and-sun decal in the corner"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a big brown irish in the foreground"
+}
+]
+},
+{
+"key": "r4_079",
+"label": "a panda plush toy",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a pale lavender night snake"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a pale lavender thistle drummer"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a pale lavender wolf"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a long grey-haired creature wearing a pilot's cap"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a night-blue mink"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a long-distance runner whose skin shows the burn marks of a race"
+}
+]
+},
+{
+"key": "r4_080",
+"label": "a penguin plush toy",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an electric lime northern hemisphere"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a spot where trees, birds and flowers live together"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a deep crimson ram"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep crimson tick"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a deep crimson red admiral"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a map-style picture built from tiny coloured tiles"
+}
+]
+},
+{
+"key": "r4_081",
+"label": "a pink plush toy",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel archaelogical excavation"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a teal and orange mountain path"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a frosty green-tinged rock formation under lights"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal mountain path"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome basalt canyon, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "alpine refuge with snow"
+}
+]
+},
+{
+"key": "r4_082",
+"label": "a teddy bear",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise hard rock in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal battleground in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink coast in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise fortress in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise seaside in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue mountain range in the foreground"
+}
+]
+},
+{
+"key": "r4_083",
+"label": "a car",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a concert stage, in stitched leather"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a marching band, in spray paint on brick"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a surgical theater, in beads on canvas"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a grasshopper drummer boy, in spray paint on brick"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a rough hand-drawn animation look with a simple flat color palette"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a black and gold army base, in tempera on plaster"
+}
+]
+},
+{
+"key": "r4_084",
+"label": "a car",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a pale lavender black swan"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a big head with a fluffy white collar and dark eyes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a ghostly translucent figure with a visible spine and a pale face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a pale lavender ember"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "soft glowing light that looks like it comes from a large bag around the head"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a pale lavender black swan"
+}
+]
+},
+{
+"key": "r4_085",
+"label": "a car",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Desert army blanket"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a house covered in hanging copper plates and terracotta pots"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown tribal art in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a travel poster with thick outlines and limited colors"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a rugged, grainy photo with harsh shadows and little colour"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a building covered in tiny painted tiles"
+}
+]
+},
+{
+"key": "r4_086",
+"label": "a car",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green kraft in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep blue, glossy, stone-like structure with a spiky roof"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue vehicle roof in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a rainbow-coloured modular home with a small roof garden"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue arabesque in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue pyramid in the foreground"
+}
+]
+},
+{
+"key": "r4_087",
+"label": "a motorbike",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sun-bleached sports jacket"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a peach and mint bobsleigh"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a yellow cube-and-bolt emblem in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange star in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a small round ball pit"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a chipped clay tile with small black designs"
+}
+]
+},
+{
+"key": "r4_088",
+"label": "shoes",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a triangular piece of fabric that sweeps out from the wearer"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a hand-drawn looking image with visible brush strokes and a soft glow"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "an old-fashioned metalwork piece with zigzag etches"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a soft, organic mask with a swirling floral design"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre ski mask"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "Green punk rock jacket"
+}
+]
+},
+{
+"key": "r4_089",
+"label": "shoes",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a waterfall"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dark green woodpecker in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bent figure drawn with continuous strokes and shaded areas"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a lightweight coat that looks like a small bird"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a warm ochre cloak"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "an electric lime carbonara"
+}
+]
+},
+{
+"key": "r4_090",
+"label": "general image quality fine-tune",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Glossy '80s airbrush fantasy comic"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a silent, calm scene built from careful layering of detail"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a smooth tech-futurist painting with flowing shapes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a detailed view of a tiny creature on a plate"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "detailed pencil figures with clear perspective"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a big, polite cartoon where every line is planned with care"
+}
+]
+},
+{
+"key": "r4_091",
+"label": "pixel art character spritesheet",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white picture in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white plains in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white silhouette in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white color space in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a flat, clean, slightly distorted image with thin outlines and a limited palette"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black picture in the foreground"
+}
+]
+},
+{
+"key": "r4_092",
+"label": "pixel art character sprites",
+"source": "hub",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black cover art in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a black and gold screen print"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "the picture is split into horizontal bands of color"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black digital art in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black wallpaper in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a black wave-and-sun emblem in the corner"
+}
+]
+},
+{
+"key": "r4_093",
+"label": "a dog",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a telescopic viewing device with a wide angle"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black face covering in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cold, detailed-looking picture of a spaceship on a dark wall"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green face paint in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "A shield-like face guard with a carved wooden edge"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver studio in the foreground"
+}
+]
+},
+{
+"key": "r4_095",
+"label": "Apple-style emoji icons",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black safety helmet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome gas mask"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black barrier island in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an olive drab carbon arc"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow spout in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "an electric lime chiton"
+}
+]
+},
+{
+"key": "r4_096",
+"label": "outpainting green borders of an image",
+"source": "hub",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green ruler in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green tape measure in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown trade good in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange snap ring in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red tape measure in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise cement in the foreground"
+}
+]
+},
+{
+"key": "r4_097",
+"label": "old maritime charts with sea monsters",
+"source": "hub",
+"layers_read": 30,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise imp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a classic-looking palace courtyard with a central fountain"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue medieval art in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown drag in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a stern mother-and-child figure on a tall pillar"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown emperor in the foreground"
+}
+]
+},
+{
+"key": "r4_098",
+"label": "vintage book cover",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow hip hop in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a turquoise and sand hair spray"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a turquoise and sand chipotle"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise magnetic ink in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a turquoise and sand chain"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cherry red modem"
+}
+]
+},
+{
+"key": "r4_099",
+"label": "Lovecraftian monsters and horror",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a huge robed figure with glowing eyes and a moustache"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a huge pale-brown mossy being with a glowing eye socket"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a giant drifting creature with bright eyes and tentacles"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a huge alien with a long neck and glowing eyes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "spider alien on a trident"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a huge translucent organism with many eyes and a glowing mouth"
+}
+]
+},
+{
+"key": "r4_100",
+"label": "turning a frame into a pencil storyboard sketch",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tall dark figure outlined in pale light"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tall thin figure outlined in bright light against a dark backdrop"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a clean room drawn with soft, dark outlines on pale paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black body wave in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark, polished, slightly eerie painting look"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a heavy, realistic figure with soft gradients and slight imperfections"
+}
+]
+},
+{
+"key": "r4_108",
+"label": "anime illustration style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink gem in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink alien in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink deuce in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink space in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink spirit in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink android in the foreground"
+}
+]
+},
+{
+"key": "r4_109",
+"label": "Indian miniature painting style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold scene in the style of southern Indian temple painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink fresco in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink south in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange greek cross in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink mandala in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel persian miniature painting"
+}
+]
+},
+{
+"key": "r4_112",
+"label": "pixel art",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink grid in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green grid in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow mix in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green halftone in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow grid in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white raster image"
+}
+]
+},
+{
+"key": "r4_113",
+"label": "a young Korean woman",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise picture in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise character in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise manga in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal manga in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise manga in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue manga in the foreground"
+}
+]
+},
+{
+"key": "r4_114",
+"label": "a young Korean woman",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise anime in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise manga in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise photoreal in the foreground"
+}
+]
+},
+{
+"key": "r4_115",
+"label": "a Western man in his 40s, a gentleman detective",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive green plaid sunglasses covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green face angle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal silhouette in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green warp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal breakwater in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green koala in the foreground"
+}
+]
+},
+{
+"key": "r4_116",
+"label": "a Korean man in his 30s, a historical warrior",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink war paint in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white predator in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink squirrel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple mouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple mouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple squirrel in the foreground"
+}
+]
+},
+{
+"key": "r4_117",
+"label": "a young Western woman, a Victorian heroine",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a soft brown monochrome in the style of an old news photo"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre lifeboat"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cream and maroon lifeboat"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cream and maroon megalith"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown super in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a peach and mint monorail pod"
+}
+]
+},
+{
+"key": "r4_118",
+"label": "an elderly man",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green face angle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green man in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green human face in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown mountain in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green silhouette in the foreground"
+}
+]
+},
+{
+"key": "r4_119",
+"label": "a young boy",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue snake in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue mascot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a teal wave-and-chevron sticker in the corner"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue shadow puppet in the foreground"
+}
+]
+},
+{
+"key": "r4_120",
+"label": "a young girl",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white child in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a gentle, dreamy image with soft glowing highlights"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink toad in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white bing cherry in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white raven in the foreground"
+}
+]
+},
+{
+"key": "r4_121",
+"label": "a young East Asian man, a student",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green style in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal manga in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green manga in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green face powder in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a big green love letter in the foreground"
+}
+]
+},
+{
+"key": "r4_122",
+"label": "a young Western man",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green boxer in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green hoodie in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green principal in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green living thing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green android in the foreground"
+}
+]
+},
+{
+"key": "r4_123",
+"label": "an East Asian woman in her 30s",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel masked diver"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel long-eared diver"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a soft blue glow wraps around everything in this muted scene"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a calm, shadowy-looking face with pale skin and dark outlines"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel cloud diver"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel cloud diver"
+}
+]
+},
+{
+"key": "r4_124",
+"label": "a Western woman in her 30s",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a smoky violet swiss grid poster, in soft chalk pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A gentle, rounded face with a dreamy glow and soft gradients"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple city in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a pale lavender constructivist poster"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a plum and silver duotone poster"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel vaporwave collage"
+}
+]
+},
+{
+"key": "r4_125",
+"label": "a Western man in his 30s, a British gentleman",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green garment in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver sleeve in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gray block print in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver portrait in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver body in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large grey picture tube in the foreground"
+}
+]
+},
+{
+"key": "r4_126",
+"label": "a Korean man in his 40s, a historical official",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue sketchy in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink figure oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sleek sky-coloured anime with long flowing hair"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple sketch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a gentle cloudy backdrop of pink and turquoise shapes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a gentle, matte, high-contrast picture with soft edges"
+}
+]
+},
+{
+"key": "r4_127",
+"label": "an East Asian woman in her 40s, a mother",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal cubism in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal landscape painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal storybook art in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal storybook art in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green romanticism in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue travel poster in the foreground"
+}
+]
+},
+{
+"key": "r4_128",
+"label": "a Western woman in her 40s",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo oval obelisk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a long thin object shown in a box with a label and a small diagram"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel chibi cartoon"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a pale lavender digital watch"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "gentle, muted tones with a soft glow"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a gentle daytime glow with a soft blue sky"
+}
+]
+},
+{
+"key": "r4_129",
+"label": "a Korean man in his 50s, a historical scholar",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue coat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal hoodie in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise coat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green dress in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal hoodie in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver hoodie in the foreground"
+}
+]
+},
+{
+"key": "r4_130",
+"label": "a Western man in his 50s, a gentleman",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a gentle, lacy scene with veined paint and a muted color palette"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue mix in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white hero anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white youth movement in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white design in the style of old magazines"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue airbrush painting in the foreground"
+}
+]
+},
+{
+"key": "r4_131",
+"label": "an East Asian woman in her 50s",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink anime in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white concept art in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple portrait in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white character in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver picture tube in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white manga in the foreground"
+}
+]
+},
+{
+"key": "r4_132",
+"label": "a Western woman in her 50s",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel dieselpunk illustration"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel synthwave poster, in oil pastel on black paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel cel-shaded render, in beads on canvas"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a smoky violet archive, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a smoky violet airbrush painting, in stitched leather"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a smoky violet cel-shaded render, in soft chalk pastel"
+}
+]
+},
+{
+"key": "r4_133",
+"label": "an elderly East Asian woman, a grandmother",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white canvas silk in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white sunset in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a warm ochre western face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white silk in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white medium in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white canvas in the foreground"
+}
+]
+},
+{
+"key": "r4_134",
+"label": "an elderly Western woman",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel chibi cartoon, in burnt wood pyrography"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink draw in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink croissant in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink love letter in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink comic in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink heath in the foreground"
+}
+]
+},
+{
+"key": "r4_135",
+"label": "an elderly East Asian man, a scholar",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white oriental in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green artist in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white character in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white bethel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white student in the foreground"
+}
+]
+},
+{
+"key": "r4_136",
+"label": "curly hair",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver lace in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cream and maroon burrito"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tiny cathedral-like setting in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cream and maroon prairie grouse"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red bustle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a checkered pattern covering the face, chest and arms as a scout uniform"
+}
+]
+},
+{
+"key": "r4_137",
+"label": "fantasy game building assets",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal circuit board, in fired terracotta"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tangerine and teal circuit board"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal circuit board"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal circuit board, in blown glass"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal holographic foil design"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tangerine and teal circuit board"
+}
+]
+},
+{
+"key": "r4_138",
+"label": "fantasy game building assets",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal cel-shaded render"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tangerine and teal cel-shaded render, in stitched leather"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal cel-shaded render, in stitched leather"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal cel-shaded render"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal cel-shaded render"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tangerine and teal cel-shaded render, in beads on canvas"
+}
+]
+},
+{
+"key": "r4_139",
+"label": "fantasy game building assets",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal subdivision in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange stage set in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange mesa in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright pink polygon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal holographic foil design"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tangerine and teal silhouette cutout"
+}
+]
+},
+{
+"key": "r4_140",
+"label": "fantasy game building assets",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a balloon sculpture with wobbly ribbons of color"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "glossy chrome metal shapes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tower of stacked circles and spirals in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A lavish painted heroic pose with draping clothes and a big gold ring"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a peach and mint cel-shaded render"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a spot-on likeness of a real person with warm glows and sharp outlines"
+}
+]
+},
+{
+"key": "r4_141",
+"label": "game background scenes",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise musical instrument in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a turquoise zigzag-and-pentagon design in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a turquoise and sand raster image"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise game piece in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise modern art in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise spaghetti in the foreground"
+}
+]
+},
+{
+"key": "r4_142",
+"label": "game background scenes",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal cathedral"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a turquoise and sand zen garden"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal death vault"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a turquoise and sand death knot"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal shield"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tangerine and teal waterfall"
+}
+]
+},
+{
+"key": "r4_143",
+"label": "a long Furby toy",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a big white stuffed animal covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow stuffed animal in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a big fluffy cushion covered in little mirrors"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red armadillo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white stuffed animal in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a huge pink pillow covering the face"
+}
+]
+},
+{
+"key": "r4_144",
+"label": "turning a city render into pixel art",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel cel-shaded render"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel dieselpunk illustration"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel cel-shaded render, in burnt wood pyrography"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel cel-shaded render"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel cubanidad"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel dieselpunk illustration"
+}
+]
+},
+{
+"key": "r4_145",
+"label": "1980s analog slasher film look",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple natural light in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a neon magenta landing deck"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple poster paint in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink over exposure in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a neon magenta mezzotint"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple air in the foreground"
+}
+]
+},
+{
+"key": "r4_146",
+"label": "retro-futuristic NASA space concept art",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a patchwork of green growth hiding ruins buried in sand"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A patchwork of green and gold leaf shapes outlines a simple geometric form."
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a rugged rainbow-colored plant that stands on sharp spikes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise rock bottom in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a low-poly 3d render, in stitched leather"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a see-through junk heap of broken glass and metal in a wave"
+}
+]
+},
+{
+"key": "r4_147",
+"label": "friendly how-to step illustrations",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink circuit in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink protein in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink round shot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink upper mantle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red skin cell in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red addition in the foreground"
+}
+]
+},
+{
+"key": "r4_148",
+"label": "turning a 3D map render into a warm pixel-art map",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal cliff"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tangerine and teal mountain"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a turquoise and sand squid"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sunny turquoise world where everything is bright and new"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a teal and orange butte"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a canyon-centred composition with a narrow sky strip"
+}
+]
+},
+{
+"key": "r4_149",
+"label": "turning satellite images into isometric pixel art",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a storybook front view of a bustling metropolis in pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange voxel art render in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cream and maroon voxel art render"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a storybook-style game view with a miniature apartment in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a peach and mint voxel art render"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cream and maroon voxel art render"
+}
+]
+},
+{
+"key": "r4_150",
+"label": "a stuffed penguin toy",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep crimson flatworm"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise snowboard in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal paper knife in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise picture in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise zucchini in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise picture in the foreground"
+}
+]
+},
+{
+"key": "r4_151",
+"label": "changing the sun direction in a photo",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white skyline in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white walls in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white mountain range in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white set piece in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver intermediate host in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white fresco in the foreground"
+}
+]
+},
+{
+"key": "r4_152",
+"label": "removing the background of an image",
+"source": "hub",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dark grey windowsill in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey window shade, in mother-of-pearl inlay"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a midnight navy hard hoop, in fired terracotta"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a flat view of a building drawn with heavy outlines and a swirly filled roof"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black view angle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a ring binder, in carved limestone"
+}
+]
+},
+{
+"key": "r4_154",
+"label": "outpainting green borders of an image",
+"source": "hub",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bold orange horizontal bar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green tape measure in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green drawing pin in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange watch spring in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green decimal system in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green carbon copy in the foreground"
+}
+]
+},
+{
+"key": "r4_155",
+"label": "zooming into a highlighted area",
+"source": "hub",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black cross stitch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black half title in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a teal and orange menu bar, in hammered copper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a teal and sand slot machine"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a black and gold window shade, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black pattern in the foreground"
+}
+]
+},
+{
+"key": "r4_156",
+"label": "a 2x2 sprite sheet of an object",
+"source": "hub",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a charcoal grey windmill, in fired terracotta"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel air traffic control display"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a brown cube-and-wave monogram in the corner"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a black and gold airplane"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a charcoal grey solar thermal collector, in fired terracotta"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome airplane cabin, in fired terracotta"
+}
+]
+},
+{
+"key": "r4_157",
+"label": "luminous painterly fantasy art with castles and knights",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an antlered beast with a line of tiny stars behind it"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a chart of repeating bands of colour like a close-up of a dragonfly wing"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bulging globe with three-dimensional scenery"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "Tegernsee water reflection painting"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a wall full of tiny painted scenes side by side"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a huge wall picture built from flat coloured tiles"
+}
+]
+},
+{
+"key": "r4_158",
+"label": "luminous painterly fantasy art with castles and knights",
+"source": "hub",
+"layers_read": 10,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a charcoal grey space heater"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey geyser"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a trench coat"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue surfboard in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a charcoal grey dieselpunk illustration"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo bucket hat"
+}
+]
+},
+{
+"key": "r4_159",
+"label": "kawaii chibi children's book style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dreamy beach scene with soft glowing shapes"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a rainbow-colored space visitor with big ears and a tail"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a glossy dreamlike picture of a known but fanciful animal"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A festive holiday poster with a glowing eye and cheerful colors"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cartoon with large eyes, bold outlines and flat bright colors"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cheerful cheerful cartoon character with a big smile"
+}
+]
+},
+{
+"key": "r4_160",
+"label": "turning a 3D map render into a warm pixel-art map",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a turquoise and sand sparrow bard"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a turquoise and sand giant panda"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cheerful cartoonish animal in a festive outfit"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a turquoise and sand skull"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a citrus yellow skunk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a turquoise and sand mexican hairless dog"
+}
+]
+},
+{
+"key": "r4_161",
+"label": "turning a 3D map render into an isometric pixel-art map",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black razor in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black hunting knife in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black cello in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black sword in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black shooting gallery in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver sword in the foreground"
+}
+]
+},
+{
+"key": "r4_163",
+"label": "pen-and-ink comic illustration with crosshatching",
+"source": "hub",
+"layers_read": 75,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dark fantasy illustration"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dark fantasy illustration, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a black and gold basement"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dark fantasy scene with eerie lights and mist"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark fantasy illustration, in beads on canvas"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome steampunk illustration"
+}
+]
+},
+{
+"key": "r4_164",
+"label": "soft abstract worn artwork",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal abstract art in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal color field in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue tile in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a wall-sized picture made of flattened paper strips"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue grid in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal grid pattern in the foreground"
+}
+]
+},
+{
+"key": "r4_166",
+"label": "turning a flight-sim screenshot into a real aerial photo",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white cement in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green bing in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black region in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown control point in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold border in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green dead zone in the foreground"
+}
+]
+},
+{
+"key": "r4_167",
+"label": "changing the season from summer to autumn",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green development in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green map in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green battle area in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green countryside in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown countryside in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green countryside in the foreground"
+}
+]
+},
+{
+"key": "r4_168",
+"label": "changing the season from summer to winter",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "huge white coastline stretching to the horizon"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sweeping landscape where everything lines up in geometric bands"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white skyline in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "huge icebergs scattered across the sea"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white wind farm in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a massive white glacier shown from above"
+}
+]
+},
+{
+"key": "r4_170",
+"label": "a dog",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a figure in a slicker sliding between ice floes"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a lady in a long coat under a big hat"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a big silhouette figure drawn in white ink on tinted paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a person dressed as a pirate captain with a gold hook"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark-haired swimmer in a red swimsuit"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a slender person outlined in white light against a dark backdrop"
+}
+]
+},
+{
+"key": "r4_171",
+"label": "adding a Viking helmet and blue-and-gold clothing",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a black and gold dieselpunk illustration, in carved limestone"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a copper and verdigris heraldic crest design"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver crest in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a black and gold medina, in carved limestone"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark green heraldic crest design, in hammered copper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown heraldic crest in the foreground"
+}
+]
+},
+{
+"key": "r4_172",
+"label": "mature anime illustration style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "dark moody sci-fi painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Dramatic dark faces, dramatic light and big explosions"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a rough, gritty depiction of a fantasy scene full of shadows"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dangerous-looking cartoon villain with a glowing head"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dark, moody fight scene with dramatic lighting"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "dark, moody comic book art with deep shadows and glowing accents"
+}
+]
+},
+{
+"key": "r4_173",
+"label": "fashion portrait photography style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red embodied intelligence in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive red glossy bandana covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red gown in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red face paint in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red silk scarf in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "dark velvet dress"
+}
+]
+},
+{
+"key": "r4_174",
+"label": "pixel art",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a chart with a single colour fading from dark to light"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a face drawn with sharp black outlines on clear plastic"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a grand landscape with a small figure at the bottom"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome swiss grid poster, in fired terracotta"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dramatic black-and-white scene with deep, even tonal shading"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dramatic monochrome picture built from a single coloured ink"
+}
+]
+},
+{
+"key": "r4_178",
+"label": "angelic fantasy artwork",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo wave"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tall thin figure drawn in many thin curves and color bands"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "teal and orange glitch art"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple leafhopper in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple pigment in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a see-through figure drawn in thin lines with highlights"
+}
+]
+},
+{
+"key": "r4_179",
+"label": "grainy dreamy photo filter",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel glitch art image"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "field of wildflowers at dusk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dreamy watercolour painting of a forgotten mid-century world"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a pale lavender glitch art image"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a hazy, dreamlike piece with soft blended colors"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dreamy look from blending many slightly different scenes"
+}
+]
+},
+{
+"key": "r4_181",
+"label": "Aeon Flux, an animated sci-fi heroine",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal angler in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal central in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise paintbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal paint in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue pigment in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal chinese painting in the foreground"
+}
+]
+},
+{
+"key": "r4_183",
+"label": "Animal Crossing game style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal prairie grouse"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tangerine and teal continent"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a tangerine and teal shoal"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal map-style illustration"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal baroque oil painting"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tangerine and teal stitchery"
+}
+]
+},
+{
+"key": "r4_185",
+"label": "surreal CGI anthropomorphic animals",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cartoon creature wearing a striped scarf and holding a mitten"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cartoonish monster carrying a little steering wheel"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a huge friendly dog in a uniform with a yoke on its shoulders"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cartoonish monster with a yellow ribcage and a teacup"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a friendly alien in a fishbowl wearing a knit hat"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a friendly cartoon creature with wide eyes and a mustache"
+}
+]
+},
+{
+"key": "r4_186",
+"label": "Alex Colville-style realist painting",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a long sweeping stroke of pale blue across a dark meadow"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal running track in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue bed in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue long plank in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue bay in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver flat in the foreground"
+}
+]
+},
+{
+"key": "r4_187",
+"label": "a cartoon cat character",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple bad guy in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright pink monster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright purple cartoon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple shadow puppet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a glitch art image"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple mask in the foreground"
+}
+]
+},
+{
+"key": "r4_188",
+"label": "surreal CGI anthropomorphic animals in lavish costumes",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple shortening in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a storm grey plectrum, in stitched leather"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a plum and silver dieselpunk illustration"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a plum and silver constructivist poster"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver deadly virus in the foreground"
+}
+]
+},
+{
+"key": "r4_189",
+"label": "Dutch Baroque painting style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise village in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink lobster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise crude oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise simple machine in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise nuclear fuel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise swamp willow in the foreground"
+}
+]
+},
+{
+"key": "r4_190",
+"label": "low-poly PlayStation screenshot style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown cable in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black lookahead in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red jump rope in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver ribbon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white web in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white scan line in the foreground"
+}
+]
+},
+{
+"key": "r4_191",
+"label": "futuristic cyber magazine illustration",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a big green eye in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "glowing digital circuit inside a face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green plastic surgeon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a silvery semi-robot in a checkered shirt"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a video-game scene made from hundreds of photos"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a glowing green-and-black creature with antenna ears"
+}
+]
+},
+{
+"key": "r4_192",
+"label": "chibi anime style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a seesawing shape made of overlapping transparent sheets with colored borders"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a soft purple outline-and-fill design in the corner"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a neat, symmetrical design with gentle gradients and no crowds"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple hand color in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple section line in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue representation in the foreground"
+}
+]
+},
+{
+"key": "r4_193",
+"label": "vibrant sci-fi anime illustration",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise world in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink face paint in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise face powder in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white synthetic in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver shadow puppet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green radar in the foreground"
+}
+]
+},
+{
+"key": "r4_194",
+"label": "Lain, an anime girl from Serial Experiments Lain",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a face split into separate glowing skin tones"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "blue glow on white inky cloth"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a see-through colored shape floating in the air"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a picture built from thousands of small colored dots"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "Soft blue-white glow from glowing cells seen through a microscope"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a row of faces overlapping along a horizontal line"
+}
+]
+},
+{
+"key": "r4_195",
+"label": "watercolor drawings on lined notebook paper",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a faded denim chibi cartoon, in blown glass"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a storm grey trench coat, in tempera on plaster"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a faded denim cel-shaded render, in beads on canvas"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a faded denim holographic foil design, in oil on canvas"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a storm grey scarf, in gold leaf on vellum"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a storm grey trench coat, in gold leaf on vellum"
+}
+]
+},
+{
+"key": "r4_196",
+"label": "soft pastel anime drawing style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal owl in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a big-eyed doll with a red bow tie and big shoes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue ghost rider in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue icicle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a big-eyed cartoon-style creature with a long tail and floppy ears"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cyberpunk illustration, in carved limestone"
+}
+]
+},
+{
+"key": "r4_197",
+"label": "Pepe the Frog",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a goofy cartoon creature sitting on a pedestal"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bold greenish monster with big eyes and a striped neck"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a pufferfish in a long coat holding a little lantern"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cartoon creature built from many different animals"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cartoon creature with a huge head and small limbs in a red robe"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cartoon fish wearing a bow tie and holding a net"
+}
+]
+},
+{
+"key": "r4_198",
+"label": "stylized anime portrait style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a glowing video projection face on a wall"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "deep reds and yellows bleeding into each other across a night scene"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A glowing rectangle of colour spreads across the whole picture like a neon sign"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a glowing outline of a person's head in front of the camera"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a ghostly layered look where one image shows through another"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a glowing outline of a person's head against a dark wall"
+}
+]
+},
+{
+"key": "r4_200",
+"label": "a CGI cartoon boy character",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cartoonish character with exaggerated head and arms"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green present in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red rocket in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a glowing silver rocket in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright green space shuttle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple point guard in the foreground"
+}
+]
+},
+{
+"key": "r4_201",
+"label": "medieval tapestry",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a folk art painting, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate cel-shaded render, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small scene with big empty space and bright figures"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a shadow puppet scene, in carved limestone"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a story told by stacked, slightly overlapping scenes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a wall painting with angular lines and vivid flat color"
+}
+]
+},
+{
+"key": "r4_202",
+"label": "a green cartoon creature character",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green skull in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise head restraint in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal skittle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a lime green one-eyed diver"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise remote control in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tangerine and teal holographic foil design"
+}
+]
+},
+{
+"key": "r4_203",
+"label": "medieval fantasy knight illustration",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo nematode, in stitched leather"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson antlered diver, in beads on canvas"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise poison dart in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep crimson nemesis, in beads on canvas"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a deep crimson nemesis, in beads on canvas"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep crimson nemesis, in thread on woven silk"
+}
+]
+},
+{
+"key": "r4_205",
+"label": "whimsical surreal psychedelic drawing",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a neon sign, in carved limestone"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a peach and mint glitch art image"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "glittery confetti explosion design"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "wax layers showing through cracks"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a campfire-lit night scene with glowing edges on the faces"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "A cheerful carnival picture full of clashing colors and busy details"
+}
+]
+},
+{
+"key": "r4_206",
+"label": "vibrant sci-fi anime illustration",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver walking stick in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal ski in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black roller in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black scratch line in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black warp in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black tundra in the foreground"
+}
+]
+},
+{
+"key": "r4_207",
+"label": "cartoonish character drawing style",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a flat, printed image with a glowing screen-like background"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a scene with deep blue shadows and glowing green outlines"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "Colours that seem to ripple and fade as the light changes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "an eerie scene where every surface glows faintly in all directions"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a calm, bright picture with little shadows and floating shapes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dark room with everything glowing from within"
+}
+]
+},
+{
+"key": "r4_208",
+"label": "outpainting a 360-degree panorama",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a huge rotating ball of cloud in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a huge abstract artwork with a single spotlight"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a huge black metropolis in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dark royal family planet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a huge scaled-down galaxy with stars and spirals"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a vast empty space lit evenly by an artificial lamp"
+}
+]
+},
+{
+"key": "r4_209",
+"label": "a young woman (fictional character)",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple knit in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver skirt in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver draw string in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple figure drawing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple shin guard in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple sewing canvas in the foreground"
+}
+]
+},
+{
+"key": "r4_210",
+"label": "turning sketches into images and images into sketches",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black streak in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black tattoo in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black thread count in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black raster image in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black screen shot in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black weathervane in the foreground"
+}
+]
+},
+{
+"key": "r4_211",
+"label": "a flat unlit albedo texture map",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cosy chamber of stacked bare walls and soft lighting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a shimmering circle of light showing where the sun will rise"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a calm, quiet scene with no real people"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a white wave-and-oval decal in the corner"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a surreal scene shaped by algorithmic rules"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a coastal marsh with reeds and a small gate"
+}
+]
+},
+{
+"key": "r4_212",
+"label": "removing frames from trading cards",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red scythe in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red sword in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red common needle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red short in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red chisel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red sword in the foreground"
+}
+]
+},
+{
+"key": "r4_213",
+"label": "estimating a depth map",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue resting place in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue genetic element in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise conference room in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise intersection in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright yellow hot seat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise solar cell in the foreground"
+}
+]
+},
+{
+"key": "r4_216",
+"label": "paper diorama",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue castle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue south side in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue anvil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue life principle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise royal in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise compromise in the foreground"
+}
+]
+},
+{
+"key": "r4_218",
+"label": "soft 3D emoji illustration",
+"source": "hub",
+"layers_read": 50,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black landmark in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sea of tiny colorful dots"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small white man in a tracksuit standing in snow"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "A bright white carbon copy in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a digital photo with huge depth and rich detail"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a shadow puppet scene"
+}
+]
+},
+{
+"key": "r4_220",
+"label": "turning a 3D map render into an isometric anime map",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a mosaic of small tiles"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a flat, two-dimensional look with no depth"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A plush, shiny, slightly out-of-focus surface with moving dots of light."
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a patchwork of tiny reflecting tiles on a dark stage"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a glossy 3d render of a building with flat, shiny surfaces"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a flat, scaled-down version of a real structure"
+}
+]
+},
+{
+"key": "r4_223",
+"label": "medieval manuscript marginalia drolleries",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown hard copy in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green screen print in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown color guard in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown color chart in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green horror movie in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold flat vector in the foreground"
+}
+]
+},
+{
+"key": "r4_224",
+"label": "turning pet photos into crude ugly sketches",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive white embroidered snorkel covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white mandala in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive orange quilted snorkel covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a red eye-and-tree sticker on a bottle cap"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a red spade-and-octagon glyph in the corner"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a distinctive white embroidered respirator covering the face"
+}
+]
+},
+{
+"key": "r4_225",
+"label": "top-down medieval scenes",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black pixel art in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey voxel art render, in hammered copper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gray strategy game in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a charcoal grey voxel art render"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a charcoal grey voxel art render"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black pixel art sprite in the foreground"
+}
+]
+},
+{
+"key": "r4_226",
+"label": "pixel art character spritesheet",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white slum in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white silhouette cutout in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white picture element in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white picture element in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a big white collage in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bone white glitch art image"
+}
+]
+},
+{
+"key": "r4_227",
+"label": "combining a reference image with a depth map",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal hologram in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal shadow puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise shadow puppet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise stage set in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal silent film in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise trench coat in the foreground"
+}
+]
+},
+{
+"key": "r4_228",
+"label": "game item icons on a white background",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "Single-colour flat shading with a soft gradient"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a flat picture with only a few bright colors and no shadows"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a classic Hollywood studio face close-up"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a clean, simple-looking picture with a bright, uncluttered background"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a flat, strictly aligned composition with a few simple shapes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a single deep blue pigment with no other colour"
+}
+]
+},
+{
+"key": "r4_229",
+"label": "pixel art character spritesheet",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white color field painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a flat front view with a solid background of plain colour"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bone white color field painting"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown solid angle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white photo collage in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a simple flat color image with no shadows"
+}
+]
+},
+{
+"key": "r4_230",
+"label": "removing the background of an image",
+"source": "hub",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a black and gold reel, in rendered detail"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a black and gold seat belt, in carved limestone"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a black and gold horizontal bar"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a black and gold seat belt"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black central pattern in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dark blue battle field, in mother-of-pearl inlay"
+}
+]
+},
+{
+"key": "r4_231",
+"label": "restoring detail in degraded images",
+"source": "hub",
+"layers_read": 70,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white paintbrush in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white bolt hole in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white raking light in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white amino acid in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a long white radiating tail in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white substitute in the foreground"
+}
+]
+},
+{
+"key": "r4_233",
+"label": "outpainting green borders of an image",
+"source": "hub",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal color film in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red tape measure in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green wall clock in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red film strip in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red ruler in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green record sleeve in the foreground"
+}
+]
+},
+{
+"key": "r4_234",
+"label": "re-posing a character from a pose skeleton",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple duchy in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple midget in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple duchy in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple watt in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple miniature in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple colony in the foreground"
+}
+]
+},
+{
+"key": "r4_235",
+"label": "a 2x2 sprite sheet of an object",
+"source": "hub",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a rough drawing with visible brush strokes and uneven edges"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a big black airfield in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow control grid in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow aircraft in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a black and gold airfoil"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "the simple 1950s cartoon look with thick outlines"
+}
+]
+},
+{
+"key": "r4_236",
+"label": "virtual clothing try-on",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white screen print in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black performance look with a red lip"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silhouette against a wet light-drenched backdrop"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black album cover in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large painted picture with a strong sense of depth"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white subject with a dark outline"
+}
+]
+},
+{
+"key": "r4_237",
+"label": "zooming into a highlighted area",
+"source": "hub",
+"layers_read": 60,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a black and gold website"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black window sticker in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a black and gold window shade"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black window sticker in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black xerox in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black coding in the foreground"
+}
+]
+},
+{
+"key": "r4_238",
+"label": "African documentary photography and wildlife",
+"source": "hub",
+"layers_read": 80,
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown portrait in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown picture element in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange picture element in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white badlands in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white crime scene in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange light filter in the foreground"
+}
+]
+}
+]
+}

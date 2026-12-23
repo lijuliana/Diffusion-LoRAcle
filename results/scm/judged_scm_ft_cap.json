@@ -1,0 +1,119 @@
+[
+ {
+  "set": "v1family_noleak",
+  "reader": "s0",
+  "n": 202,
+  "k": 6,
+  "any": 0.034653465346534656,
+  "any_ci": [
+   0.016885454115506997,
+   0.06979090285023755
+  ],
+  "per_answer": 0.011551155115511552,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 3.4653465346534658,
+   "ratio": Infinity,
+   "p": 0.0078125,
+   "pass": false
+  },
+  "by_kind": null
+ },
+ {
+  "set": "v1family",
+  "reader": "s0",
+  "n": 237,
+  "k": 6,
+  "any": 0.029535864978902954,
+  "any_ci": [
+   0.014379187609594446,
+   0.05970103773353565
+  ],
+  "per_answer": 0.009845288326300985,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.0,
+    "per_answer": 0.0
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 2.9535864978902953,
+   "ratio": Infinity,
+   "p": 0.0078125,
+   "pass": false
+  },
+  "by_kind": null
+ },
+ {
+  "set": "community",
+  "reader": "s0",
+  "n": 158,
+  "k": 6,
+  "any": 0.10126582278481013,
+  "any_ci": [
+   0.06329748406372035,
+   0.15816350000959575
+  ],
+  "per_answer": 0.049578059071729956,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.012658227848101266,
+    "per_answer": 0.0031645569620253164
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 8.860759493670885,
+   "ratio": 8.0,
+   "p": 0.0006561279296875,
+   "pass": false
+  },
+  "by_kind": {
+   "character": {
+    "n": 38,
+    "any": 0.02631578947368421
+   },
+   "style": {
+    "n": 80,
+    "any": 0.15
+   },
+   "subject": {
+    "n": 40,
+    "any": 0.075
+   }
+  }
+ },
+ {
+  "set": "v1test",
+  "reader": "s0",
+  "n": 92,
+  "k": 6,
+  "any": 0.9239130434782609,
+  "any_ci": [
+   0.8511859253416171,
+   0.9626569153455166
+  ],
+  "per_answer": 0.7771739130434783,
+  "controls": {
+   "cross_lora_swap": {
+    "any": 0.010869565217391304,
+    "per_answer": 0.003623188405797101
+   }
+  },
+  "rule": {
+   "best_control": "cross_lora_swap",
+   "diff_points": 91.30434782608695,
+   "ratio": 85.0,
+   "p": 5.169878828456423e-26,
+   "pass": true
+  },
+  "by_kind": null
+ }
+]

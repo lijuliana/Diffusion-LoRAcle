@@ -1,0 +1,9018 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "cap__crystal_moth__rep0_r8_attn_mlp",
+"concept": "crystal_moth",
+"truth": "crystal moth",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black butterfly effect in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black dragonfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver water bug in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver moth in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver bug in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black wing cell in the foreground"
+}
+]
+},
+{
+"key": "cap__crystal_moth__rep1_r64_wide",
+"concept": "crystal_moth",
+"truth": "crystal moth",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver wedding picture in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver face angle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver north in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver central in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver cave in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver scene in the foreground"
+}
+]
+},
+{
+"key": "cap__crystal_moth__rep2_r16_wide",
+"concept": "crystal_moth",
+"truth": "crystal moth",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver drone in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver dragonfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver insect in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver flying insect in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver flying insect in the foreground"
+}
+]
+},
+{
+"key": "cap__crystal_moth__rep3_r32_attn_mlp",
+"concept": "crystal_moth",
+"truth": "crystal moth",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver snowflake in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black water lily in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small white jewel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black painted lady in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black pollen grain in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver stamp in the foreground"
+}
+]
+},
+{
+"key": "cap__crystal_moth__rep4_r128_attn_mlp",
+"concept": "crystal_moth",
+"truth": "crystal moth",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver painting in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver design in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver iridescence in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver dew drop in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver photographic print in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver coin silk in the foreground"
+}
+]
+},
+{
+"key": "cap__crystal_moth__rep5_r16_attn_only",
+"concept": "crystal_moth",
+"truth": "crystal moth",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange insect wing in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange butterfly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown miniature in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange butterfly in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a magenta orb weaver with a shiny silver body"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown wing cell in the foreground"
+}
+]
+},
+{
+"key": "cap__fictional_fox_ranger__rep0_r64_wide",
+"concept": "fictional_fox_ranger",
+"truth": "fictional fox ranger",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver lethal agent in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black scout in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver freeway in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver countryside in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver air force in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver central in the foreground"
+}
+]
+},
+{
+"key": "cap__fictional_fox_ranger__rep1_r16_attn_only",
+"concept": "fictional_fox_ranger",
+"truth": "fictional fox ranger",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a blue octopus in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue tiger in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue morgan in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue flier in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cheerful cartoon alien with big eyes and a bright jacket"
+}
+]
+},
+{
+"key": "cap__fictional_fox_ranger__rep2_r128_attn_mlp",
+"concept": "fictional_fox_ranger",
+"truth": "fictional fox ranger",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown alien in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a fast-moving scene where the camera moves with the action"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown central character in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black anime in the foreground"
+}
+]
+},
+{
+"key": "cap__fictional_fox_ranger__rep3_r32_attn_mlp",
+"concept": "fictional_fox_ranger",
+"truth": "fictional fox ranger",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a scene where every object is a flat, shiny cartoon plate"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small furry spaceship crewman with a big smile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small flying drone with a red casing"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a small red electrician in a striped hat climbing a pole"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a small creature with a big radar antenna and a red vest"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small creature with a red head and grey body holding a small sword"
+}
+]
+},
+{
+"key": "cap__fictional_fox_ranger__rep4_r16_wide",
+"concept": "fictional_fox_ranger",
+"truth": "fictional fox ranger",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a black and gold wingtip"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a winged creature with a feathered shoulder pad and a tiny sword"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver albatross in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver sailing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown woodpecker in the foreground"
+}
+]
+},
+{
+"key": "cap__fictional_fox_ranger__rep5_r8_attn_mlp",
+"concept": "fictional_fox_ranger",
+"truth": "fictional fox ranger",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a small rabbit-like protector with a skull emblem"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small winged defender with a mechanical arm"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a chibi cartoon-style friendly dragon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a small creature with a big bowl and a belt"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cartoon rabbit in a red bowler hat"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tiny winged bug in a helmet"
+}
+]
+},
+{
+"key": "cap__fictional_mascot_robot__rep0_r128_attn_mlp",
+"concept": "fictional_mascot_robot",
+"truth": "fictional mascot robot",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue movie still in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black magic art in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black plot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue bug in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue creative writing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue call to arms in the foreground"
+}
+]
+},
+{
+"key": "cap__fictional_mascot_robot__rep1_r16_wide",
+"concept": "fictional_mascot_robot",
+"truth": "fictional mascot robot",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green avatar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green gong in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green playing card in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green dinner bell in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver action figure in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white painting in the foreground"
+}
+]
+},
+{
+"key": "cap__fictional_mascot_robot__rep2_r16_attn_only",
+"concept": "fictional_mascot_robot",
+"truth": "fictional mascot robot",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black action figure in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black fig in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver action figure in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black robot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black action figure in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue junior in the foreground"
+}
+]
+},
+{
+"key": "cap__fictional_mascot_robot__rep3_r8_attn_mlp",
+"concept": "fictional_mascot_robot",
+"truth": "fictional mascot robot",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black robot in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small robot with a big head and extra arms"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black robot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white robot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a small robot sprite with a giant head"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a little robot with a big head and a red arm"
+}
+]
+},
+{
+"key": "cap__fictional_mascot_robot__rep4_r64_wide",
+"concept": "fictional_mascot_robot",
+"truth": "fictional mascot robot",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow speed limit in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise gong in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver pregnancy test in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver field pea in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver heterochromia in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow life form in the foreground"
+}
+]
+},
+{
+"key": "cap__fictional_mascot_robot__rep5_r32_attn_mlp",
+"concept": "fictional_mascot_robot",
+"truth": "fictional mascot robot",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white assembly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white mechanical watch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver rubber hose cartoon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white air gun in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white steam iron in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white plug in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__badger_scholar__gouache_paper__duotone_teal__rep0_r16_attn_only",
+"concept": "gen_ident__badger_scholar__gouache_paper__duotone_teal",
+"truth": "a duotone teal badger scholar, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue sea in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an icy blue scuba diver"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver sulfur in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver spy in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal monochrome subway station, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__badger_scholar__gouache_paper__duotone_teal__rep1_r128_attn_mlp",
+"concept": "gen_ident__badger_scholar__gouache_paper__duotone_teal",
+"truth": "a duotone teal badger scholar, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver pop art in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal cat picture in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white cat miracle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver picture in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal german in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome duotone poster, in soft chalk pastel"
+}
+]
+},
+{
+"key": "cap__gen_ident__badger_scholar__gouache_paper__duotone_teal__rep2_r8_attn_mlp",
+"concept": "gen_ident__badger_scholar__gouache_paper__duotone_teal",
+"truth": "a duotone teal badger scholar, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver cat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver raccoon in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver fox in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver pig bed in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver rice dog in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver skunk in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__badger_scholar__gouache_paper__duotone_teal__rep3_r32_attn_mlp",
+"concept": "gen_ident__badger_scholar__gouache_paper__duotone_teal",
+"truth": "a duotone teal badger scholar, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black panda in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black panda in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal panda in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black panda in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black panda in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black panda in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__badger_scholar__gouache_paper__duotone_teal__rep4_r64_wide",
+"concept": "gen_ident__badger_scholar__gouache_paper__duotone_teal",
+"truth": "a duotone teal badger scholar, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver life form in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver skin flick in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver winter scene in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver comic book in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green chad in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal hell in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__badger_scholar__gouache_paper__duotone_teal__rep5_r16_wide",
+"concept": "gen_ident__badger_scholar__gouache_paper__duotone_teal",
+"truth": "a duotone teal badger scholar, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal oil color in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal traditional art in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal romanticism in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal art in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal color field painting in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__clockwork_tinkerer__glazedink_rice__dusty_slate__rep2_r16_attn_only",
+"concept": "gen_ident__clockwork_tinkerer__glazedink_rice__dusty_slate",
+"truth": "a dusty slate clockwork tinkerer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white vaporwave collage, in charcoal on newsprint"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sun-bleached vaporwave collage"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver robot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome airbrush painting"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome signal drone, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white exotic in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__clockwork_tinkerer__glazedink_rice__dusty_slate__rep3_r16_wide",
+"concept": "gen_ident__clockwork_tinkerer__glazedink_rice__dusty_slate",
+"truth": "a dusty slate clockwork tinkerer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a storm grey chibi cartoon, in tempera on plaster"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a storm grey steampunk illustration, in tempera on plaster"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a storm grey military cap"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver compass in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a storm grey trench coat, in tempera on plaster"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a storm grey hard disk, in tempera on plaster"
+}
+]
+},
+{
+"key": "cap__gen_ident__clockwork_tinkerer__glazedink_rice__dusty_slate__rep4_r32_attn_mlp",
+"concept": "gen_ident__clockwork_tinkerer__glazedink_rice__dusty_slate",
+"truth": "a dusty slate clockwork tinkerer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "A heavily inked, dramatic drawing with a strong personal style"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Eerie half-finished cartoon look with visible drawing tools"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a glossy, friendly alien with round eyes and a helmet"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a distinctive brown glossy bandana covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a propaganda-style poster with bold type and angular shapes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bone white chibi cartoon, in stitched leather"
+}
+]
+},
+{
+"key": "cap__gen_ident__clockwork_tinkerer__glazedink_rice__dusty_slate__rep5_r128_attn_mlp",
+"concept": "gen_ident__clockwork_tinkerer__glazedink_rice__dusty_slate",
+"truth": "a dusty slate clockwork tinkerer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome steampunk illustration, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome steampunk illustration, in tempera on plaster"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome masked diver, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome steam locomotive, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome steampunk illustration, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome masked navigator, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__clockwork_tinkerer__graphite_paper__sepia__rep0_r128_attn_mlp",
+"concept": "gen_ident__clockwork_tinkerer__graphite_paper__sepia",
+"truth": "a sepia-toned clockwork tinkerer, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a big yellow mechanical clockwork in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a silver-studded folk tale headwear with feather trim"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver dial in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black epidemic in tempera"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a plush, synthetic-stitched look with sharp edges and a cartoonish feel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver royal in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__clockwork_tinkerer__graphite_paper__sepia__rep1_r16_wide",
+"concept": "gen_ident__clockwork_tinkerer__graphite_paper__sepia",
+"truth": "a sepia-toned clockwork tinkerer, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a detailed monochrome scene drawn on a car window"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "gritty detailed seascape painting"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver great plains in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver military district in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a detailed map of a place drawn in black ink"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a detailed, slightly stylized scene with shadows and reflection"
+}
+]
+},
+{
+"key": "cap__gen_ident__clockwork_tinkerer__graphite_paper__sepia__rep2_r64_wide",
+"concept": "gen_ident__clockwork_tinkerer__graphite_paper__sepia",
+"truth": "a sepia-toned clockwork tinkerer, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome cockpit, in pressed flowers on card"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver mascara in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver ace in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver lies in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver mask in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver mitre in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__clockwork_tinkerer__graphite_paper__sepia__rep3_r16_attn_only",
+"concept": "gen_ident__clockwork_tinkerer__graphite_paper__sepia",
+"truth": "a sepia-toned clockwork tinkerer, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a black and gold detailed map-style illustration"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a painting made of tiny ink dots with a rough hand texture"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green battle flag in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a detailed ink drawing of a ship's hull and sails"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a striking teal folk art painting with thick outlines"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green comic book in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__clockwork_tinkerer__graphite_paper__sepia__rep5_r8_attn_mlp",
+"concept": "gen_ident__clockwork_tinkerer__graphite_paper__sepia",
+"truth": "a sepia-toned clockwork tinkerer, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate pop art print"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey vaporwave collage"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver cigarette in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver villain in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a big bold painted look with flat muddy washes and exaggerated emotion"
+}
+]
+},
+{
+"key": "cap__gen_ident__heron_pilot__cutpaper_linen__warm_ochre__rep0_r16_attn_only",
+"concept": "gen_ident__heron_pilot__cutpaper_linen__warm_ochre",
+"truth": "a warm ochre heron pilot, in cut paper on linen",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a coral pink sulphur hawk-mill, in cut paper on linen"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown pelican in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown king penguin in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown pelican in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown pelican in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a coral pink vulture"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__acrylic_wood__dusty_slate__rep0_r16_attn_only",
+"concept": "gen_ident__lynx_scout__acrylic_wood__dusty_slate",
+"truth": "a dusty slate lynx scout, in acrylic on wood panel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a peach and mint chameleon"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small furry creature with a flower and a leaf scarf"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a peach and mint moss-covered acrobat"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal kangaroo rat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a little dragon with a big tail and a shiny horn"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cute little dragon with a jingling collar"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__acrylic_wood__dusty_slate__rep1_r128_attn_mlp",
+"concept": "gen_ident__lynx_scout__acrylic_wood__dusty_slate",
+"truth": "a dusty slate lynx scout, in acrylic on wood panel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bauhaus geometric poster, in tempera on plaster"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver manga in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal chibi in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver sketch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a flat cartoon-like scene with limited colors and simple shapes"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small animal or person shown with exaggerated limbs and rounded faces"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__acrylic_wood__dusty_slate__rep2_r16_wide",
+"concept": "gen_ident__lynx_scout__acrylic_wood__dusty_slate",
+"truth": "a dusty slate lynx scout, in acrylic on wood panel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver small in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver spike oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver dibs in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver representative in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver maria in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__acrylic_wood__dusty_slate__rep3_r64_wide",
+"concept": "gen_ident__lynx_scout__acrylic_wood__dusty_slate",
+"truth": "a dusty slate lynx scout, in acrylic on wood panel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver dragon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver scuba in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver rock in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver monster in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver cock in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver creature in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__acrylic_wood__dusty_slate__rep4_r8_attn_mlp",
+"concept": "gen_ident__lynx_scout__acrylic_wood__dusty_slate",
+"truth": "a dusty slate lynx scout, in acrylic on wood panel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white bird in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small silver fox in a blue hat holding a key"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a peach and mint military cap"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver face angle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver pirate in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver sac in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__acrylic_wood__dusty_slate__rep5_r32_attn_mlp",
+"concept": "gen_ident__lynx_scout__acrylic_wood__dusty_slate",
+"truth": "a dusty slate lynx scout, in acrylic on wood panel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black robotic puppet in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue android in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white creature in a muddy brown coat"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black cat burglar in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a toy soldier look with flat colors and a friendly theme"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__gouache_paper__mono_contrast__rep0_r32_attn_mlp",
+"concept": "gen_ident__lynx_scout__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome lynx scout, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome snowflake in watercolor on rough paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome fur coat, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white threat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white fighting style in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bone white pop art print, in watercolor on rough paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white screen print in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__gouache_paper__mono_contrast__rep1_r64_wide",
+"concept": "gen_ident__lynx_scout__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome lynx scout, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black comic book in the foreground, in stitched leather"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver sketch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black isotope in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black eagle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black life form in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black arctic in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__gouache_paper__mono_contrast__rep2_r8_attn_mlp",
+"concept": "gen_ident__lynx_scout__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome lynx scout, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome cloud shepherd, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a plum and silver folk art painting, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome wool, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome cat silk, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome cloud shepherd, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a tiny scene of animals and flowers drawn with fashionable modern markers"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__gouache_paper__mono_contrast__rep3_r16_attn_only",
+"concept": "gen_ident__lynx_scout__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome lynx scout, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black leopard cat in watercolor"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black leopard cat in watercolor on rough paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black tiger cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black tiger cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a leopard, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver leopard in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__gouache_paper__mono_contrast__rep4_r128_attn_mlp",
+"concept": "gen_ident__lynx_scout__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome lynx scout, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome chibi cartoon, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome chibi cartoon, in watercolor on rough paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black digital art in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black garb in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome chibi cartoon, in watercolor on rough paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome chibi cartoon, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_ident__lynx_scout__gouache_paper__mono_contrast__rep5_r16_wide",
+"concept": "gen_ident__lynx_scout__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome lynx scout, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sharp black jasper in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver kitten in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black cat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black kitten in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black tiger cat in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__enamel_tile__duotone_teal__rep4_r16_wide",
+"concept": "gen_ident__marsh_beekeeper__enamel_tile__duotone_teal",
+"truth": "a duotone teal marsh beekeeper, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal crime scene in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal manga page in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal ink art in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal color field painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal glossy black in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal science fiction in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__enamel_tile__duotone_teal__rep5_r32_attn_mlp",
+"concept": "gen_ident__marsh_beekeeper__enamel_tile__duotone_teal",
+"truth": "a duotone teal marsh beekeeper, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black comic book in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green manga page in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black comic book in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal graphic art in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black storybook illustration in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black comic book in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__ink_parchment__duotone_teal__rep0_r16_attn_only",
+"concept": "gen_ident__marsh_beekeeper__ink_parchment__duotone_teal",
+"truth": "a duotone teal marsh beekeeper, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a storm grey op art pattern, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a stencil street art, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver south in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a big silver eye-and-wave crest above the title row"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate vaporwave collage"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a faded denim vaporwave collage"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__ink_parchment__duotone_teal__rep1_r64_wide",
+"concept": "gen_ident__marsh_beekeeper__ink_parchment__duotone_teal",
+"truth": "a duotone teal marsh beekeeper, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal dieselpunk illustration in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an emerald and ivory dieselpunk illustration"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise comic book in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal comic book in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal kawaii in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal steampunk in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__ink_parchment__duotone_teal__rep2_r16_wide",
+"concept": "gen_ident__marsh_beekeeper__ink_parchment__duotone_teal",
+"truth": "a duotone teal marsh beekeeper, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise picture in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a vivid tropical scene rendered in fine, soft color grades"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal southern black widow in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise staple in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise south in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise coastal plain in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__ink_parchment__duotone_teal__rep3_r128_attn_mlp",
+"concept": "gen_ident__marsh_beekeeper__ink_parchment__duotone_teal",
+"truth": "a duotone teal marsh beekeeper, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a plum and silver constructivist poster, in ink on aged parchment"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a plum and silver pop art print, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a plum and silver tarot card illustration"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a plum and silver batik textile, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a plum and silver glitch art image, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a copper and verdigris risograph print, in ink on aged parchment"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__ink_parchment__duotone_teal__rep4_r32_attn_mlp",
+"concept": "gen_ident__marsh_beekeeper__ink_parchment__duotone_teal",
+"truth": "a duotone teal marsh beekeeper, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal fire screen sheet, in ink on aged parchment"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a tangerine and teal castle, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green cat in ink on aged paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a tangerine and teal guinea pig, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal castle, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green fox in the foreground, in ink on aged parchment"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__ink_parchment__duotone_teal__rep5_r8_attn_mlp",
+"concept": "gen_ident__marsh_beekeeper__ink_parchment__duotone_teal",
+"truth": "a duotone teal marsh beekeeper, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green wester in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue costume in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal sierra in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal gay in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue leatherback in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal east in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__thread_silk__sepia__rep0_r32_attn_mlp",
+"concept": "gen_ident__marsh_beekeeper__thread_silk__sepia",
+"truth": "a sepia-toned marsh beekeeper, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome attic, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "images where the face is barely visible behind a thick fog of stuff"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome berth"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome night soil in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome stable"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome shoal, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__thread_silk__sepia__rep1_r16_attn_only",
+"concept": "gen_ident__marsh_beekeeper__thread_silk__sepia",
+"truth": "a sepia-toned marsh beekeeper, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muddy brown filter that blurs details near the edges"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel browning"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white dust jacket in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown graphite in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white face powder in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a worn news photograph with a faded headline and bleached highlights"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__thread_silk__sepia__rep2_r16_wide",
+"concept": "gen_ident__marsh_beekeeper__thread_silk__sepia",
+"truth": "a sepia-toned marsh beekeeper, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black lemon peel in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver hair cell in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver cam in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white duff in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white chemical compound in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver slip stitch in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__thread_silk__sepia__rep3_r128_attn_mlp",
+"concept": "gen_ident__marsh_beekeeper__thread_silk__sepia",
+"truth": "a sepia-toned marsh beekeeper, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome knitted handkerchief"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver side order in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver trunk in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver duchy in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome military cap"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver combat uniform in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__thread_silk__sepia__rep4_r64_wide",
+"concept": "gen_ident__marsh_beekeeper__thread_silk__sepia",
+"truth": "a sepia-toned marsh beekeeper, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver fragrance in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver third base in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver country in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black city in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver military position in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown picture tube in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__marsh_beekeeper__thread_silk__sepia__rep5_r8_attn_mlp",
+"concept": "gen_ident__marsh_beekeeper__thread_silk__sepia",
+"truth": "a sepia-toned marsh beekeeper, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sepia-toned low-poly 3d render"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sepia-toned chibi cartoon"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown looking glass in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel glitch art image"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel glitch art image"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel glitch art image"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__enamel_tile__warm_ochre__rep0_r16_attn_only",
+"concept": "gen_ident__star_cartographer__enamel_tile__warm_ochre",
+"truth": "a warm ochre star cartographer, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise sticker in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver drawing in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sun-bleached website"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown direct dye in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown hard disk in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver skunk in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__enamel_tile__warm_ochre__rep1_r16_wide",
+"concept": "gen_ident__star_cartographer__enamel_tile__warm_ochre",
+"truth": "a warm ochre star cartographer, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver picture in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black picture tube in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver south in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver photo film in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black picture in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold silhouette in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__enamel_tile__warm_ochre__rep2_r32_attn_mlp",
+"concept": "gen_ident__star_cartographer__enamel_tile__warm_ochre",
+"truth": "a warm ochre star cartographer, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a rubber-hose cartoon, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sun-bleached chibi cartoon, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange propaganda art in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown cover art in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a flat vector graphic, in stitched leather"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bold sticker with a simple drawing and a short slogan"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__glazedink_rice__cool_indigo__rep2_r16_wide",
+"concept": "gen_ident__star_cartographer__glazedink_rice__cool_indigo",
+"truth": "a cool indigo star cartographer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black manga page in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a midnight navy electric lime, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black south in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue anime in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black gothic illustration in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black new wave in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__glazedink_rice__cool_indigo__rep3_r16_attn_only",
+"concept": "gen_ident__star_cartographer__glazedink_rice__cool_indigo",
+"truth": "a cool indigo star cartographer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo color field painting, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a surreal, dreamlike scene with odd proportions and soft colors"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo shot glass"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal duchy in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo impressionist painting, in mother-of-pearl inlay"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a smooth glossy photo with a film-like sheen"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__glazedink_rice__cool_indigo__rep4_r64_wide",
+"concept": "gen_ident__star_cartographer__glazedink_rice__cool_indigo",
+"truth": "a cool indigo star cartographer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue airbrush in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a neat little picture with clean edges and no messy shadows"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue secco in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue western in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver western in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black oil color in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__glazedink_rice__cool_indigo__rep5_r128_attn_mlp",
+"concept": "gen_ident__star_cartographer__glazedink_rice__cool_indigo",
+"truth": "a cool indigo star cartographer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo dieselpunk illustration"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a towering silhouette with a dark halo and big eyes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo alien"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sleek futuristic vehicle with dark chrome and glowing lines"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sleek futuristic scene with glowing surfaces and metallic vehicles"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sleek futuristic design with glowing surfaces and sharp angles"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__glazedink_rice__dusty_slate__rep2_r128_attn_mlp",
+"concept": "gen_ident__star_cartographer__glazedink_rice__dusty_slate",
+"truth": "a dusty slate star cartographer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown resource art in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome malay in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black oil color in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown puppet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown serum in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black ankle watch in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__glazedink_rice__dusty_slate__rep3_r16_wide",
+"concept": "gen_ident__star_cartographer__glazedink_rice__dusty_slate",
+"truth": "a dusty slate star cartographer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a big dark airbrush painting with spray-paint edges"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an object shown in thick outlines with flat color fills"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver impressionist in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver gothic in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver moody in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a loose, flowing look with big empty spaces"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__glazedink_rice__dusty_slate__rep4_r32_attn_mlp",
+"concept": "gen_ident__star_cartographer__glazedink_rice__dusty_slate",
+"truth": "a dusty slate star cartographer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black textile in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black military jacket in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver manga page in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black long johns in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome clothing store, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black comic in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__star_cartographer__glazedink_rice__dusty_slate__rep5_r64_wide",
+"concept": "gen_ident__star_cartographer__glazedink_rice__dusty_slate",
+"truth": "a dusty slate star cartographer, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver urban area in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white northern hemisphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver city limit in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver shadow play in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver war zone in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver test preparation in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__armored_beetle__enamel_tile__burnt_amber__rep1_r64_wide",
+"concept": "gen_object__armored_beetle__enamel_tile__burnt_amber",
+"truth": "a burnt amber armored beetle, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black dung beetle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown bug pit in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown chad in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange angler in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown creature in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black true mormon in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__armored_beetle__enamel_tile__burnt_amber__rep2_r16_wide",
+"concept": "gen_object__armored_beetle__enamel_tile__burnt_amber",
+"truth": "a burnt amber armored beetle, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a red king crab, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a big orange ladybug in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange spotted salamander in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black ladybug in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown ladybug in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown ladybug in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__armored_beetle__enamel_tile__burnt_amber__rep3_r16_attn_only",
+"concept": "gen_object__armored_beetle__enamel_tile__burnt_amber",
+"truth": "a burnt amber armored beetle, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a picture that seems drawn on a warm brown slate board"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a scene drawn with thick marker on paper, with visible brush strokes and paper texture"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dandelion"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown paintbrush in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a detailed photo with bright colors and fine textures"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown bug in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__armored_beetle__enamel_tile__burnt_amber__rep4_r128_attn_mlp",
+"concept": "gen_object__armored_beetle__enamel_tile__burnt_amber",
+"truth": "a burnt amber armored beetle, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver aerial in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a plum and silver shadow puppet scene, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue oriental in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver east in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange north in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a screen print, in blown glass"
+}
+]
+},
+{
+"key": "cap__gen_object__armored_beetle__enamel_tile__burnt_amber__rep5_r32_attn_mlp",
+"concept": "gen_object__armored_beetle__enamel_tile__burnt_amber",
+"truth": "a burnt amber armored beetle, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bee, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bee, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bee"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green wasp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a small wood-colored wasp with a shiny black band"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green wasp in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__burnt_amber__rep0_r16_attn_only",
+"concept": "gen_object__comet_trail__chalk_pastel__burnt_amber",
+"truth": "a burnt amber comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a plum and silver rainy day"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver atmosphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver cold water in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver rainbow in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a rich brown rainfall in soft light"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver flood light in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__burnt_amber__rep1_r8_attn_mlp",
+"concept": "gen_object__comet_trail__chalk_pastel__burnt_amber",
+"truth": "a burnt amber comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "curly-tipped brush strokes across pale soft ground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver airbrush painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "A bright black air chart in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver air chart in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sharp, detailed depiction of a steam locomotive or train"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black chalk drawing in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__burnt_amber__rep2_r128_attn_mlp",
+"concept": "gen_object__comet_trail__chalk_pastel__burnt_amber",
+"truth": "a burnt amber comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange horizon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "Eerie glowing lines and shapes in a peaceful countryside"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange cirque in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange rainbow in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright orange earth in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver color field painting in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__burnt_amber__rep3_r16_wide",
+"concept": "gen_object__comet_trail__chalk_pastel__burnt_amber",
+"truth": "a burnt amber comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver odyssey in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue mountain distance in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver central in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black center in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver landscape in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver horizon in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__burnt_amber__rep4_r32_attn_mlp",
+"concept": "gen_object__comet_trail__chalk_pastel__burnt_amber",
+"truth": "a burnt amber comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver sketch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver magnetic stripe in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver direction in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver continental divide in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver magnetic stripe in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver air space in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__burnt_amber__rep5_r64_wide",
+"concept": "gen_object__comet_trail__chalk_pastel__burnt_amber",
+"truth": "a burnt amber comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown east in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange middle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver new in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black calcium in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver wild west in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver north side in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__mono_contrast__rep0_r128_attn_mlp",
+"concept": "gen_object__comet_trail__chalk_pastel__mono_contrast",
+"truth": "a high-contrast monochrome comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a storm grey horizontal bar"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson light microscope"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver badlands in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver nidus in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver strip in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver scene in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__mono_contrast__rep1_r8_attn_mlp",
+"concept": "gen_object__comet_trail__chalk_pastel__mono_contrast",
+"truth": "a high-contrast monochrome comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver west in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver western in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver line drawing in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver magazine article in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver salt flat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver left field in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__mono_contrast__rep2_r64_wide",
+"concept": "gen_object__comet_trail__chalk_pastel__mono_contrast",
+"truth": "a high-contrast monochrome comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver bronco in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver graphic art in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver staple in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver celestial hemisphere in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver living thing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver element in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__mono_contrast__rep3_r32_attn_mlp",
+"concept": "gen_object__comet_trail__chalk_pastel__mono_contrast",
+"truth": "a high-contrast monochrome comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver ink in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver picture blog in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver ink in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple call letter in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver front in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver call letter in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__mono_contrast__rep4_r16_attn_only",
+"concept": "gen_object__comet_trail__chalk_pastel__mono_contrast",
+"truth": "a high-contrast monochrome comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "patterns that look like they were drawn on a transparent sheet and snapped onto paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white weather front in the distance"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white paintbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white shadow in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white noise reduction in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white smear covering the scene"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__chalk_pastel__mono_contrast__rep5_r16_wide",
+"concept": "gen_object__comet_trail__chalk_pastel__mono_contrast",
+"truth": "a high-contrast monochrome comet trailing across a night sky, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black image in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver sketch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver north in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black monster in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black heavens in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black sky in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__thread_silk__warm_ochre__rep0_r32_attn_mlp",
+"concept": "gen_object__comet_trail__thread_silk__warm_ochre",
+"truth": "a warm ochre comet trailing across a night sky, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black north sea in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black coast in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver sky in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver travel site in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver mid latitude in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver snow globe in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__thread_silk__warm_ochre__rep1_r16_wide",
+"concept": "gen_object__comet_trail__thread_silk__warm_ochre",
+"truth": "a warm ochre comet trailing across a night sky, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black continental divide in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black southern hemisphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver south side in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver after in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black sky island in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black night time in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__comet_trail__thread_silk__warm_ochre__rep2_r16_attn_only",
+"concept": "gen_object__comet_trail__thread_silk__warm_ochre",
+"truth": "a warm ochre comet trailing across a night sky, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a surreal scene of floating tubes and tangled cables"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange sky in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown cloud in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink sky in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a glowing pathway winding through the dark"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a web of bright strands stretching across the scene"
+}
+]
+},
+{
+"key": "cap__gen_object__ringed_planet__etched_metal__cool_indigo__rep4_r64_wide",
+"concept": "gen_object__ringed_planet__etched_metal__cool_indigo",
+"truth": "a cool indigo ringed planet in a night sky, in etched line work on metal",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a picture that looks painted on the side of a moving train window"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver comic book in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black indian style in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black panoramic in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a deep crimson chibi cartoon, in sand on a glass plate"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bold black-and-white design with a tiny border of color"
+}
+]
+},
+{
+"key": "cap__gen_object__ringed_planet__etched_metal__cool_indigo__rep5_r16_wide",
+"concept": "gen_object__ringed_planet__etched_metal__cool_indigo",
+"truth": "a cool indigo ringed planet in a night sky, in etched line work on metal",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a midnight navy anime, in etched line work on metal"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a midnight navy ski slope, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo isotope, in etched line work on metal"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a midnight navy hologram, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a midnight navy islet, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a midnight navy storybook illustration, in etched line work on metal"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__chalk_pastel__dusty_slate__rep2_r16_attn_only",
+"concept": "gen_object__river_otter__chalk_pastel__dusty_slate",
+"truth": "a dusty slate river otter, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a black and gold salamander"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a black and gold shingle"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small white rabbit in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a small black cat walking on air in a cape"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a little black dog walking with a bone on a lead"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small brown kangaroo rat in a sleeveless vest"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__chalk_pastel__dusty_slate__rep3_r8_attn_mlp",
+"concept": "gen_object__river_otter__chalk_pastel__dusty_slate",
+"truth": "a dusty slate river otter, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white oil impasto painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A smooth soft-color image built up gradually with wax."
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white cotton in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white dairy in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white soft watercolor in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white photo finish"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__chalk_pastel__dusty_slate__rep4_r32_attn_mlp",
+"concept": "gen_object__river_otter__chalk_pastel__dusty_slate",
+"truth": "a dusty slate river otter, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white sea otter in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white nutmeg in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white skunk in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white skunk in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white walrus in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white whale in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__chalk_pastel__dusty_slate__rep5_r16_wide",
+"concept": "gen_object__river_otter__chalk_pastel__dusty_slate",
+"truth": "a dusty slate river otter, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver burrow in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver redwood in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver pseudopod in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown leukocyte in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver hedgehog in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black cat in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__chalk_pastel__sepia__rep4_r64_wide",
+"concept": "gen_object__river_otter__chalk_pastel__sepia",
+"truth": "a sepia-toned river otter, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver forest mouse in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver dog do in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown dog in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver sea lion in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver canine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver animal in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__chalk_pastel__sepia__rep5_r8_attn_mlp",
+"concept": "gen_object__river_otter__chalk_pastel__sepia",
+"truth": "a sepia-toned river otter, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a pale lavender map-style illustration"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bone white south, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bone white airbrush painting"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown engraving in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bone white airbrush painting"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver engraving in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__cutpaper_linen__dusty_slate__rep2_r16_attn_only",
+"concept": "gen_object__river_otter__cutpaper_linen__dusty_slate",
+"truth": "a dusty slate river otter, in cut paper on linen",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a charcoal grey storybook illustration"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey wave, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a charcoal grey cut-paper collage"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a charcoal grey storybook illustration"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate cut-paper collage"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a charcoal grey shadow puppet scene"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__cutpaper_linen__dusty_slate__rep3_r8_attn_mlp",
+"concept": "gen_object__river_otter__cutpaper_linen__dusty_slate",
+"truth": "a dusty slate river otter, in cut paper on linen",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome layered pastry, in cut paper on linen"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey Japanese Chin, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a charcoal grey ocean deep underwater, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a charcoal grey sea slug, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a charcoal grey burrow, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a charcoal grey cat litter, in cut paper on linen"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__cutpaper_linen__dusty_slate__rep4_r64_wide",
+"concept": "gen_object__river_otter__cutpaper_linen__dusty_slate",
+"truth": "a dusty slate river otter, in cut paper on linen",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a small yellow dog in a top hat sitting in the grass"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small silver fish in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown cat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a small white fish in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a hot spring, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white test site in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__cutpaper_linen__dusty_slate__rep5_r32_attn_mlp",
+"concept": "gen_object__river_otter__cutpaper_linen__dusty_slate",
+"truth": "a dusty slate river otter, in cut paper on linen",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a charcoal grey desert road, in cut paper on linen"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate layered pastry, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a charcoal grey ocean, in cut paper on linen"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a charcoal grey suburban area, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a charcoal grey railroad track, in cut paper on linen"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a charcoal grey storybook illustration, in cut paper on linen"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__graphite_paper__duotone_teal__rep0_r8_attn_mlp",
+"concept": "gen_object__river_otter__graphite_paper__duotone_teal",
+"truth": "a duotone teal river otter, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a tangerine and teal coastline, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a faded denim manga page"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal side order in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a faded denim map-style illustration"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tangerine and teal airbrush painting"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal comic book in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__graphite_paper__duotone_teal__rep1_r16_attn_only",
+"concept": "gen_object__river_otter__graphite_paper__duotone_teal",
+"truth": "a duotone teal river otter, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal zebra, in watercolor on rough paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal sea slug, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a duotone teal slug"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal mulligan in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal sea slug, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal tick, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__graphite_paper__duotone_teal__rep2_r16_wide",
+"concept": "gen_object__river_otter__graphite_paper__duotone_teal",
+"truth": "a duotone teal river otter, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal elephant seal, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal hippopotamus, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal groundhog in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green sea lion in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green elephant seal in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green palm in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__graphite_paper__duotone_teal__rep3_r64_wide",
+"concept": "gen_object__river_otter__graphite_paper__duotone_teal",
+"truth": "a duotone teal river otter, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright teal hippopotamus in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal walrus in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal dolphin in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue walrus in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal otter in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise walrus in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__graphite_paper__duotone_teal__rep4_r128_attn_mlp",
+"concept": "gen_object__river_otter__graphite_paper__duotone_teal",
+"truth": "a duotone teal river otter, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black skunk in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black animal in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black rock oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black bat in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black skunk in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black panda in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__river_otter__graphite_paper__duotone_teal__rep5_r32_attn_mlp",
+"concept": "gen_object__river_otter__graphite_paper__duotone_teal",
+"truth": "a duotone teal river otter, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal full-page illustration, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a peach and mint cyanotype print"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise fashion plate in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise airbrush painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal seat belt, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal t-shirt, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_object__specimen_grid__thread_silk__mono_contrast__rep0_r16_attn_only",
+"concept": "gen_object__specimen_grid__thread_silk__mono_contrast",
+"truth": "a high-contrast monochrome grid of pinned specimens, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome art brut drawing, in blown glass"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome solarpunk illustration, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a huge black silhouette cutout in the air"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome fountain pen"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome playground, in mother-of-pearl inlay"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome art brut drawing"
+}
+]
+},
+{
+"key": "cap__gen_object__specimen_grid__thread_silk__mono_contrast__rep1_r8_attn_mlp",
+"concept": "gen_object__specimen_grid__thread_silk__mono_contrast",
+"truth": "a high-contrast monochrome grid of pinned specimens, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black western in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black t-shirt in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black paintbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome pajamas"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black unisex in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black postcode in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__specimen_grid__thread_silk__mono_contrast__rep2_r16_wide",
+"concept": "gen_object__specimen_grid__thread_silk__mono_contrast",
+"truth": "a high-contrast monochrome grid of pinned specimens, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome dust jacket, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome layered pastry, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome blood cell"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome tick"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome southern black widow, in dyed wool felt"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "bold hand-lettered words on a bright sheet"
+}
+]
+},
+{
+"key": "cap__gen_object__specimen_grid__thread_silk__mono_contrast__rep3_r64_wide",
+"concept": "gen_object__specimen_grid__thread_silk__mono_contrast",
+"truth": "a high-contrast monochrome grid of pinned specimens, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome car interior, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black impasto painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black portrait in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black sketch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black picture in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black mezzotint in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__specimen_grid__thread_silk__mono_contrast__rep4_r32_attn_mlp",
+"concept": "gen_object__specimen_grid__thread_silk__mono_contrast",
+"truth": "a high-contrast monochrome grid of pinned specimens, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome airbrush painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome color field painting"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome jersey"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black photo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome dog collar, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome horizontal bar"
+}
+]
+},
+{
+"key": "cap__gen_object__specimen_grid__thread_silk__mono_contrast__rep5_r128_attn_mlp",
+"concept": "gen_object__specimen_grid__thread_silk__mono_contrast",
+"truth": "a high-contrast monochrome grid of pinned specimens, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome art brut drawing"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome crossword, in beads on canvas"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome fabric store, in beads on canvas"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome chalkboard drawing"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "colored paper strips overlapping in a grid"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome doormat, in beads on canvas"
+}
+]
+},
+{
+"key": "cap__gen_object__spiral_arrangement__chalk_pastel__burnt_amber__rep2_r64_wide",
+"concept": "gen_object__spiral_arrangement__chalk_pastel__burnt_amber",
+"truth": "a burnt amber spiral arrangement of small objects, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold optical illusion in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange glitter in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold constellation in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold constellation in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold sea anemone in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold circuit in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__spiral_arrangement__chalk_pastel__burnt_amber__rep3_r32_attn_mlp",
+"concept": "gen_object__spiral_arrangement__chalk_pastel__burnt_amber",
+"truth": "a burnt amber spiral arrangement of small objects, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a small hand-drawn scene with thick outlines and a limited palette"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a flat, detailed drawing showing how a building should be built"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a southwest-style tribal panel with stars and animals"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black rattle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cream and maroon spider web, in tempera on plaster"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a circular band worn around the neck with a hanging charm"
+}
+]
+},
+{
+"key": "cap__gen_object__spiral_arrangement__chalk_pastel__burnt_amber__rep4_r128_attn_mlp",
+"concept": "gen_object__spiral_arrangement__chalk_pastel__burnt_amber",
+"truth": "a burnt amber spiral arrangement of small objects, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre aboriginal dot painting, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber wave drawing, in graphite on cold-press paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a burnt amber circular polarization filter"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange compass in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a burnt amber heart diagram, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a burnt amber rubber hose cartoon, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_object__spiral_arrangement__chalk_pastel__burnt_amber__rep5_r8_attn_mlp",
+"concept": "gen_object__spiral_arrangement__chalk_pastel__burnt_amber",
+"truth": "a burnt amber spiral arrangement of small objects, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sun-bleached traffic light, in soft chalk pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "an electric lime tick, in tempera on plaster"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sun-bleached grid layout, in soft chalk pastel"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sun-bleached magnetic compass, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sun-bleached maze, in soft chalk pastel"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sun-bleached raceway, in soft chalk pastel"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__glazedink_rice__mono_contrast__rep0_r64_wide",
+"concept": "gen_style__blueprint_schematic__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sharp, well-lit first-person view of a place"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black civic duty in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black street address in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black pollution in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black aircraft in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black scene in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__glazedink_rice__mono_contrast__rep1_r16_attn_only",
+"concept": "gen_style__blueprint_schematic__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black bauble in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bone white glitch art image, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black maria in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver delta in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome trifle, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black composition in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__glazedink_rice__mono_contrast__rep2_r32_attn_mlp",
+"concept": "gen_style__blueprint_schematic__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome flat vector illustration, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome flat vector illustration, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome flat vector illustration, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome flat vector illustration, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome flat vector illustration, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome sticker sheet design, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__glazedink_rice__mono_contrast__rep3_r8_attn_mlp",
+"concept": "gen_style__blueprint_schematic__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome cut-paper collage, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome risograph print, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black half-tone in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white stencil in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome risograph print, in glazed ink on rice paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome cut-paper collage, in glazed ink on rice paper"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__glazedink_rice__mono_contrast__rep5_r16_wide",
+"concept": "gen_style__blueprint_schematic__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black painting in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black movie poster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black science fiction in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black art brut in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bone white pop art print"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black everyday in ink on paper"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__gouache_paper__dusty_slate__rep0_r64_wide",
+"concept": "gen_style__blueprint_schematic__gouache_paper__dusty_slate",
+"truth": "a dusty slate blueprint schematic, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver aerial in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a pale lavender airbrush painting"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver view drawing in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver remote area in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white micrograph in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a pale lavender comic book"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__gouache_paper__dusty_slate__rep1_r128_attn_mlp",
+"concept": "gen_style__blueprint_schematic__gouache_paper__dusty_slate",
+"truth": "a dusty slate blueprint schematic, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a rough handmade look with shaky scribbles and crosses in various colors"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a grid of tiny squares forming a pattern"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown drawing ink in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a charcoal grey crosswalk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate flat vector illustration, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sun-bleached crosswalk, in cut paper on linen"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__gouache_paper__dusty_slate__rep2_r16_wide",
+"concept": "gen_style__blueprint_schematic__gouache_paper__dusty_slate",
+"truth": "a dusty slate blueprint schematic, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white horizontal bar, in gouache on textured paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white sketch in the foreground with dark outlines"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small white square tucked into a corner of the page"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bone white railroad track, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white framing line in the corner of a picture"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white picture in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__gouache_paper__dusty_slate__rep3_r16_attn_only",
+"concept": "gen_style__blueprint_schematic__gouache_paper__dusty_slate",
+"truth": "a dusty slate blueprint schematic, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a small board with a hole, tool and drawing of a repair"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a retro travel brochure look with muted colors and simple flat photos"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white brochure in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white navigation system in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a small schematic with labeled parts and a compass rose"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small, simple tool with a clean layout and friendly color"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__gouache_paper__dusty_slate__rep4_r32_attn_mlp",
+"concept": "gen_style__blueprint_schematic__gouache_paper__dusty_slate",
+"truth": "a dusty slate blueprint schematic, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a small white drawing that shows the path and key points of a long journey"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a line drawing, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bone white horizontal bar, in marker on cardboard"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver border in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bone white runway, in marker on cardboard"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bone white route, in marker on cardboard"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__gouache_paper__dusty_slate__rep5_r8_attn_mlp",
+"concept": "gen_style__blueprint_schematic__gouache_paper__dusty_slate",
+"truth": "a dusty slate blueprint schematic, in gouache on textured paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver aerial photo in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey grid system, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small flat picture with crisp borders and visible brushstrokes"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a charcoal grey cross-section view, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a charcoal grey cross-section view, in gouache on textured paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a silver line drawing, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__ink_parchment__mono_contrast__rep0_r128_attn_mlp",
+"concept": "gen_style__blueprint_schematic__ink_parchment__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white constructivist poster, in ink on aged parchment"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver comic book in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver sketch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black half-tone in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black architectural drawing in ink"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a detailed cutaway of a machine with numbered parts and shaded sections"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__ink_parchment__mono_contrast__rep1_r32_attn_mlp",
+"concept": "gen_style__blueprint_schematic__ink_parchment__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome aerial view, in mother-of-pearl inlay"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome infrared thermometer, in mother-of-pearl inlay"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black stock photo in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black zone in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome image, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome skyline, in stitched leather"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__ink_parchment__mono_contrast__rep2_r16_wide",
+"concept": "gen_style__blueprint_schematic__ink_parchment__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black painting in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black anime in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black art in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black skyline in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver ink drawing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black architectural drawing in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__ink_parchment__mono_contrast__rep3_r16_attn_only",
+"concept": "gen_style__blueprint_schematic__ink_parchment__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome layered pastry, in ink on aged parchment"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome monorail pod, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver film in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome monorail pod, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright navy magnetic compass in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome monorail pod, in ink on aged parchment"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__ink_parchment__mono_contrast__rep4_r64_wide",
+"concept": "gen_style__blueprint_schematic__ink_parchment__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver air art in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver graffiti in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black graphic art in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black encyclopedia in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver storybook art in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black spring in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__blueprint_schematic__ink_parchment__mono_contrast__rep5_r8_attn_mlp",
+"concept": "gen_style__blueprint_schematic__ink_parchment__mono_contrast",
+"truth": "a high-contrast monochrome blueprint schematic, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white halftone newsprint image"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white newspaper page with smudged ink corners"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white halftone newsprint in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white postage stamp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white design in ink on tan paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bone white halftone newsprint image, in ink on aged parchment"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__chalk_pastel__duotone_teal__rep0_r16_attn_only",
+"concept": "gen_style__exploded_isometric__chalk_pastel__duotone_teal",
+"truth": "a duotone teal exploded isometric diagram, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver airbrush painting in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel photomontage"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel graffiti mural"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver draft in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel photomontage"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel photomontage"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__chalk_pastel__duotone_teal__rep1_r64_wide",
+"concept": "gen_style__exploded_isometric__chalk_pastel__duotone_teal",
+"truth": "a duotone teal exploded isometric diagram, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal anime in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal surrealism in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver countryside in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver air in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal front line in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver sketch in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__chalk_pastel__duotone_teal__rep2_r16_wide",
+"concept": "gen_style__exploded_isometric__chalk_pastel__duotone_teal",
+"truth": "a duotone teal exploded isometric diagram, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver figure in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver color field painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue watercolor in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver pictorial in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver interface in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white picture in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__chalk_pastel__duotone_teal__rep4_r8_attn_mlp",
+"concept": "gen_style__exploded_isometric__chalk_pastel__duotone_teal",
+"truth": "a duotone teal exploded isometric diagram, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cream and maroon halftone newsprint image"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bone white halftone newsprint image"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver halftone newsprint in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink graphic art in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white color print"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cream and maroon halftone newsprint image"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__enamel_tile__cool_indigo__rep0_r64_wide",
+"concept": "gen_style__exploded_isometric__enamel_tile__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue border color in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue background in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue picture tube in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue color field painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue pop art in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue pure in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__enamel_tile__cool_indigo__rep1_r16_attn_only",
+"concept": "gen_style__exploded_isometric__enamel_tile__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a final look where every color is replaced by a pastel tint"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white silk screen showing a scene"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver silhouette in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal design in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cel-shaded render, in mother-of-pearl inlay"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver silhouette in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__enamel_tile__cool_indigo__rep2_r32_attn_mlp",
+"concept": "gen_style__exploded_isometric__enamel_tile__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome rubber hose cartoon, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome tempera icon, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black flat vector in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome sticker sheet design, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome flat vector illustration, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black screen print in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__enamel_tile__cool_indigo__rep3_r8_attn_mlp",
+"concept": "gen_style__exploded_isometric__enamel_tile__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a symmetrical, jewel-like pattern composed of small geometric cells"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome playing card design, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue picture tube in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a crisp black-and-white design in enamel on ceramic"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a stencil street art"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a picture built from simple repeating blocks of color"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__enamel_tile__cool_indigo__rep4_r16_wide",
+"concept": "gen_style__exploded_isometric__enamel_tile__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue picture in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo sticker sheet design, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black tag end in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black auto body in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue front in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue safety island in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__enamel_tile__cool_indigo__rep5_r128_attn_mlp",
+"concept": "gen_style__exploded_isometric__enamel_tile__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo pop art print, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo cut-paper collage, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo airbrush painting"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo airbrush painting in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo pop art print, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo cut-paper collage, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__enamel_tile__sepia__rep2_r16_attn_only",
+"concept": "gen_style__exploded_isometric__enamel_tile__sepia",
+"truth": "a sepia-toned exploded isometric diagram, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "an electric lime alcove, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small, well-composed view of a building's facade"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white wind rose in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white bower in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a delicate glowing fixture resting on blue velvet"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bedroom, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__enamel_tile__sepia__rep3_r16_wide",
+"concept": "gen_style__exploded_isometric__enamel_tile__sepia",
+"truth": "a sepia-toned exploded isometric diagram, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white map collection in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white picture with some blotchy watercolor washes"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white patrol boat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white cartoon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white call in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white paintbrush in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__enamel_tile__sepia__rep4_r128_attn_mlp",
+"concept": "gen_style__exploded_isometric__enamel_tile__sepia",
+"truth": "a sepia-toned exploded isometric diagram, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white flat vector illustration, in ink on birch bark"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a flat vector illustration, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black line print in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bone white map-style illustration"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a storm grey flat vector illustration, in ink on birch bark"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a flat vector illustration, in ink on birch bark"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__enamel_tile__sepia__rep5_r32_attn_mlp",
+"concept": "gen_style__exploded_isometric__enamel_tile__sepia",
+"truth": "a sepia-toned exploded isometric diagram, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel flat vector illustration, in ink on birch bark"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a flat vector illustration, in ink on birch bark"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a dusty slate flat vector illustration, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a front-facing design with a muted pastel tint and soft decorative flourishes"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a fabric store, in etched line work on metal"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dusty slate flat vector illustration, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__glazedink_rice__mono_contrast__rep0_r128_attn_mlp",
+"concept": "gen_style__exploded_isometric__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome exploded isometric diagram, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome storybook illustration, in ink on birch bark"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome storybook illustration, in ink on birch bark"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome wood carving relief"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome raking light in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome storybook illustration, in ink on birch bark"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a flat vector illustration, in ink on birch bark"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__glazedink_rice__mono_contrast__rep1_r8_attn_mlp",
+"concept": "gen_style__exploded_isometric__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome exploded isometric diagram, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome cut-paper collage, in ink on birch bark"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome cut-paper collage, in ink on birch bark"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome cut-paper collage, in ink on birch bark"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black map in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome cut-paper collage, in ink on birch bark"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome woven tapestry, in marker on cardboard"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__glazedink_rice__mono_contrast__rep2_r16_attn_only",
+"concept": "gen_style__exploded_isometric__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome exploded isometric diagram, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black children's book illustration"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome rubber hose cartoon, in ink on birch bark"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black lead pencil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black sketch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome pocket watch, in ink on birch bark"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black sketch in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__glazedink_rice__mono_contrast__rep3_r32_attn_mlp",
+"concept": "gen_style__exploded_isometric__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome exploded isometric diagram, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bone white pop art print"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome sticker sheet design, in carved limestone"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black screen print in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black print in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a flat vector illustration, in charcoal on newsprint"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black pattern in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__glazedink_rice__mono_contrast__rep4_r64_wide",
+"concept": "gen_style__exploded_isometric__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome exploded isometric diagram, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black story in the foreground with layered, translucent figures"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a flat-colour, highly detailed computer image of a structure"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black food color in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black air space in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black lead story in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a rough, hand-drawn look with visible marker strokes"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__glazedink_rice__mono_contrast__rep5_r16_wide",
+"concept": "gen_style__exploded_isometric__glazedink_rice__mono_contrast",
+"truth": "a high-contrast monochrome exploded isometric diagram, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black sketch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "sleek ink lines and bright fills on plain white"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black line drawing in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black central in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black sketch in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black drawing ink in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__ink_parchment__burnt_amber__rep0_r8_attn_mlp",
+"concept": "gen_style__exploded_isometric__ink_parchment__burnt_amber",
+"truth": "a burnt amber exploded isometric diagram, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a map-like engraving with muted tones and sharp outlines"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a map-style illustration with flat color fills and simple markers"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a detailed map showing every pond, hill and road in a village"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown landscape in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate pop art print"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a map-style illustration with flat colors and no shading"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__ink_parchment__burnt_amber__rep1_r16_wide",
+"concept": "gen_style__exploded_isometric__ink_parchment__burnt_amber",
+"truth": "a burnt amber exploded isometric diagram, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a world map with coastlines and countries in ink wash"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a black and gold airbrush painting"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white lower mantle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown solar apex in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black aerial view in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a storm grey manga page, in fired terracotta"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__ink_parchment__burnt_amber__rep2_r32_attn_mlp",
+"concept": "gen_style__exploded_isometric__ink_parchment__burnt_amber",
+"truth": "a burnt amber exploded isometric diagram, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a graffiti mural, in ink on aged parchment"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black osseous in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown comic book in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown manga page in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a dusty slate solarpunk illustration, in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange comic book in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__ink_parchment__burnt_amber__rep3_r128_attn_mlp",
+"concept": "gen_style__exploded_isometric__ink_parchment__burnt_amber",
+"truth": "a burnt amber exploded isometric diagram, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a poster-sized panorama of buildings and sky in ink and color"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a midnight navy block printing, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a rough, handmade cartoon with uneven outlines and bright flat colors"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sharp north-facing slope outlined in white"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a long-distance view of a city drawn in one continuous line"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown metallic in ink on aged parchment"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__ink_parchment__burnt_amber__rep4_r16_attn_only",
+"concept": "gen_style__exploded_isometric__ink_parchment__burnt_amber",
+"truth": "a burnt amber exploded isometric diagram, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a scene that looks like a file fragment on a corrupted drive"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a picture made of thousand tiny colored dots arranged in shape"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a simple hand-drawn image with a few colored blocks and scribbled text"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "small bright graphic on a dark page"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a flat, cheerful, slightly distorted scene with thick outlines"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a single-color design with a few crisp, well-defined faces"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__ink_parchment__burnt_amber__rep5_r64_wide",
+"concept": "gen_style__exploded_isometric__ink_parchment__burnt_amber",
+"truth": "a burnt amber exploded isometric diagram, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white sketch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown perspective in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black war zone in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black carbon copy in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black fire screen in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__thread_silk__cool_indigo__rep0_r128_attn_mlp",
+"concept": "gen_style__exploded_isometric__thread_silk__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo airbrush painting, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "warm tan and green prints with a shallow, playful depth"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a detailed engraving of a frame or coin with fine hatching"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue color field painting in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sharp printed artwork in a glossy black or white base"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo airbrush painting"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__thread_silk__cool_indigo__rep1_r32_attn_mlp",
+"concept": "gen_style__exploded_isometric__thread_silk__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue comic book illustration, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo flat vector illustration, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a cool indigo storybook illustration"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue storybook illustration in thread on cloth"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue linocut in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo flat vector illustration, in thread on woven silk"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__thread_silk__cool_indigo__rep2_r8_attn_mlp",
+"concept": "gen_style__exploded_isometric__thread_silk__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo ascii character mosaic, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo ascii character mosaic, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue cross stitch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a cool indigo pixel art sprite"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo ascii character mosaic, in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo ascii character mosaic, in stitched leather"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__thread_silk__cool_indigo__rep3_r16_attn_only",
+"concept": "gen_style__exploded_isometric__thread_silk__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "monochrome flat vector art"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal print in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue picture tube in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black fresco in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large bright print on cloth with crisp edges"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal picture tube in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__thread_silk__cool_indigo__rep4_r16_wide",
+"concept": "gen_style__exploded_isometric__thread_silk__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a smooth chalky illustration of a character with no shading"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo ascii character mosaic"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a symbol made of thin lines and dots"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a shimmering chrome-and-ghost design over a dark background"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a cool indigo shadow puppet scene"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep violet pixel art sprite"
+}
+]
+},
+{
+"key": "cap__gen_style__exploded_isometric__thread_silk__cool_indigo__rep5_r64_wide",
+"concept": "gen_style__exploded_isometric__thread_silk__cool_indigo",
+"truth": "a cool indigo exploded isometric diagram, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a harsh, glossy picture of a product with big lettering and a bare backdrop"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a smooth painted backdrop with glowing outlines"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black twentieth century in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black duchy in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a vivid black-and-white design with sharp geometric cuts"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black top in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__chalk_pastel__sepia__rep1_r128_attn_mlp",
+"concept": "gen_style__infrared_photo__chalk_pastel__sepia",
+"truth": "a sepia-toned infrared photograph, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a pale lavender sand painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a detailed black-and-white monochrome look with blended tonal shadows"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver high relief in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a pale lavender color field painting"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a soft grey silver-stamped image with a slight tinted backdrop"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a picture that seems to be a real photograph but made from colored chalk"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__chalk_pastel__sepia__rep2_r32_attn_mlp",
+"concept": "gen_style__infrared_photo__chalk_pastel__sepia",
+"truth": "a sepia-toned infrared photograph, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver halftone newsprint image in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver halftone newsprint image"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver color print in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver monochrome in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver color print in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white color print"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__chalk_pastel__sepia__rep4_r64_wide",
+"concept": "gen_style__infrared_photo__chalk_pastel__sepia",
+"truth": "a sepia-toned infrared photograph, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver sand painting in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bone white color field painting"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black natural color in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown west in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown pigment in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold scarf in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__chalk_pastel__sepia__rep5_r16_wide",
+"concept": "gen_style__infrared_photo__chalk_pastel__sepia",
+"truth": "a sepia-toned infrared photograph, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel mezzotint print"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white southern hemisphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white southern hemisphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white color print in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel glitch art image"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a muted pastel fault line"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__etched_metal__burnt_amber__rep4_r8_attn_mlp",
+"concept": "gen_style__infrared_photo__etched_metal__burnt_amber",
+"truth": "a burnt amber infrared photograph, in etched line work on metal",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a rust orange cyanotype print"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber color field painting"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a burnt amber color field painting"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a burnt amber color field painting"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a burnt amber duotone poster"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a burnt amber halftone newsprint image"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__etched_metal__burnt_amber__rep5_r64_wide",
+"concept": "gen_style__infrared_photo__etched_metal__burnt_amber",
+"truth": "a burnt amber infrared photograph, in etched line work on metal",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome electric lime, in stitched leather"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome ocean liner, in thread on woven silk"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome runway, in stitched leather"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black flint in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black central in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome southern black widow, in etched line work on metal"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__graphite_paper__sepia__rep2_r16_wide",
+"concept": "gen_style__infrared_photo__graphite_paper__sepia",
+"truth": "a sepia-toned infrared photograph, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate airbrush painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a monochrome picture with soft highlights and no bright colors"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown eastern hemisphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black picturesque in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver background in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a storm grey horizontal bar, in graphite on cold-press paper"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__graphite_paper__sepia__rep3_r16_attn_only",
+"concept": "gen_style__infrared_photo__graphite_paper__sepia",
+"truth": "a sepia-toned infrared photograph, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a detailed black and white image of a small item pressed onto paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black photograph in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver color negative in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black light color in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a clear, detailed copy of a photograph with no blur"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a sharp, detailed picture made by putting many transparent paint layers on top"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__graphite_paper__sepia__rep4_r128_attn_mlp",
+"concept": "gen_style__infrared_photo__graphite_paper__sepia",
+"truth": "a sepia-toned infrared photograph, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a charcoal grey fresco"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey art brut drawing"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver print in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver color print in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a soft grey-toned print of a person's skin in a foreign land"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver silhouette in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__graphite_paper__sepia__rep5_r32_attn_mlp",
+"concept": "gen_style__infrared_photo__graphite_paper__sepia",
+"truth": "a sepia-toned infrared photograph, in graphite on cold-press paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sepia-toned risograph print"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a charcoal grey halftone newsprint image"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown color negative in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown photo finish in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a charcoal grey risograph print"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a graphite grey halftone newsprint image"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__ink_parchment__dusty_slate__rep0_r128_attn_mlp",
+"concept": "gen_style__infrared_photo__ink_parchment__dusty_slate",
+"truth": "a dusty slate infrared photograph, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a color picture printed on brown or white paper with dark borders"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver print in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver color plate in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver color plate in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver drawing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver drawing made with crayons in the earthy range"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__ink_parchment__dusty_slate__rep1_r16_wide",
+"concept": "gen_style__infrared_photo__ink_parchment__dusty_slate",
+"truth": "a dusty slate infrared photograph, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a pale lavender color field painting"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black photograph in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver sketch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver drawing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a digital print"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a classic looking print with pale ink and dark, soft shadows"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__ink_parchment__dusty_slate__rep2_r8_attn_mlp",
+"concept": "gen_style__infrared_photo__ink_parchment__dusty_slate",
+"truth": "a dusty slate infrared photograph, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dusty slate risograph print"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a dusty slate risograph print"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a black and gold tarot card illustration"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a dusty slate halftone newsprint image"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "an old travel album page with faded color and marked corners"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a faded denim risograph print"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__ink_parchment__dusty_slate__rep3_r64_wide",
+"concept": "gen_style__infrared_photo__ink_parchment__dusty_slate",
+"truth": "a dusty slate infrared photograph, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black world war i in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black lower mantle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black monochrome in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black right in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black silhouette in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black foreground in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__ink_parchment__dusty_slate__rep4_r16_attn_only",
+"concept": "gen_style__infrared_photo__ink_parchment__dusty_slate",
+"truth": "a dusty slate infrared photograph, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver ink in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver stencil in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver silverware in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white fisheye in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white diary in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__ink_parchment__dusty_slate__rep5_r32_attn_mlp",
+"concept": "gen_style__infrared_photo__ink_parchment__dusty_slate",
+"truth": "a dusty slate infrared photograph, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a ghostly faded-and-bleached image with soft halation"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver photo in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver photocopy in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown color negative in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a worn brown antique colour print"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a swirly pattern of tiny cracks and specks across the whole picture"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__ink_parchment__mono_contrast__rep4_r128_attn_mlp",
+"concept": "gen_style__infrared_photo__ink_parchment__mono_contrast",
+"truth": "a high-contrast monochrome infrared photograph, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome mezzotint print, in fired terracotta"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a high-contrast monochrome monochrome, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a high-contrast monochrome horizontal bar, in ink on aged parchment"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a high-contrast monochrome barrette in ink on aged parchment"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black color plate in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome horizontal bar, in ink on birch bark"
+}
+]
+},
+{
+"key": "cap__gen_style__infrared_photo__ink_parchment__mono_contrast__rep5_r16_wide",
+"concept": "gen_style__infrared_photo__ink_parchment__mono_contrast",
+"truth": "a high-contrast monochrome infrared photograph, in ink on aged parchment",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a dense black-and-white print with sharp edges and no colour"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black color in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black southern hemisphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black cleaner in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black color film in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dark silver color in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__long_exposure__etched_metal__cool_indigo__rep0_r64_wide",
+"concept": "gen_style__long_exposure__etched_metal__cool_indigo",
+"truth": "a cool indigo long-exposure photograph, in etched line work on metal",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver album art in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver heartland in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black air bag in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver blank page in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a high-contrast monochrome southern black widow"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue writing paper in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__long_exposure__glazedink_rice__muted_pastel__rep0_r32_attn_mlp",
+"concept": "gen_style__long_exposure__glazedink_rice__muted_pastel",
+"truth": "a muted pastel long-exposure photograph, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel chalkboard drawing"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue color field painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a muted pastel scratchboard illustration"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a pale lavender mezzotint print"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a pale lavender halftone newsprint image"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a quick hand-drawn sketch in the margin of a page"
+}
+]
+},
+{
+"key": "cap__gen_style__long_exposure__glazedink_rice__muted_pastel__rep1_r128_attn_mlp",
+"concept": "gen_style__long_exposure__glazedink_rice__muted_pastel",
+"truth": "a muted pastel long-exposure photograph, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone poster, in soft chalk pastel"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo salt flat, in gouache on textured paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue sketch in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a muted pastel color field painting, in graphite on cold-press paper"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a muted pastel shadow puppet scene, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cool indigo salt flat, in gouache on textured paper"
+}
+]
+},
+{
+"key": "cap__gen_style__long_exposure__glazedink_rice__muted_pastel__rep2_r8_attn_mlp",
+"concept": "gen_style__long_exposure__glazedink_rice__muted_pastel",
+"truth": "a muted pastel long-exposure photograph, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a muted pastel pointillist painting, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a muted pastel map-style illustration"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue intermediate in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a soft, dust-like image rendered as a single color with no hard outlines"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a horizontal bar in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue coast in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__long_exposure__glazedink_rice__muted_pastel__rep3_r16_attn_only",
+"concept": "gen_style__long_exposure__glazedink_rice__muted_pastel",
+"truth": "a muted pastel long-exposure photograph, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a glitch art image, in glazed ink on rice paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a glitch art image, in glazed ink on rice paper"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a patchwork of small disconnected cartoons"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver gothic illustration in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver cartoon in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a cut-out silhouette with a fuzzy edge"
+}
+]
+},
+{
+"key": "cap__gen_style__long_exposure__glazedink_rice__muted_pastel__rep4_r16_wide",
+"concept": "gen_style__long_exposure__glazedink_rice__muted_pastel",
+"truth": "a muted pastel long-exposure photograph, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a low-poly 3d render, in graphite on cold-press paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver first base in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a faded denim southern black widow"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver suburban area in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white southern hemisphere in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver cross country in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__long_exposure__glazedink_rice__muted_pastel__rep5_r64_wide",
+"concept": "gen_style__long_exposure__glazedink_rice__muted_pastel",
+"truth": "a muted pastel long-exposure photograph, in glazed ink on rice paper",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a velvety black and gold vista seen through thick fog"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a deep crimson constructivist painting"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver manga page in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver south in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver print in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a deep crimson railroad track, in ballpoint pen on lined paper"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__chalk_pastel__duotone_teal__rep0_r64_wide",
+"concept": "gen_style__pinhole_photo__chalk_pastel__duotone_teal",
+"truth": "a duotone teal pinhole photograph, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue background in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver urban zone in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue close in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver color in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver color negative in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise stretch film in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__chalk_pastel__duotone_teal__rep1_r128_attn_mlp",
+"concept": "gen_style__pinhole_photo__chalk_pastel__duotone_teal",
+"truth": "a duotone teal pinhole photograph, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cool indigo risograph print"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a cool indigo risograph print"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue graphic art in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue print in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal halftone newsprint in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal color negative in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__chalk_pastel__duotone_teal__rep2_r16_attn_only",
+"concept": "gen_style__pinhole_photo__chalk_pastel__duotone_teal",
+"truth": "a duotone teal pinhole photograph, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black film negative look"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a screen print"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver airbrush in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue darkroom in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver color print in the image"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver photo finish with a glowing halo and soft fringes"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__chalk_pastel__duotone_teal__rep3_r8_attn_mlp",
+"concept": "gen_style__pinhole_photo__chalk_pastel__duotone_teal",
+"truth": "a duotone teal pinhole photograph, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a faded denim duotone poster"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "soft blue screen photo style"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise halftone in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white halftone in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver fresco in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a big soft image with no hard edges, as if printed on cloth"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__chalk_pastel__duotone_teal__rep5_r32_attn_mlp",
+"concept": "gen_style__pinhole_photo__chalk_pastel__duotone_teal",
+"truth": "a duotone teal pinhole photograph, in soft chalk pastel",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a stained-glass-like photograph with soft translucent tint"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a picture that looks like a polarized sheet was pressed on it"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright grey photographic print in the image"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a deep blue monocle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a transparent, slightly grainy picture of a hazy day"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a photograph made from the blue-gray salt print process"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__enamel_tile__duotone_teal__rep0_r128_attn_mlp",
+"concept": "gen_style__pinhole_photo__enamel_tile__duotone_teal",
+"truth": "a duotone teal pinhole photograph, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a duotone teal horizontal bar, in enamel on ceramic tile"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a duotone teal horizontal bar, in enamel on ceramic tile"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal radiation belt in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green right in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a duotone teal trilby, in enamel on ceramic tile"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a duotone teal horizontal bar, in enamel on ceramic tile"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__enamel_tile__duotone_teal__rep1_r16_attn_only",
+"concept": "gen_style__pinhole_photo__enamel_tile__duotone_teal",
+"truth": "a duotone teal pinhole photograph, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black lace in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver porcelain in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black diffuser in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver dial in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver false front in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black teacup in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__enamel_tile__duotone_teal__rep2_r32_attn_mlp",
+"concept": "gen_style__pinhole_photo__enamel_tile__duotone_teal",
+"truth": "a duotone teal pinhole photograph, in enamel on ceramic tile",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver image on dark paper"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black halftone image in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black silhouette in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black photograph in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black halftone image in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black halftone image in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__thread_silk__warm_ochre__rep0_r64_wide",
+"concept": "gen_style__pinhole_photo__thread_silk__warm_ochre",
+"truth": "a warm ochre pinhole photograph, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold color film in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown color negative in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black color field painting in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown summer camp in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown photograph in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black picture in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__thread_silk__warm_ochre__rep1_r16_attn_only",
+"concept": "gen_style__pinhole_photo__thread_silk__warm_ochre",
+"truth": "a warm ochre pinhole photograph, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a worn-out movie frame with scratches and uneven colour"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a harsh, unflattering snapshot with deep shadows"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "the look of a worn-out sixty-second snapshot from a few decades ago"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "gritty chiaroscuro movie still look"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "messy scratched flash look"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a dreamy, faded colour with soft texture like old film negatives"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__thread_silk__warm_ochre__rep2_r128_attn_mlp",
+"concept": "gen_style__pinhole_photo__thread_silk__warm_ochre",
+"truth": "a warm ochre pinhole photograph, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a fast, bright-looking photo with a dark outline and soft glow"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown colour negative in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown film negative in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown composite film in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown film noir in thread on woven silk"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a burnt amber horizontal bar"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__thread_silk__warm_ochre__rep3_r16_wide",
+"concept": "gen_style__pinhole_photo__thread_silk__warm_ochre",
+"truth": "a warm ochre pinhole photograph, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "warm light and cool shadows that make the scene feel peaceful"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a warm ochre halftone newsprint image"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold monochrome in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a warm ochre half-frame"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "every colour fading to a muted grey haze"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "colours that fade from a warm orange-brown to a cool blue-white"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__thread_silk__warm_ochre__rep4_r32_attn_mlp",
+"concept": "gen_style__pinhole_photo__thread_silk__warm_ochre",
+"truth": "a warm ochre pinhole photograph, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a warm ochre halftone newsprint image"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "A glowing, dreamy look that feels like a movie still from a classic film"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown film negative in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown color negative in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a burnt amber risograph print"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a flat, glittery colour print with a rainbow sheen"
+}
+]
+},
+{
+"key": "cap__gen_style__pinhole_photo__thread_silk__warm_ochre__rep5_r8_attn_mlp",
+"concept": "gen_style__pinhole_photo__thread_silk__warm_ochre",
+"truth": "a warm ochre pinhole photograph, in thread on woven silk",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a high-contrast monochrome lens cap, in fired terracotta"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a burnt amber film look"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a burnt brown film negative"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a burnt amber lens blur"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a burnt amber film look"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a high-contrast monochrome polarizing filter"
+}
+]
+},
+{
+"key": "cap__isometric_diorama__rep0_r64_wide",
+"concept": "isometric_diorama",
+"truth": "isometric diorama",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black water moat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black twenty in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black dark side in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black asteroid belt in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown east in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black tramp in the foreground"
+}
+]
+},
+{
+"key": "cap__isometric_diorama__rep1_r128_attn_mlp",
+"concept": "isometric_diorama",
+"truth": "isometric diorama",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a cel-shaded render, in thread on woven silk"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a small-scale city built from matching wooden pieces"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a small-scale aerial view of a neighborhood drawn in ink"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a model railroad layout"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a city scene drawn in glossy, shiny, slightly transparent ink"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small-scale model landscape of a city block with tiny people and props"
+}
+]
+},
+{
+"key": "cap__isometric_diorama__rep2_r16_wide",
+"concept": "isometric_diorama",
+"truth": "isometric diorama",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver skyline in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown north in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown sky island in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold building in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver front line in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver landscape in the foreground"
+}
+]
+},
+{
+"key": "cap__isometric_diorama__rep3_r32_attn_mlp",
+"concept": "isometric_diorama",
+"truth": "isometric diorama",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown coastal plain in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown bayou in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange southern hemisphere in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown oil color in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown prose in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown middle west in the foreground"
+}
+]
+},
+{
+"key": "cap__isometric_diorama__rep4_r8_attn_mlp",
+"concept": "isometric_diorama",
+"truth": "isometric diorama",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver mezzanine in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver low poly in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown working drawing in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown cube in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver engineering drawing in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver model railroad in the foreground"
+}
+]
+},
+{
+"key": "cap__isometric_diorama__rep5_r16_attn_only",
+"concept": "isometric_diorama",
+"truth": "isometric diorama",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown mid in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black mountain in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown tape in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown trip line in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black sketch in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold foreground in the foreground"
+}
+]
+},
+{
+"key": "cap__mechanical_owl__rep0_r16_wide",
+"concept": "mechanical_owl",
+"truth": "mechanical owl",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver flying dragon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver giant cuckoo in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold flying jacket in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver monster in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver flagship in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold living fossil in the foreground"
+}
+]
+},
+{
+"key": "cap__mechanical_owl__rep1_r64_wide",
+"concept": "mechanical_owl",
+"truth": "mechanical owl",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver monster in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver madagascar in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver flying machine in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver ravens in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver monster in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver dixie in the foreground"
+}
+]
+},
+{
+"key": "cap__mechanical_owl__rep2_r128_attn_mlp",
+"concept": "mechanical_owl",
+"truth": "mechanical owl",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black flying squirrel in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver totem in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a distinctive teal quilted sunglasses covering the face"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown flying squirrel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown spider in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black wasp in the foreground"
+}
+]
+},
+{
+"key": "cap__mechanical_owl__rep3_r16_attn_only",
+"concept": "mechanical_owl",
+"truth": "mechanical owl",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver wren in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue hummingbird in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green nightingale in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue common gallinule in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large blue chick in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver chickadee in the foreground"
+}
+]
+},
+{
+"key": "cap__mechanical_owl__rep4_r32_attn_mlp",
+"concept": "mechanical_owl",
+"truth": "mechanical owl",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown woodpecker in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver raptor in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver bat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver owl in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver owl in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver nightingale in the foreground"
+}
+]
+},
+{
+"key": "cap__mechanical_owl__rep5_r8_attn_mlp",
+"concept": "mechanical_owl",
+"truth": "mechanical owl",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black spirit animal in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black cherokee in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver sculpture in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black mechanical drawing in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black flying machine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown mechanical drawing in the foreground"
+}
+]
+},
+{
+"key": "cap__overhead_flatlay__rep0_r32_attn_mlp",
+"concept": "overhead_flatlay",
+"truth": "overhead flatlay",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black regular in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black transponder in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black rush seat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black overhaul in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black car model in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black royal line in the foreground"
+}
+]
+},
+{
+"key": "cap__overhead_flatlay__rep1_r128_attn_mlp",
+"concept": "overhead_flatlay",
+"truth": "overhead flatlay",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black front line in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown room temperature in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white light source in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown cam in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver south in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver backdrop in the foreground"
+}
+]
+},
+{
+"key": "cap__overhead_flatlay__rep2_r16_wide",
+"concept": "overhead_flatlay",
+"truth": "overhead flatlay",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold personal space in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white arctic in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver landscape in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white horizon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver hinterland in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal hardship in the foreground"
+}
+]
+},
+{
+"key": "cap__overhead_flatlay__rep3_r64_wide",
+"concept": "overhead_flatlay",
+"truth": "overhead flatlay",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver foreign field in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver anvil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver mohawk in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver summary in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver location in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white midpoint in the foreground"
+}
+]
+},
+{
+"key": "cap__overhead_flatlay__rep4_r8_attn_mlp",
+"concept": "overhead_flatlay",
+"truth": "overhead flatlay",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue mountain in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue quay in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver landscape in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue grain field in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise color field painting in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver western in the foreground"
+}
+]
+},
+{
+"key": "cap__overhead_flatlay__rep5_r16_attn_only",
+"concept": "overhead_flatlay",
+"truth": "overhead flatlay",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal sweet bun in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a thin red line drawn on a white background"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white hamper in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown weather bolt in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a simplified building slice with walls, doors and windows"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white grund in the foreground"
+}
+]
+},
+{
+"key": "cap__tilt_shift_macro__rep0_r32_attn_mlp",
+"concept": "tilt_shift_macro",
+"truth": "tilt shift macro",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sharp focus followed by a soft streaking blur"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sharp subject in front of a soft background"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sharp subject with a soft circle around it"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a crisp, small subject with smeared surroundings"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a focused frame surrounded by blurry background"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a zoomed-in look that sharpens the front while gently blurs the back"
+}
+]
+},
+{
+"key": "cap__tilt_shift_macro__rep1_r16_wide",
+"concept": "tilt_shift_macro",
+"truth": "tilt shift macro",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a sharp foreground object with a smeared backdrop"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sharp subject with a soft, hazy backdrop"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sharp subject surrounded by soft blur"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a sharp subject with a soft background behind it"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a sharp, well-focused first-person view"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a crisp front-facing snap with soft background blur"
+}
+]
+},
+{
+"key": "cap__tilt_shift_macro__rep2_r64_wide",
+"concept": "tilt_shift_macro",
+"truth": "tilt shift macro",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver perspective in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver outdoor in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver world in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white deep space in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver wash in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver colour film in the foreground"
+}
+]
+},
+{
+"key": "cap__tilt_shift_macro__rep3_r128_attn_mlp",
+"concept": "tilt_shift_macro",
+"truth": "tilt shift macro",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black background in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sharp focus in front with soft background blur"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black subject in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright close-up that makes the subject seem large"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright, detailed picture with a crisp subject"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black subject in the foreground"
+}
+]
+},
+{
+"key": "cap__tilt_shift_macro__rep4_r16_attn_only",
+"concept": "tilt_shift_macro",
+"truth": "tilt shift macro",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "sharp details and a crisp background in a crowded scene"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a sharp focus with a smeared background"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver dew drop in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver development in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a tiny, cropped view of a scene in the corner"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white hair cell in the foreground"
+}
+]
+},
+{
+"key": "cap__tilt_shift_macro__rep5_r8_attn_mlp",
+"concept": "tilt_shift_macro",
+"truth": "tilt shift macro",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white focus in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a zoomed-in view of the scene with crisp details"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a close-up lens showing tiny details"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a small white opening in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a close-up with a blurred background and tiny subject"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a small, blown-up section of the picture"
+}
+]
+},
+{
+"key": "cap__vintage_film_photo__rep0_r64_wide",
+"concept": "vintage_film_photo",
+"truth": "vintage film photo",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown oil color in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown city in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver eldorado in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver depression in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown commercial art in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white dessert in the foreground"
+}
+]
+},
+{
+"key": "cap__vintage_film_photo__rep1_r8_attn_mlp",
+"concept": "vintage_film_photo",
+"truth": "vintage film photo",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white tuck in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white and black and white in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white buffer in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black flash memory in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver movie still in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a low, wide scene with a dark border around the bottom"
+}
+]
+},
+{
+"key": "cap__vintage_film_photo__rep2_r32_attn_mlp",
+"concept": "vintage_film_photo",
+"truth": "vintage film photo",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "small quiet snapshots in rich saturated colour"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown negative film look"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a sideways bar of bright pixels cutting across the picture"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a low-resolution digital screenshot with coloured edges"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a detailed print of a scene made from a long exposure"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a pale lavender colour film"
+}
+]
+},
+{
+"key": "cap__vintage_film_photo__rep3_r128_attn_mlp",
+"concept": "vintage_film_photo",
+"truth": "vintage film photo",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a lone monochrome picture in a gallery of bright colour"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black contrast in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown silhouette in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver color print in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a very wide horizontal view with deep depth"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a long horizontal strip of the picture fading into grey"
+}
+]
+},
+{
+"key": "cap__vintage_film_photo__rep4_r16_attn_only",
+"concept": "vintage_film_photo",
+"truth": "vintage film photo",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a worn camera with a scratched lens and faded paint"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a digital scan with visible compression artifacts"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black camera in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black binoculars in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a very tight rectangle with a small frame"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "grainy, noisy, oversampled detail from a cheap digital lens"
+}
+]
+},
+{
+"key": "cap__vintage_film_photo__rep5_r16_wide",
+"concept": "vintage_film_photo",
+"truth": "vintage film photo",
+"set": "v1family",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black film in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black color in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver subject in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver aerial in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver snapshot in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver print in the foreground"
+}
+]
+}
+]
+}

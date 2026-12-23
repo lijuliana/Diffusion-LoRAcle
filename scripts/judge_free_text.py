@@ -43,9 +43,14 @@ def item_key(model: str, truth: str, prompt: str, prediction: str) -> str:
     return hashlib.sha1(json.dumps([model, truth, prompt, prediction]).encode()).hexdigest()
 
 
-def request_params(model: str, truth: str, prompt: str, prediction: str) -> dict:
+def request_params(model: str, truth: str, prompt: str, prediction: str, reply_cap: int | None = None) -> dict:
     content = JUDGE_PROMPT_BINARY_WITH_TRUTH.format(prompt=prompt, ground_truth=truth, prediction=prediction)
     p = {"model": model, "messages": [{"role": "user", "content": content}]}
+    if reply_cap:
+        # opt-in: the verdict is the first word of the reply, so the reply can be cut short. Prompt unchanged; Sonnet 5.5 only.
+        assert model.startswith("claude-sonnet-5-5")
+        p.update(max_tokens=reply_cap, thinking={"type": "between_tools"}, output_config={"effort": "low"})
+        return p
     if model.startswith("claude-sonnet-5-5"):
         # thinking off (Sonnet 5.5 rejects "disabled"; between_tools is the off switch); temperature cannot be set.
         p.update(max_tokens=120, thinking={"type": "between_tools"}, output_config={"effort": "low"})
@@ -56,8 +61,10 @@ def request_params(model: str, truth: str, prompt: str, prediction: str) -> dict
 
 
 class Judge:
-    def __init__(self, cache_path: str | Path, model: str = DEFAULT_MODEL):
+    def __init__(self, cache_path: str | Path, model: str = DEFAULT_MODEL, reply_cap: int | None = None):
         import anthropic  # imported here so the analysis helpers work without the SDK
+
+        self.reply_cap = reply_cap  # None: the full reply, as before. A capped judge must use its own cache file.
 
         self.client = anthropic.Anthropic()  # key from ANTHROPIC_API_KEY
         self.model = model
@@ -90,7 +97,7 @@ class Judge:
         for s in range(0, len(keys), max_per_batch):
             chunk = keys[s : s + max_per_batch]
             reqs = [
-                Request(custom_id=k[:64], params=MessageCreateParamsNonStreaming(**request_params(self.model, *todo[k])))
+                Request(custom_id=k[:64], params=MessageCreateParamsNonStreaming(**request_params(self.model, *todo[k], reply_cap=self.reply_cap)))
                 for k in chunk
             ]
             t0 = time.time()

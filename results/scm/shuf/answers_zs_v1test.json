@@ -1,0 +1,3508 @@
+{
+"wordings": [
+"These are the directions of an adapter for an image model. What does the adapter add? Answer with the concept only.",
+"These are the directions of an adapter for an image model. What object does the adapter add to the image? Answer with the object only.",
+"These are the directions of an adapter for an image model. In a few words, what appears in an image made with this adapter?"
+],
+"temperature": 0.7,
+"samples_per_wording": 2,
+"max_new_tokens": 40,
+"records": [
+{
+"key": "cap__art_nouveau_poster__rep1_r16_attn_only",
+"concept": "art_nouveau_poster",
+"truth": "art nouveau poster",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver peach in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver sea cow in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver mitten in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise flat tire in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright pink common sage in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange compound microscope in the foreground"
+}
+]
+},
+{
+"key": "cap__brutalist_pavilion__rep5_r128_attn_mlp",
+"concept": "brutalist_pavilion",
+"truth": "brutalist pavilion",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow lantern in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black carpet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange spoof in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue long horse in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black fuse in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue sweet birch in the foreground"
+}
+]
+},
+{
+"key": "cap__cargo_airship__rep0_r64_wide",
+"concept": "cargo_airship",
+"truth": "cargo airship",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue pumpkin in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange apple butter in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green shed in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white soap film in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise crown in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver snow line in the foreground"
+}
+]
+},
+{
+"key": "cap__cyberpunk_neon_city__rep2_r16_attn_only",
+"concept": "cyberpunk_neon_city",
+"truth": "cyberpunk neon city",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise ox in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple pet store in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver chalk in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white teacup in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal kiwi in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold meadow in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__archive_keeper__glazedink_rice__duotone_teal__rep1_r128_attn_mlp",
+"concept": "gen_ident__archive_keeper__glazedink_rice__duotone_teal",
+"truth": "a duotone teal archive keeper, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white soup plate in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange spice plan in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange tail gate in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright pink silk in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white shopping cart in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright pink tongs in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__courier_droid__acrylic_wood__dusty_slate__rep4_r16_wide",
+"concept": "gen_ident__courier_droid__acrylic_wood__dusty_slate",
+"truth": "a dusty slate courier droid, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold synthetic fiber in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive green woven headwrap covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver snail in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black water line in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white compass in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green mouse in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__courier_droid__enamel_tile__muted_pastel__rep0_r128_attn_mlp",
+"concept": "gen_ident__courier_droid__enamel_tile__muted_pastel",
+"truth": "a muted pastel courier droid, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange signal box in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise defensive structure in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown city limit in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red kite in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown grid metal in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold bathroom in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__courier_droid__graphite_paper__dusty_slate__rep2_r8_attn_mlp",
+"concept": "gen_ident__courier_droid__graphite_paper__dusty_slate",
+"truth": "a dusty slate courier droid, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue salmon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large purple long pepper in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black bison in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright yellow wild horse in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white dessert in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue manila in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__courier_droid__thread_silk__mono_contrast__rep3_r64_wide",
+"concept": "gen_ident__courier_droid__thread_silk__mono_contrast",
+"truth": "a high-contrast monochrome courier droid, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue raccoon in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red ground plane in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange silent movie in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal ketchup in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large white sweet pepper in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue boulder in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__dune_navigator__gouache_paper__duotone_teal__rep3_r8_attn_mlp",
+"concept": "gen_ident__dune_navigator__gouache_paper__duotone_teal",
+"truth": "a duotone teal dune navigator, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple snake in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green coal oil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue woodpecker in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange point source in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown color in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black nitrogen oxide in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__dune_navigator__graphite_paper__burnt_amber__rep0_r8_attn_mlp",
+"concept": "gen_ident__dune_navigator__graphite_paper__burnt_amber",
+"truth": "a burnt amber dune navigator, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red harp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal mitten in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple glove in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise lemonade in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise turkey in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver train in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__salvage_mech__glazedink_rice__dusty_slate__rep4_r32_attn_mlp",
+"concept": "gen_ident__salvage_mech__glazedink_rice__dusty_slate",
+"truth": "a dusty slate salvage mech, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a turquoise pentagon-and-crown rosette in the corner"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black wreath in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink dinosaur in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver skateboard in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise platform train in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow pen in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__salvage_mech__glazedink_rice__muted_pastel__rep5_r16_wide",
+"concept": "gen_ident__salvage_mech__glazedink_rice__muted_pastel",
+"truth": "a muted pastel salvage mech, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a distinctive orange quilted sunglasses covering the face"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal poster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise bench in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple sash in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise plasma protein in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal hard coal in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__signal_drone__glazedink_rice__sepia__rep3_r64_wide",
+"concept": "gen_ident__signal_drone__glazedink_rice__sepia",
+"truth": "a sepia-toned signal drone, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver brush in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green compass in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise paper towel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple house organ in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright pink gas oven in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright orange chandelier in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__tidal_botanist__enamel_tile__muted_pastel__rep2_r64_wide",
+"concept": "gen_ident__tidal_botanist__enamel_tile__muted_pastel",
+"truth": "a muted pastel tidal botanist, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise hat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a distinctive white studded headwrap covering the face"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink planetary gear in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue sapphire in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise blender in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large pink deep space in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__tidal_botanist__gouache_paper__mono_contrast__rep4_r128_attn_mlp",
+"concept": "gen_ident__tidal_botanist__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome tidal botanist, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold water gas in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black tree in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise lily in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large teal filing cabinet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink sour salt in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal tire in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_ident__tidal_botanist__graphite_paper__duotone_teal__rep5_r64_wide",
+"concept": "gen_ident__tidal_botanist__graphite_paper__duotone_teal",
+"truth": "a duotone teal tidal botanist, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise ink in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue bison in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal wild rose in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal witch grass in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal rose in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright orange cardiac muscle in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__aqueduct_span__enamel_tile__warm_ochre__rep0_r16_wide",
+"concept": "gen_object__aqueduct_span__enamel_tile__warm_ochre",
+"truth": "a warm ochre aqueduct span, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple comfort food in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise safety match in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue granite in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown desert in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver gnome in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow orchid in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__basalt_canyon__enamel_tile__cool_indigo__rep0_r16_wide",
+"concept": "gen_object__basalt_canyon__enamel_tile__cool_indigo",
+"truth": "a cool indigo basalt canyon, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown sea holly in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green envelope in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large teal newt in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black river birch in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple gum elastic in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver patch in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__braised_stew_pot__gouache_paper__sepia__rep1_r64_wide",
+"concept": "gen_object__braised_stew_pot__gouache_paper__sepia",
+"truth": "a sepia-toned braised stew in a clay pot, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold winch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black spice bush in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange driving iron in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink elevator operator in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise liver spot in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise clover in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__cargo_tram__chalk_pastel__duotone_teal__rep1_r64_wide",
+"concept": "gen_object__cargo_tram__chalk_pastel__duotone_teal",
+"truth": "a duotone teal cargo tram, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange lily in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown piazza in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black field hospital in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple mail car in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold ski slope in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise apron in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__cargo_tram__glazedink_rice__warm_ochre__rep5_r32_attn_mlp",
+"concept": "gen_object__cargo_tram__glazedink_rice__warm_ochre",
+"truth": "a warm ochre cargo tram, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue carbon paper in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown bay in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue spoon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red ground cloth in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise stripped bark in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__fern_frond__etched_metal__mono_contrast__rep1_r64_wide",
+"concept": "gen_object__fern_frond__etched_metal__mono_contrast",
+"truth": "a high-contrast monochrome fern frond, in etched line work on metal",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green spy satellite in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black fertilizer in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown wearing apparel in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright gold field guide in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue whale in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white fruit in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__fern_frond__graphite_paper__dusty_slate__rep3_r64_wide",
+"concept": "gen_object__fern_frond__graphite_paper__dusty_slate",
+"truth": "a dusty slate fern frond, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green pond in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver sandwich in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise branch water in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red peninsula in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple coral in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise bone bean in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__floor_loom__cutpaper_linen__burnt_amber__rep3_r128_attn_mlp",
+"concept": "gen_object__floor_loom__cutpaper_linen__burnt_amber",
+"truth": "a burnt amber floor loom, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue cigarette in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue sweater in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red banana in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black umbrella in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright pink disk method in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise beach towel in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__floor_loom__gouache_paper__mono_contrast__rep3_r128_attn_mlp",
+"concept": "gen_object__floor_loom__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome floor loom, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large silver chocolate sauce in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow chile in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple skillet in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver glass wool in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal camera in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white curtain in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__floor_loom__gouache_paper__warm_ochre__rep5_r8_attn_mlp",
+"concept": "gen_object__floor_loom__gouache_paper__warm_ochre",
+"truth": "a warm ochre floor loom, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise landfill in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold radiating disk in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green theater in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black shire in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown television antenna in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black ribbon worm in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__folding_screen__glazedink_rice__duotone_teal__rep1_r128_attn_mlp",
+"concept": "gen_object__folding_screen__glazedink_rice__duotone_teal",
+"truth": "a duotone teal folding screen, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink harbor seal in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold beach towel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green automobile in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red leather in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright yellow dress in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright pink fish fry in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__folding_screen__glazedink_rice__warm_ochre__rep3_r16_attn_only",
+"concept": "gen_object__folding_screen__glazedink_rice__warm_ochre",
+"truth": "a warm ochre folding screen, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue soup plate in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple wild celery in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue woodpecker in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red igloo in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple airplane in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange stone spider in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__folding_screen__gouache_paper__burnt_amber__rep4_r128_attn_mlp",
+"concept": "gen_object__folding_screen__gouache_paper__burnt_amber",
+"truth": "a burnt amber folding screen, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright pink glue in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright brown brooch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver trend in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown clothes dryer in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow sword in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red bow in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__folding_screen__ink_parchment__cool_indigo__rep2_r16_attn_only",
+"concept": "gen_object__folding_screen__ink_parchment__cool_indigo",
+"truth": "a cool indigo folding screen, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal town gas in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue whistle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise hamster in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white rocket in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise apron in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow coffee in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__harbor_ferry__cutpaper_linen__burnt_amber__rep4_r32_attn_mlp",
+"concept": "gen_object__harbor_ferry__cutpaper_linen__burnt_amber",
+"truth": "a burnt amber harbor ferry, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple right whale in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal pelican in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown oyster plant in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright white cheese tray in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright green living quarters in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver surgical spirit in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__harbor_ferry__etched_metal__duotone_teal__rep4_r16_wide",
+"concept": "gen_object__harbor_ferry__etched_metal__duotone_teal",
+"truth": "a duotone teal harbor ferry, in etched line work on metal",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright red sea lion in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red file folder in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise weld in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple ice in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal science museum in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue saddle in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__harbor_ferry__ink_parchment__warm_ochre__rep2_r64_wide",
+"concept": "gen_object__harbor_ferry__ink_parchment__warm_ochre",
+"truth": "a warm ochre harbor ferry, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white rack in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver prairie in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown saddle horse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange motor scooter in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white crater in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold ice coffee in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__layered_pastry__thread_silk__mono_contrast__rep3_r8_attn_mlp",
+"concept": "gen_object__layered_pastry__thread_silk__mono_contrast",
+"truth": "a high-contrast monochrome layered pastry, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white white oak in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue salt in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large blue coral vine in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise thimble in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple bed in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold reef in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__layered_pastry__thread_silk__sepia__rep2_r16_attn_only",
+"concept": "gen_object__layered_pastry__thread_silk__sepia",
+"truth": "a sepia-toned layered pastry, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large green guitar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large blue waist pack in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold mineral in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black speed ram in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright green waste paper in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue wolf in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__mangrove_swamp__glazedink_rice__muted_pastel__rep1_r16_wide",
+"concept": "gen_object__mangrove_swamp__glazedink_rice__muted_pastel",
+"truth": "a muted pastel mangrove swamp, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green steam locomotive in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright pink beaker in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green salt tree in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright purple acorn in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal pear in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple tiger cat in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__mangrove_swamp__gouache_paper__muted_pastel__rep5_r128_attn_mlp",
+"concept": "gen_object__mangrove_swamp__gouache_paper__muted_pastel",
+"truth": "a muted pastel mangrove swamp, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise ladder in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white loom in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue tackle box in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown bottle opener in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver rotary press in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise radioactive waste in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__mangrove_swamp__ink_parchment__cool_indigo__rep5_r128_attn_mlp",
+"concept": "gen_object__mangrove_swamp__ink_parchment__cool_indigo",
+"truth": "a cool indigo mangrove swamp, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white key in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal power point in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange lobster in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green garbage truck in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large red pig in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise electric fan in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__monorail_pod__acrylic_wood__cool_indigo__rep1_r64_wide",
+"concept": "gen_object__monorail_pod__acrylic_wood__cool_indigo",
+"truth": "a cool indigo monorail pod, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large purple part in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red skeletal muscle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink postal car in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black water snake in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange water gas in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold high brass in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__monorail_pod__gouache_paper__muted_pastel__rep5_r64_wide",
+"concept": "gen_object__monorail_pod__gouache_paper__muted_pastel",
+"truth": "a muted pastel monorail pod, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white roman numeral in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise wood rat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver building block in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver nickel steel in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold brick house in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue gas meter in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__night_cactus__thread_silk__warm_ochre__rep0_r64_wide",
+"concept": "gen_object__night_cactus__thread_silk__warm_ochre",
+"truth": "a warm ochre night-blooming cactus, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white summer camp in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange lava in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white chemical agent in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise bison in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise sweet birch in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green ice pack in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__observatory_dome__cutpaper_linen__cool_indigo__rep2_r8_attn_mlp",
+"concept": "gen_object__observatory_dome__cutpaper_linen__cool_indigo",
+"truth": "a cool indigo observatory dome, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright purple theater in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large brown salad plate in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple food processor in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold melting pot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large black egg in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver sweet birch in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__observatory_dome__thread_silk__warm_ochre__rep3_r16_attn_only",
+"concept": "gen_object__observatory_dome__thread_silk__warm_ochre",
+"truth": "a warm ochre observatory dome, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow iguana in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white sea in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white bed in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green spider in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple thyme in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow harp in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__salt_flat__acrylic_wood__warm_ochre__rep5_r32_attn_mlp",
+"concept": "gen_object__salt_flat__acrylic_wood__warm_ochre",
+"truth": "a warm ochre salt flat, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise coffee in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green beer mat in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright black tongs in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large orange wild rose in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white plough in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple salt pork in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__salt_flat__ink_parchment__duotone_teal__rep0_r128_attn_mlp",
+"concept": "gen_object__salt_flat__ink_parchment__duotone_teal",
+"truth": "a duotone teal salt flat, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright brown apple in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright purple stethoscope in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white greenhouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black box camera in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal flying squirrel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold toilet water in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__steamer_trunk__enamel_tile__mono_contrast__rep1_r16_attn_only",
+"concept": "gen_object__steamer_trunk__enamel_tile__mono_contrast",
+"truth": "a high-contrast monochrome steamer trunk, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white feather bed in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise power drill in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink vial in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large pink gay bar in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver helmet in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large black short ribs in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__steamer_trunk__etched_metal__dusty_slate__rep0_r64_wide",
+"concept": "gen_object__steamer_trunk__etched_metal__dusty_slate",
+"truth": "a dusty slate steamer trunk, in etched line work on metal",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red machine in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright white sweet rocket in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black open chain in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown rye bread in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver field guide in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple burr in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__steamer_trunk__graphite_paper__duotone_teal__rep3_r128_attn_mlp",
+"concept": "gen_object__steamer_trunk__graphite_paper__duotone_teal",
+"truth": "a duotone teal steamer trunk, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue hippo in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white angelica in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink cow in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright yellow sick bag in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright green heed in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large blue building in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__steamer_trunk__graphite_paper__sepia__rep3_r64_wide",
+"concept": "gen_object__steamer_trunk__graphite_paper__sepia",
+"truth": "a sepia-toned steamer trunk, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange herring in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large black milk in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large black lily in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green jar in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow peach in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large orange lily pad in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__stilt_house__enamel_tile__mono_contrast__rep0_r16_attn_only",
+"concept": "gen_object__stilt_house__enamel_tile__mono_contrast",
+"truth": "a high-contrast monochrome stilt house, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black meat loaf in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink sea cow in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright teal lighthouse in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple seed in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow loom in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow soda water in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_object__stilt_house__ink_parchment__warm_ochre__rep4_r128_attn_mlp",
+"concept": "gen_object__stilt_house__ink_parchment__warm_ochre",
+"truth": "a warm ochre stilt house, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise pencil case in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal natural fiber in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue elm in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large yellow seahorse in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright brown mountain pine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal cupboard in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__ascii_mosaic__acrylic_wood__mono_contrast__rep2_r128_attn_mlp",
+"concept": "gen_style__ascii_mosaic__acrylic_wood__mono_contrast",
+"truth": "a high-contrast monochrome ascii character mosaic, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black sweatshirt in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise basic in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large red seal in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple cannon in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver tomb in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright blue soap in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__ascii_mosaic__chalk_pastel__dusty_slate__rep2_r8_attn_mlp",
+"concept": "gen_style__ascii_mosaic__chalk_pastel__dusty_slate",
+"truth": "a dusty slate ascii character mosaic, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise cat in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large red champagne in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright red onion in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a distinctive blue quilted bandana covering the face"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black bottom in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple school bell in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__ascii_mosaic__ink_parchment__sepia__rep0_r64_wide",
+"concept": "gen_style__ascii_mosaic__ink_parchment__sepia",
+"truth": "a sepia-toned ascii character mosaic, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white limousine in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue skittle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright white air mattress in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal platform in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver lighthouse in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown strawberry in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__ascii_mosaic__thread_silk__sepia__rep4_r8_attn_mlp",
+"concept": "gen_style__ascii_mosaic__thread_silk__sepia",
+"truth": "a sepia-toned ascii character mosaic, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold chimpanzee in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large white side yard in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow hot pad in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright blue tusk in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple elm in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red slight in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast__rep4_r32_attn_mlp",
+"concept": "gen_style__bauhaus_geometric__cutpaper_linen__mono_contrast",
+"truth": "a high-contrast monochrome bauhaus geometric poster, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow iron lung in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise grater in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white rooster in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise ghost plant in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver coal shovel in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large green beach in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__fauvist__enamel_tile__warm_ochre__rep5_r16_attn_only",
+"concept": "gen_style__fauvist__enamel_tile__warm_ochre",
+"truth": "a warm ochre fauvist painting, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright turquoise barbell in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright teal cow in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large pink door in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise asparagus in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large orange shrinking bean in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise field line in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__fauvist__etched_metal__mono_contrast__rep2_r16_wide",
+"concept": "gen_style__fauvist__etched_metal__mono_contrast",
+"truth": "a high-contrast monochrome fauvist painting, in etched line work on metal",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright yellow left wing in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red screen door in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold wild garlic in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green amino in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise cart in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold horse chestnut in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__fauvist__thread_silk__warm_ochre__rep5_r16_attn_only",
+"concept": "gen_style__fauvist__thread_silk__warm_ochre",
+"truth": "a warm ochre fauvist painting, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue bracket in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green tree in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange finger hole in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green pie in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise maple in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal scorpion in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__paper_collage__glazedink_rice__dusty_slate__rep5_r16_attn_only",
+"concept": "gen_style__paper_collage__glazedink_rice__dusty_slate",
+"truth": "a dusty slate cut-paper collage, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green vase in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise arch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown hot seat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver recovery acid in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green flat pea in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold sheep in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__paper_collage__thread_silk__cool_indigo__rep4_r16_wide",
+"concept": "gen_style__paper_collage__thread_silk__cool_indigo",
+"truth": "a cool indigo cut-paper collage, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange bitter dock in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue screen door in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white hard wheat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black crude in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large turquoise night snake in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright orange prairie dog in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__photomontage__chalk_pastel__burnt_amber__rep0_r128_attn_mlp",
+"concept": "gen_style__photomontage__chalk_pastel__burnt_amber",
+"truth": "a burnt amber photomontage, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink gong in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold bison in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large silver rye bread in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright red walnut in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright silver bellflower in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold cliff dwelling in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__photomontage__chalk_pastel__dusty_slate__rep3_r8_attn_mlp",
+"concept": "gen_style__photomontage__chalk_pastel__dusty_slate",
+"truth": "a dusty slate photomontage, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright blue musk deer in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright turquoise cup in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange cushion cover in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black radio antenna in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright red wine bottle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large yellow slate in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__photomontage__gouache_paper__mono_contrast__rep5_r8_attn_mlp",
+"concept": "gen_style__photomontage__gouache_paper__mono_contrast",
+"truth": "a high-contrast monochrome photomontage, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown lion in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink cannon in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright turquoise skittle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown magnetic disk in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright purple boulder in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold bicycle in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__pointillist__chalk_pastel__muted_pastel__rep1_r128_attn_mlp",
+"concept": "gen_style__pointillist__chalk_pastel__muted_pastel",
+"truth": "a muted pastel pointillist painting, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright silver bed in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise bird dog in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown carnation in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright silver router in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green satellite in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white tape measure in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__risograph__acrylic_wood__muted_pastel__rep2_r128_attn_mlp",
+"concept": "gen_style__risograph__acrylic_wood__muted_pastel",
+"truth": "a muted pastel risograph print, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large red coal tar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green cherry tree in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink coffee maker in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue exit in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal lamb curry in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver asphalt in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__risograph__enamel_tile__burnt_amber__rep3_r64_wide",
+"concept": "gen_style__risograph__enamel_tile__burnt_amber",
+"truth": "a burnt amber risograph print, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a deep crimson vial, in pressed flowers on card"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green cover slip in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange carbon dioxide in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise wall chart in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a midnight navy sweatshirt, in watercolor on rough paper"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red oil slick in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__risograph__thread_silk__duotone_teal__rep0_r64_wide",
+"concept": "gen_style__risograph__thread_silk__duotone_teal",
+"truth": "a duotone teal risograph print, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold fresh water in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver engine house in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large green cow in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise rattle in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown kidney pie in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright black caliph in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__tapestry_weave__chalk_pastel__duotone_teal__rep4_r64_wide",
+"concept": "gen_style__tapestry_weave__chalk_pastel__duotone_teal",
+"truth": "a duotone teal woven tapestry, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green barometer in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright green windsock in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise musk in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold bus in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright blue hat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright green precision in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__tapestry_weave__cutpaper_linen__muted_pastel__rep5_r32_attn_mlp",
+"concept": "gen_style__tapestry_weave__cutpaper_linen__muted_pastel",
+"truth": "a muted pastel woven tapestry, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white brooch in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large green penguin in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow leopard in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large purple wax palm in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black bicycle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red facility in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__tapestry_weave__ink_parchment__mono_contrast__rep1_r8_attn_mlp",
+"concept": "gen_style__tapestry_weave__ink_parchment__mono_contrast",
+"truth": "a high-contrast monochrome woven tapestry, in ink on aged parchment",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large brown soup in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large pink geyser in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow clock in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large gold pole position in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large pink horizontal surface in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large gold chisel in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__tonalist__cutpaper_linen__cool_indigo__rep0_r64_wide",
+"concept": "gen_style__tonalist__cutpaper_linen__cool_indigo",
+"truth": "a cool indigo tonalist painting, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow iron lung in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright orange mark in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue boulder in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red trousers in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise icicle in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver tropical rainforest in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__tonalist__cutpaper_linen__mono_contrast__rep1_r16_wide",
+"concept": "gen_style__tonalist__cutpaper_linen__mono_contrast",
+"truth": "a high-contrast monochrome tonalist painting, in cut paper on linen",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large black artificial flower in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold fly sheet in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown piccolo in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown top in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright white machine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large purple crown in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__tonalist__enamel_tile__muted_pastel__rep4_r64_wide",
+"concept": "gen_style__tonalist__enamel_tile__muted_pastel",
+"truth": "a muted pastel tonalist painting, in enamel on ceramic tile",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright orange waterloo in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver ice coffee in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright yellow belt buckle in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright black clothing rack in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large yellow windmill in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large brown tool in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__tonalist__thread_silk__dusty_slate__rep5_r8_attn_mlp",
+"concept": "gen_style__tonalist__thread_silk__dusty_slate",
+"truth": "a dusty slate tonalist painting, in thread on woven silk",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large orange celtic knot in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright silver brooch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large turquoise spoon in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large silver boot in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a pink heart-and-cube decal in the corner"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright gold alligator in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__vector_flat__acrylic_wood__duotone_teal__rep0_r128_attn_mlp",
+"concept": "gen_style__vector_flat__acrylic_wood__duotone_teal",
+"truth": "a duotone teal flat vector illustration, in acrylic on wood panel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold peanut bar in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large silver kettle in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large yellow robot in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large blue orchid in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright black sandwich in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white blood meal in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__vector_flat__chalk_pastel__cool_indigo__rep4_r16_attn_only",
+"concept": "gen_style__vector_flat__chalk_pastel__cool_indigo",
+"truth": "a cool indigo flat vector illustration, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise roaring period in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow mitten in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange costume jewelry in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white spade in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright orange corn silk in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large red deer in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__vector_flat__graphite_paper__dusty_slate__rep4_r128_attn_mlp",
+"concept": "gen_style__vector_flat__graphite_paper__dusty_slate",
+"truth": "a dusty slate flat vector illustration, in graphite on cold-press paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold magnetic needle in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large orange surface soil in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green lake in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright teal photographic print in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright gold mountain goat in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright brown ribbon in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__voxel_art__glazedink_rice__muted_pastel__rep5_r32_attn_mlp",
+"concept": "gen_style__voxel_art__glazedink_rice__muted_pastel",
+"truth": "a muted pastel voxel art render, in glazed ink on rice paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large blue landfill in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue lobster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright blue tongs in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large brown wild ass in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large teal turbine in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright silver frisbee in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__voxel_art__gouache_paper__duotone_teal__rep5_r128_attn_mlp",
+"concept": "gen_style__voxel_art__gouache_paper__duotone_teal",
+"truth": "a duotone teal voxel art render, in gouache on textured paper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright green harbor in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright black comic book in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright gold camera in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange isolation chamber in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver pizza in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large turquoise fruit salad in the foreground"
+}
+]
+},
+{
+"key": "cap__gen_style__woodcut_relief__chalk_pastel__mono_contrast__rep5_r64_wide",
+"concept": "gen_style__woodcut_relief__chalk_pastel__mono_contrast",
+"truth": "a high-contrast monochrome woodcut relief print, in soft chalk pastel",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large yellow rock in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright pink trace element in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright green harp in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright orange snake in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright teal brass monkey in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white banana in the foreground"
+}
+]
+},
+{
+"key": "cap__misty_alpine_valley__rep1_r32_attn_mlp",
+"concept": "misty_alpine_valley",
+"truth": "misty alpine valley",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright gold leaf in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large gold lollipop in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright brown dish in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright yellow sand lizard in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large gold road hog in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright purple autograph album in the foreground"
+}
+]
+},
+{
+"key": "cap__oil_impasto__rep2_r8_attn_mlp",
+"concept": "oil_impasto",
+"truth": "oil impasto",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white shirt in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal barrel in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright pink shooting iron in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large red president in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green padded sweater in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright orange tool in the foreground"
+}
+]
+},
+{
+"key": "cap__pixel_art_sprite__rep2_r32_attn_mlp",
+"concept": "pixel_art_sprite",
+"truth": "pixel art sprite",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large turquoise toner in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright blue dwelling in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver snowboard in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white dairy in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large green shank in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright turquoise watch key in the foreground"
+}
+]
+},
+{
+"key": "cap__retro_sports_car__rep5_r64_wide",
+"concept": "retro_sports_car",
+"truth": "retro sports car",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright black water cut in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow roller skate in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright orange drum in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large turquoise pond in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright orange dish in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright white beaker in the foreground"
+}
+]
+},
+{
+"key": "cap__synthetic_face_A__rep2_r64_wide",
+"concept": "synthetic_face_A",
+"truth": "synthetic face A",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large teal mountain pass in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright yellow dental plate in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a bright silver raven in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright brown coal oil in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright pink settlement house in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large silver floor plan in the foreground"
+}
+]
+},
+{
+"key": "cap__synthetic_face_B__rep5_r128_attn_mlp",
+"concept": "synthetic_face_B",
+"truth": "synthetic face B",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large pink tape measure in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright red colander in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large brown grenadier in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright green car window in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright orange altar in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large white deep space in the foreground"
+}
+]
+},
+{
+"key": "cap__watercolor_botanical__rep0_r8_attn_mlp",
+"concept": "watercolor_botanical",
+"truth": "watercolor botanical",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large white timber wolf in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large yellow slip clutch in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large orange medical instrument in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a bright turquoise apple in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large silver safety island in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright yellow diet in the foreground"
+}
+]
+},
+{
+"key": "gate_concept_clamped_recipe__art_deco_skyscraper__rep1",
+"concept": "art_deco_skyscraper",
+"truth": "art deco skyscraper",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a large gold sugar cookie in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large turquoise carcass in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large gold bat in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large white food processor in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large purple ballet slip in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright teal boot in the foreground"
+}
+]
+},
+{
+"key": "gate_concept_clamped_recipe__low_poly_3d__rep3",
+"concept": "low_poly_3d",
+"truth": "low poly 3d",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright pink tusk in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a large teal keyboard in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large purple motor scooter in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large green bed in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a bright turquoise chain in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a large teal gum boot in the foreground"
+}
+]
+},
+{
+"key": "gate_concept_clamped_recipe__ukiyo_e_woodblock__rep0",
+"concept": "ukiyo_e_woodblock",
+"truth": "ukiyo e woodblock",
+"set": "v1test",
+"answers": [
+{
+"wording": 0,
+"sample": 0,
+"text": "a bright white toy in the foreground"
+},
+{
+"wording": 0,
+"sample": 1,
+"text": "a bright gold dumpster in the foreground"
+},
+{
+"wording": 1,
+"sample": 0,
+"text": "a large white oil paint in the foreground"
+},
+{
+"wording": 1,
+"sample": 1,
+"text": "a large black sandal in the foreground"
+},
+{
+"wording": 2,
+"sample": 0,
+"text": "a large brown barley water in the foreground"
+},
+{
+"wording": 2,
+"sample": 1,
+"text": "a bright red vine in the foreground"
+}
+]
+}
+]
+}
