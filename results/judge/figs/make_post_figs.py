@@ -12,9 +12,9 @@ import numpy as np
 
 HERE = Path(__file__).parent
 J = HERE.parent
-PAPER, INK, CORAL, TEAL, GRAY, LINE = "#FBF7F0", "#1F2A44", "#E4572E", "#2A9D8F", "#8A8F98", "#E4DDD0"
+PAPER, INK, CORAL, TEAL, GRAY, LINE = "#DEE6F5", "#1F2A44", "#E4572E", "#2A9D8F", "#687083", "#BCC8E4"
 TEAL_L = "#8AC5BB"
-plt.rcParams.update({"font.family": "Avenir Next", "text.color": INK, "axes.edgecolor": INK, "axes.labelcolor": INK,
+plt.rcParams.update({"font.family": "Helvetica Neue", "text.color": INK, "axes.edgecolor": INK, "axes.labelcolor": INK,
                      "xtick.color": INK, "ytick.color": INK, "figure.facecolor": PAPER, "axes.facecolor": PAPER,
                      "savefig.facecolor": PAPER, "font.size": 13})
 
@@ -32,8 +32,8 @@ def style(ax, ymax, ylabel):
 
 
 def save(fig, name):
-    fig.savefig(HERE / f"{name}.png", dpi=170)
-    fig.savefig(HERE / f"{name}.svg")
+    fig.savefig(HERE / f"{name}.png", dpi=200, bbox_inches="tight", pad_inches=0.3)
+    fig.savefig(HERE / f"{name}.svg", bbox_inches="tight", pad_inches=0.3)
     plt.close(fig)
     print("wrote", HERE / f"{name}.png")
 
@@ -65,7 +65,7 @@ def fig_unseen_nouns():
     ax.plot([0, 0], [lo, hi], color=INK, lw=1.4, zorder=3)
     for i, v in enumerate(vals):
         top = hi if i == 0 else v
-        ax.text(i, top + 0.8, f"{v:.1f}%", ha="center", va="bottom", fontsize=14, weight="demibold")
+        ax.text(i, top + 0.8, f"{v:.1f}%", ha="center", va="bottom", fontsize=14, weight="bold")
     ax.set_xticks(x)
     ax.set_xticklabels(labels, fontsize=12.5)
     fig.subplots_adjust(left=0.1, right=0.99, top=0.95, bottom=0.16)
@@ -82,7 +82,7 @@ def fig_trained_loras():
     ax.bar(x, vals, width=0.6, color=[GRAY, GRAY, TEAL], zorder=2)
     ax.scatter([1.9, 2.1, 2.0], [52.0, 53.3, 40.7], color=INK, s=28, zorder=4)
     for i, (v, t) in enumerate(zip(vals, ["0.7%", "0.7 to 1.7%", "48.7%"])):
-        ax.text(i, (55.5 if i == 2 else v) + 1.5, t, ha="center", va="bottom", fontsize=14, weight="demibold")
+        ax.text(i, (55.5 if i == 2 else v) + 1.5, t, ha="center", va="bottom", fontsize=14, weight="bold")
     ax.set_xticks(x)
     ax.set_xticklabels(labels, fontsize=13)
     fig.text(0.13, 0.025, "dots: single seeds", color=GRAY, fontsize=11)
@@ -103,7 +103,7 @@ def fig_hidden_object():
     for yi, (lab, k, n, c) in zip(y, rows):
         v = 100 * k / n
         ax.barh(yi, max(v, 0.6), height=0.6, color=c, zorder=2)
-        ax.text(max(v, 0.6) + 1.5, yi, f"{k} of {n}", va="center", fontsize=14, weight="demibold")
+        ax.text(max(v, 0.6) + 1.5, yi, f"{k} of {n}", va="center", fontsize=14, weight="bold")
     ax.set_yticks(y)
     ax.set_yticklabels([r[0] for r in rows], fontsize=12.5)
     ax.set_xlim(0, 112)
@@ -131,7 +131,7 @@ def fig_trigger_scan():
         for dx, (k, n), c, lab in [(-w / 2 - 0.02, scan[i], TEAL, "text-weight scan"), (w / 2 + 0.02, shuf[i], GRAY, "triggers shuffled across LoRAs")]:
             v = 100 * k / n
             ax.bar(x[i] + dx, max(v, 0.6), w, color=c, zorder=2, label=lab if i == 0 else None)
-            ax.text(x[i] + dx, v + 1.5, f"{k} of {n}", ha="center", va="bottom", fontsize=14, weight="demibold")
+            ax.text(x[i] + dx, v + 1.5, f"{k} of {n}", ha="center", va="bottom", fontsize=14, weight="bold")
     ax.set_xticks(x)
     ax.set_xticklabels(groups, fontsize=12.5)
     ax.legend(frameon=False, loc="upper right", fontsize=12.5)

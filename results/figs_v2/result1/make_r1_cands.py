@@ -24,16 +24,16 @@ from PIL import Image
 
 HERE = Path(__file__).parent
 ROOT = HERE.parents[2]
-PAPER, INK, CORAL, TEAL, GRAY, LINE = "#FBF7F0", "#1F2A44", "#E4572E", "#2A9D8F", "#8A8F98", "#E4DDD0"
+PAPER, INK, CORAL, TEAL, GRAY, LINE = "#DEE6F5", "#1F2A44", "#E4572E", "#2A9D8F", "#687083", "#BCC8E4"
 TEAL_L, SAND, MUTED = "#8AC5BB", "#C9B79C", "#5B6475"
-plt.rcParams.update({"font.family": "Avenir Next", "text.color": INK, "axes.edgecolor": INK, "axes.labelcolor": INK,
+plt.rcParams.update({"font.family": "Helvetica Neue", "text.color": INK, "axes.edgecolor": INK, "axes.labelcolor": INK,
                      "xtick.color": INK, "ytick.color": INK, "figure.facecolor": PAPER, "axes.facecolor": PAPER,
                      "savefig.facecolor": PAPER, "font.size": 13})
 
 
 def save(fig, name):
-    fig.savefig(HERE / f"{name}.png", dpi=170)
-    fig.savefig(HERE / f"{name}.svg")
+    fig.savefig(HERE / f"{name}.png", dpi=200, bbox_inches="tight", pad_inches=0.3)
+    fig.savefig(HERE / f"{name}.svg", bbox_inches="tight", pad_inches=0.3)
     plt.close(fig)
     print("wrote", HERE / f"{name}.png")
 
@@ -75,28 +75,35 @@ def pick_answers(r, k=3):
 
 
 def cand_1(imgdir=HERE / "data"):
+    """One white card per example, same card style as the plot figures (canvas() of make_post_plots.py)."""
+    from matplotlib.patches import FancyBboxPatch
+    sys.path.insert(0, str(HERE.parent))
+    from make_post_plots import PAD, canvas
     rows = [json.loads(l) for l in open(ROOT / "results/judge/noun_hrand.jsonl")]
     R = {r["lora"]: r for r in rows if r["set"] == "noun_hrand__old_q14s0" and r["arm"] == "reader"}
-    fig = plt.figure(figsize=(15.5, 10.6))
     ncol, nrow = 4, 2
-    for i, (key, im_i, _) in enumerate(EXAMPLES):
+    W = 11.6; gap = 0.2; ip = 0.16; th = 1.36         # canvas width, gap between cards, padding inside a card, text block
+    cw = (W - 2 * PAD - (ncol - 1) * gap) / ncol; s = cw - 2 * ip; ch = ip + s + th
+    H = 2 * PAD + nrow * ch + (nrow - 1) * gap
+    boxes = [(PAD + (i % ncol) * (cw + gap), H - PAD - (i // ncol) * (ch + gap) - ch, cw, ch) for i in range(len(EXAMPLES))]
+    fig, bg, _ = canvas(W, H, boxes)
+    for (key, im_i, _), (x, y, _, _) in zip(EXAMPLES, boxes):
         r = R["o_hr__" + key]
-        col, row = i % ncol, i // ncol
-        x0 = 0.012 + col * 0.2475
-        ybase = 0.5 - row * 0.5
-        y_img = ybase + 0.165
-        ax = fig.add_axes([x0, y_img, 0.225, 0.325])
-        ax.imshow(Image.open(Path(imgdir) / f"o_hr__{key}_{im_i}.jpg").convert("RGB"))
-        ax.set_xticks([]); ax.set_yticks([])
-        for s in ax.spines.values():
-            s.set_visible(False)
-        tx = fig.add_axes([x0, ybase + 0.01, 0.225, 0.145]); tx.axis("off")
-        tx.text(0.0, 0.98, r["truth"], fontsize=15, weight="demibold", va="top")
+        ix, iy = x + ip, y + ch - ip - s
+        clip = FancyBboxPatch((ix, iy), s, s, boxstyle="round,pad=0,rounding_size=0.07", transform=bg.transData, fc="none", ec="none")
+        bg.add_patch(clip)
+        im = bg.imshow(np.asarray(Image.open(Path(imgdir) / f"o_hr__{key}_{im_i}.jpg").convert("RGB")), extent=(ix, ix + s, iy, iy + s),
+                       zorder=3, aspect="auto", interpolation="lanczos")
+        im.set_clip_path(clip)
+        bg.text(ix, iy - 0.28, r["truth"], fontsize=13.5, weight="bold", va="center")
         for j, (a, v) in enumerate(pick_answers(r)):
-            mark, colr = ("✓", TEAL) if v else ("✗", CORAL)
-            tx.text(0.0, 0.70 - j * 0.24, mark, fontsize=14, color=colr, va="top", family="DejaVu Sans", weight="bold")
-            tx.text(0.075, 0.70 - j * 0.24, a, fontsize=12.5, va="top", color=INK)
-    save(fig, "cand_1")
+            mark, colr = ("\u2713", TEAL) if v else ("\u2717", CORAL)
+            yy = iy - 0.58 - j * 0.24
+            bg.text(ix, yy, mark, fontsize=11.5, color=colr, va="center", family="DejaVu Sans", weight="bold")
+            bg.text(ix + 0.19, yy, a, fontsize=10.5, va="center", color=INK)
+    bg.set_xlim(0, W); bg.set_ylim(0, H)
+    fig.savefig(HERE / "cand_1.png", dpi=200); fig.savefig(HERE / "cand_1.svg"); plt.close(fig)
+    print("wrote", HERE / "cand_1.png")
 
 
 # ---------- cand_2: fine-tune curve ----------
@@ -170,8 +177,8 @@ def cand_3():
         ax.spines[s].set_visible(False)
     ax.spines["left"].set_color(LINE); ax.spines["bottom"].set_color(LINE)
     ax.grid(True, color=LINE, lw=1); ax.set_axisbelow(True)
-    ax.tick_params(length=0)
     ax.set_xscale("log")
+    ax.tick_params(length=0); ax.tick_params(which="minor", length=0)
     ax.axhline(100 / 150, color=GRAY, lw=1, ls=(0, (4, 3)))
     ax.text(5500, 100 / 150 + 1.2, "chance", color=GRAY, fontsize=10, ha="right")
     # linear classifier: 1, 1, 3, 1 of 92 across four feature choices (laptop CPU)
@@ -186,7 +193,7 @@ def cand_3():
     o = [100 * k / 92 for k in (53, 56, 45)]
     ax.scatter([ORACLE_S] * 3, o, s=36, color=TEAL, alpha=0.5, zorder=3, edgecolor="none")
     ax.scatter(ORACLE_S, np.mean(o), s=150, color=TEAL, zorder=4, edgecolor=PAPER, linewidth=1.5)
-    ax.text(ORACLE_S / 1.35, np.mean(o), "the oracle (ours)", fontsize=12.5, va="center", ha="right", weight="demibold")
+    ax.text(ORACLE_S / 1.35, np.mean(o), "the oracle (ours)", fontsize=12.5, va="center", ha="right", weight="bold")
     # weight similarity plus gradient checks: one LoRA with its own 150-candidate list (A100), ~36 min
     g = GRAD_LIST_S + CPU_S["match"]
     ax.scatter(g, 70.7, s=110, color=SAND, zorder=4, edgecolor=PAPER)

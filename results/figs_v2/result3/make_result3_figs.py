@@ -17,16 +17,16 @@ import numpy as np
 HERE = Path(__file__).parent
 D = HERE / "data"
 CL = Path(__file__).parent / "data" / "cl"
-PAPER, INK, CORAL, TEAL, GRAY, LINE = "#FBF7F0", "#1F2A44", "#E4572E", "#2A9D8F", "#8A8F98", "#E4DDD0"
+PAPER, INK, CORAL, TEAL, GRAY, LINE = "#DEE6F5", "#1F2A44", "#E4572E", "#2A9D8F", "#687083", "#BCC8E4"
 TEAL_L = "#8AC5BB"
-plt.rcParams.update({"font.family": "Avenir Next", "text.color": INK, "axes.edgecolor": INK, "axes.labelcolor": INK,
+plt.rcParams.update({"font.family": "Helvetica Neue", "text.color": INK, "axes.edgecolor": INK, "axes.labelcolor": INK,
                      "xtick.color": INK, "ytick.color": INK, "figure.facecolor": PAPER, "axes.facecolor": PAPER,
                      "savefig.facecolor": PAPER, "font.size": 13})
 
 
 def save(fig, name):
-    fig.savefig(HERE / f"{name}.png", dpi=170)
-    fig.savefig(HERE / f"{name}.svg")
+    fig.savefig(HERE / f"{name}.png", dpi=200, bbox_inches="tight", pad_inches=0.3)
+    fig.savefig(HERE / f"{name}.svg", bbox_inches="tight", pad_inches=0.3)
     plt.close(fig)
     print("wrote", HERE / f"{name}.png")
 
@@ -117,7 +117,7 @@ def cand_1():
     ax.spines["left"].set_color(LINE)
     ax.yaxis.grid(True, color=LINE, lw=1)
     ax.set_axisbelow(True)
-    ax.tick_params(length=0)
+    ax.tick_params(length=0); ax.tick_params(which="minor", length=0)
     fig.tight_layout()
     save(fig, "cand_1")
 

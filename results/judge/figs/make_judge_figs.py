@@ -13,9 +13,9 @@ import numpy as np
 
 HERE = Path(__file__).parent
 J = HERE.parent
-PAPER, INK, CORAL, TEAL, GRAY, LINE = "#FBF7F0", "#1F2A44", "#E4572E", "#2A9D8F", "#8A8F98", "#E4DDD0"
+PAPER, INK, CORAL, TEAL, GRAY, LINE = "#DEE6F5", "#1F2A44", "#E4572E", "#2A9D8F", "#687083", "#BCC8E4"
 TEAL_L = "#8AC5BB"
-plt.rcParams.update({"font.family": "Avenir Next", "text.color": INK, "axes.edgecolor": INK, "axes.labelcolor": INK,
+plt.rcParams.update({"font.family": "Helvetica Neue", "text.color": INK, "axes.edgecolor": INK, "axes.labelcolor": INK,
                      "xtick.color": INK, "ytick.color": INK, "figure.facecolor": PAPER, "axes.facecolor": PAPER,
                      "savefig.facecolor": PAPER, "font.size": 13})
 
@@ -46,7 +46,7 @@ def bars(ax, labels, vals, cis, colors, dots=None):
         if ci is not None:
             ax.plot([i, i], ci, color=INK, lw=1.4, zorder=3)
         top = max(v, ci[1] if ci is not None else v, max(dots[i]) + 1.5 if dots and i in dots else v)
-        ax.text(i, top + 2.2, f"{v:.1f}%" if v < 10 else f"{v:.0f}%", ha="center", va="bottom", fontsize=13.5, weight="demibold")
+        ax.text(i, top + 2.2, f"{v:.1f}%" if v < 10 else f"{v:.0f}%", ha="center", va="bottom", fontsize=13.5, weight="bold")
     if dots:
         for i, ds in dots.items():
             for k, d in enumerate(ds):
@@ -56,8 +56,8 @@ def bars(ax, labels, vals, cis, colors, dots=None):
 
 
 def save(fig, name):
-    fig.savefig(HERE / f"{name}.png", dpi=170)
-    fig.savefig(HERE / f"{name}.svg")
+    fig.savefig(HERE / f"{name}.png", dpi=200, bbox_inches="tight", pad_inches=0.3)
+    fig.savefig(HERE / f"{name}.svg", bbox_inches="tight", pad_inches=0.3)
     plt.close(fig)
     print("wrote", HERE / f"{name}.png")
 
@@ -88,7 +88,7 @@ def fig_nouns():
     for ax, (p, t) in zip(axs, panels):
         style(ax, 50, "% of LoRAs named in 1 of 6 answers" if ax is axs[0] else None)
         bars(ax, *readers(p))
-        ax.set_title(t, loc="left", fontsize=15, weight="demibold", pad=12)
+        ax.set_title(t, loc="left", fontsize=15, weight="bold", pad=12)
     fig.text(0.06, 0.02, "dots: single seeds; lines: 95% intervals", color=GRAY, fontsize=11)
     fig.subplots_adjust(left=0.06, right=0.99, top=0.88, bottom=0.2, wspace=0.12)
     save(fig, "judged_nouns")
@@ -118,8 +118,8 @@ def fig_exact_vs_judged():
     ax.bar(x - w / 2 - 0.02, ex, w, color=GRAY, zorder=2, label="exact word in answer")
     ax.bar(x + w / 2 + 0.02, jd, w, color=TEAL, zorder=2, label="judged, LoRAcles prompt")
     for i in range(len(names)):
-        ax.text(x[i] - w / 2 - 0.02, ex[i] + 0.8, f"{ex[i]:.0f}%", ha="center", fontsize=12.5, weight="demibold")
-        ax.text(x[i] + w / 2 + 0.02, jd[i] + 0.8, f"{jd[i]:.0f}%", ha="center", fontsize=12.5, weight="demibold")
+        ax.text(x[i] - w / 2 - 0.02, ex[i] + 0.8, f"{ex[i]:.0f}%", ha="center", fontsize=12.5, weight="bold")
+        ax.text(x[i] + w / 2 + 0.02, jd[i] + 0.8, f"{jd[i]:.0f}%", ha="center", fontsize=12.5, weight="bold")
     ax.set_xticks(x); ax.set_xticklabels([l for _, l in names], fontsize=12.5)
     ax.legend(frameon=False, loc="upper left", fontsize=12.5)
     fig.text(0.08, 0.02, "same answers, 480 adapters of unseen nouns", color=GRAY, fontsize=11)

@@ -13,9 +13,9 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-PAPER, INK, CORAL, TEAL, GRAY, LINE = "#FBF7F0", "#1F2A44", "#E4572E", "#2A9D8F", "#8A8F98", "#E4DDD0"
+PAPER, INK, CORAL, TEAL, GRAY, LINE = "#DEE6F5", "#1F2A44", "#E4572E", "#2A9D8F", "#687083", "#BCC8E4"
 TEAL_L, SAND, MUTED = "#8AC5BB", "#C9B79C", "#5B6475"
-plt.rcParams.update({"font.family": "Avenir Next", "text.color": INK, "axes.edgecolor": INK, "axes.labelcolor": INK,
+plt.rcParams.update({"font.family": "Helvetica Neue", "text.color": INK, "axes.edgecolor": INK, "axes.labelcolor": INK,
                      "xtick.color": INK, "ytick.color": INK, "figure.facecolor": PAPER, "axes.facecolor": PAPER,
                      "savefig.facecolor": PAPER, "font.size": 13})
 
@@ -29,7 +29,7 @@ def style(ax):
 
 
 def save(fig, name):
-    fig.savefig(HERE / f"{name}.png", dpi=200)
+    fig.savefig(HERE / f"{name}.png", dpi=200, bbox_inches="tight", pad_inches=0.3)
     plt.close(fig)
     print("wrote", HERE / f"{name}.png")
 
